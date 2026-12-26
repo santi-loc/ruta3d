@@ -25,6 +25,10 @@ export default function PrivacyPage() {
           <p>La preferencia de tema claro u oscuro y los productos guardados se almacenan solamente en tu navegador. El sitio no ofrece registro de compradores ni procesa pagos.</p>
         </section>
         <section>
+          <h2>Publicaciones de impresoras usadas</h2>
+          <p>Los avisos publicados, fotos, localidades aproximadas y contactos comerciales autorizados se guardan en una base de datos compartida y pueden verse públicamente. No publiques domicilios, imágenes de personas ni datos de contacto personales. El navegador conserva un identificador privado que permite editar o eliminar tus avisos; no se comparte con los visitantes. Los borradores anteriores no se publican automáticamente.</p>
+        </section>
+        <section>
           <h2>Métricas de uso</h2>
           <p>Registramos búsquedas realizadas dentro del comparador, cantidad de resultados, filtros generales y clics hacia tiendas u ofertas. También usamos Vercel Analytics para conocer el uso general y el rendimiento del sitio. Esta información se utiliza para mejorar el catálogo, detectar búsquedas sin resultados y entender qué ofertas resultan útiles.</p>
           <p>No usamos estas métricas para completar una compra ni recibimos datos de pago. Las consultas de búsqueda pueden conservar las palabras escritas por la persona, por lo que recomendamos no ingresar información personal en el buscador.</p>
