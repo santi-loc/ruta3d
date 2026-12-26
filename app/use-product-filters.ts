@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useMemo, useRef, useState } from "react";
+import { isUsedProduct } from "@/lib/product-condition";
 import { penFilamentMaterial } from "@/lib/catalog-constants";
 import type { FilamentWeightGroup, PrinterFrameType, Product, SortDirection, StoreArea } from "@/lib/catalog";
 import {
@@ -89,11 +90,12 @@ export function useProductFilters(
   resinPrinterBrands: string[] = [],
   resinMaterialBrands: string[] = [],
   initialQuery = "",
+  initialStore = "Todas",
 ) {
   const loadingTimer = useRef<ReturnType<typeof setTimeout> | null>(null);
   const [query, setQuery] = useState(sanitizeSearchQuery(initialQuery));
   const [category, setCategory] = useState("Todas");
-  const [store, setStore] = useState("Todas");
+  const [store, setStore] = useState(initialStore);
   const [nearbyPostalCode, setNearbyPostalCodeState] = useState("");
   const [nearbyOnly, setNearbyOnly] = useState(false);
   const [sort, setSort] = useState<SortDirection | null>("asc");
@@ -379,7 +381,7 @@ export function useProductFilters(
           (!queryTerms.length || queryTerms.every((term) => queryTermMatches(term, product))) &&
           (!wantsFilaments || product.isFilament) &&
           (!needsPrinterPriceFloor ||
-            ((product.isFdmPrinter || product.isResinPrinter) && product.bestPrice >= printerMinimumPrice(product))) &&
+            ((product.isFdmPrinter || product.isResinPrinter) && (isUsedProduct(product.name) || product.bestPrice >= printerMinimumPrice(product)))) &&
           (!product.isFilament || selectedFilamentBrandSet.has(product.brand ?? unknownBrand)) &&
           (!product.isFilament ||
             selectedFilamentMaterialSet.has(product.material ?? unknownMaterial)) &&

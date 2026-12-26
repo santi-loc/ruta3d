@@ -317,6 +317,7 @@ export function PrinterGuide({
             </div>
           </div>
           <Link href="/#como-funciona" onClick={() => setIsStoreMenuOpen(false)}>Cómo funciona</Link>
+          <Link href="/impresoras-usadas" onClick={() => setIsStoreMenuOpen(false)}>Impresoras usadas</Link>
           <Link className="printer-guide-trigger" href="/que-impresora-compro" onClick={() => setIsStoreMenuOpen(false)}>¿Qué impresora compro?</Link>
           <Link href="/#contacto" className="nav-link-button" onClick={() => setIsStoreMenuOpen(false)}>Sumá tu tienda</Link>
         </nav>

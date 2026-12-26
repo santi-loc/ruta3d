@@ -26,14 +26,14 @@ const allowedProductHostsByStore = new Map([
   ["WeTech", new Set(["shop.wetech.ar", "i.imgur.com", "ik.imagekit.io"])],
 ]);
 
-async function render(path = "/") {
+async function render(path = "/", headers = {}) {
   const workerUrl = new URL("../dist/server/index.js", import.meta.url);
   workerUrl.searchParams.set("test", `${process.pid}-${Date.now()}`);
   const { default: worker } = await import(workerUrl.href);
 
   return worker.fetch(
     new Request(`http://localhost${path}`, {
-      headers: { accept: "text/html" },
+      headers: { accept: "text/html", ...headers },
     }),
     {
       ASSETS: {
@@ -279,11 +279,29 @@ test("renders all available colors from catalog variants", async () => {
 });
 
 test("matches filament color searches against available variants", async () => {
-  const response = await render("/?q=bambu%20pla%20rojo");
-  const html = await response.text();
-
-  assert.match(html, /Filamento Bambu Lab PLA Lite - CON CARRETE/i);
-  assert.match(html, /Disponible en/i);
+  // Use a stable fixture for the matcher instead of a product that can disappear
+  // from a live shop or have its stock or title changed between refreshes.
+  const { registerHooks } = await import("node:module");
+  const hooks = registerHooks({
+    resolve(specifier, context, nextResolve) {
+      if (specifier === "./catalog-constants" && context.parentURL?.endsWith("/lib/filter-utils.ts")) {
+        return nextResolve("./catalog-constants.ts", context);
+      }
+      return nextResolve(specifier, context);
+    },
+  });
+  try {
+    const { queryTermMatches } = await import("../lib/filter-utils.ts");
+    const product = { isFilament: true, material: "PLA", searchText: "filamento pla", filamentColors: ["Rojo"] };
+    assert.equal(queryTermMatches("rojo", product), true);
+    assert.equal(queryTermMatches("azul", product), false);
+    assert.equal(queryTermMatches("rojo", { ...product, filamentColors: [] }), false);
+  } finally {
+    hooks.deregister();
+  }
+  const response = await render("/?q=pla%20rojo");
+  assert.equal(response.status, 200);
+  assert.match(await response.text(), /Disponible en/i);
 });
 
 test("keeps curing machines discoverable from resin searches", async () => {
@@ -352,7 +370,13 @@ test("keeps scraped catalog data safe to render", async () => {
 
       assertSafeCatalogUrl(product.url, `${context} product URL`, allowedHosts);
       if (product.image != null) {
-        assertSafeCatalogUrl(product.image, `${context} image URL`, allowedHosts);
+        const imageHosts = new Set(allowedHosts);
+        // Tiendanube serves images through both CDN hostnames.
+        if (imageHosts.has("dcdn-us.mitiendanube.com") || imageHosts.has("acdn-us.mitiendanube.com")) {
+          imageHosts.add("acdn-us.mitiendanube.com");
+          imageHosts.add("dcdn-us.mitiendanube.com");
+        }
+        assertSafeCatalogUrl(product.image, `${context} image URL`, imageHosts);
       }
 
       for (const tag of product.tags ?? []) {
@@ -377,7 +401,9 @@ test("publishes catalog refresh status for stale scrape fallbacks", async () => 
 });
 
 test("renders useful store metrics dashboard labels", async () => {
-  const response = await render("/metricas-tiendas");
+  const response = await render("/metricas-tiendas", {
+    "oai-authenticated-user-email": "admin@ruta3d.test",
+  });
   assert.equal(response.status, 200);
 
   const html = await response.text();
@@ -389,4 +415,14 @@ test("renders useful store metrics dashboard labels", async () => {
   assert.match(html, /Sin resultados/);
   assert.match(html, /Clics por origen/);
   assert.match(html, /Ofertas más visitadas/);
+});
+
+test("requires authentication for store metrics", async () => {
+  const response = await render("/metricas-tiendas");
+
+  assert.equal(response.status, 307);
+  assert.equal(
+    response.headers.get("location"),
+    "/signin-with-chatgpt?return_to=%2Fmetricas-tiendas",
+  );
 });

@@ -22,7 +22,12 @@ export default function PrivacyPage() {
         </section>
         <section>
           <h2>Datos de navegación</h2>
-          <p>La preferencia de tema claro u oscuro se guarda solamente en tu navegador para recordar tu elección. El sitio no ofrece registro de usuarios ni procesa pagos.</p>
+          <p>La preferencia de tema claro u oscuro y los productos guardados se almacenan solamente en tu navegador. El sitio no ofrece registro de compradores ni procesa pagos.</p>
+        </section>
+        <section>
+          <h2>Métricas de uso</h2>
+          <p>Registramos búsquedas realizadas dentro del comparador, cantidad de resultados, filtros generales y clics hacia tiendas u ofertas. También usamos Vercel Analytics para conocer el uso general y el rendimiento del sitio. Esta información se utiliza para mejorar el catálogo, detectar búsquedas sin resultados y entender qué ofertas resultan útiles.</p>
+          <p>No usamos estas métricas para completar una compra ni recibimos datos de pago. Las consultas de búsqueda pueden conservar las palabras escritas por la persona, por lo que recomendamos no ingresar información personal en el buscador.</p>
         </section>
         <section>
           <h2>Enlaces a tiendas</h2>
@@ -30,7 +35,7 @@ export default function PrivacyPage() {
         </section>
         <section>
           <h2>Contacto</h2>
-          <p>Para consultar sobre esta política o pedir una corrección, escribinos a <a href="mailto:lok3d.co@gmail.com">lok3d.co@gmail.com</a>.</p>
+          <p>Para consultar sobre esta política o pedir acceso, corrección o eliminación de información vinculada con una consulta, escribinos a <a href="mailto:lok3d.co@gmail.com">lok3d.co@gmail.com</a>.</p>
         </section>
       </div>
     </main>

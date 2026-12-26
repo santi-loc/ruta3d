@@ -12,8 +12,8 @@ export const metadata: Metadata = {
   },
 };
 
-export default async function Home({ searchParams }: { searchParams: Promise<{ q?: string }> }) {
-  const { q } = await searchParams;
+export default async function Home({ searchParams }: { searchParams: Promise<{ q?: string; tienda?: string; guardados?: string; contacto?: string }> }) {
+  const { q, tienda, guardados, contacto } = await searchParams;
   const initialQuery = sanitizeSearchQuery(q);
   const { catalogFreshness, catalogProducts, filamentBrands, filamentMaterials } = await getCatalogData();
 
@@ -38,6 +38,9 @@ export default async function Home({ searchParams }: { searchParams: Promise<{ q
         stores={stores}
         catalogFreshness={catalogFreshness}
         initialQuery={initialQuery}
+        initialStore={typeof tienda === "string" && stores.includes(tienda) ? tienda : "Todas"}
+        initialSaved={guardados === "1"}
+        initialContact={contacto === "store" || contacto === "recommendation" ? contacto : null}
       />
     </>
   );

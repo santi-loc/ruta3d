@@ -10,6 +10,7 @@ const nextConfig: NextConfig = {
       { protocol: "https", hostname: "erexit3d.com" },
       { protocol: "https", hostname: "filacolor.com.ar" },
       { protocol: "https", hostname: "gprint3d.com.ar" },
+      { protocol: "https", hostname: "globalvalue.ar" },
       { protocol: "https", hostname: "i.imgur.com" },
       { protocol: "https", hostname: "ik.imagekit.io" },
       { protocol: "https", hostname: "www.i3dtienda.com.ar" },

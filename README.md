@@ -102,3 +102,7 @@ web publica despues de commitear y desplegar una nueva version.
   normalizados.
 - `app/product-explorer.tsx` contiene la interfaz interactiva de busqueda,
   filtros, orden y paginacion progresiva.
+
+### Localidades por código postal de impresoras usadas
+
+`data/postal-areas.json` es un índice local de referencia (2.530 zonas postales, 23.867 combinaciones de localidad y código), derivado de los datos geográficos publicados por [XtnPaez/cod_pos_AR](https://github.com/XtnPaez/cod_pos_AR/tree/main/provincias), que a su vez se basan en consultas a Correo Argentino. Los datos son no oficiales; no permiten validar el CPA completo. Las coordenadas disponibles se redondean a dos decimales para representar una zona aproximada. Las sugerencias explícitas de algunos barrios de CABA se basan en [esta tabla de CP principales](https://codigopostalargentina.com/caba/), y conservan el centro aproximado de CABA cuando no hay coordenadas barriales. El formulario permite corregir o ingresar manualmente una localidad; si el código no está en el índice se consulta Zippopotam.us.

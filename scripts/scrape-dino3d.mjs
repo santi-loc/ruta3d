@@ -50,6 +50,14 @@ function normalizeText(value) {
   return value.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "");
 }
 
+function safeIdentifier(value) {
+  return value
+    .normalize("NFKD")
+    .replace(/[\u0300-\u036f]/g, "")
+    .replace(/[^a-z0-9]+/gi, "-")
+    .replace(/^-+|-+$/g, "");
+}
+
 function attr(block, name) {
   return decodeHtml(block.match(new RegExp(`${name}="([^"]*)"`))?.[1] ?? "");
 }
@@ -134,8 +142,11 @@ function extractProducts(html, sourceUrl) {
 
     if (!productCode || !name || !price) continue;
 
+    const productIdentifier = safeIdentifier(productCode);
+    if (!productIdentifier) continue;
+
     products.push({
-      id: `dino3d-${productCode}`,
+      id: `dino3d-${productIdentifier}`,
       sourceProductId: productCode,
       store: STORE.name,
       domain: STORE.domain,
@@ -156,7 +167,7 @@ function extractProducts(html, sourceUrl) {
       url: `${STORE.baseUrl}${STORE.listingPath}?q=${encodeURIComponent(productCode)}`,
       scrapedFrom: sourceUrl,
       variants: material || color ? [{
-        id: productCode,
+        id: productIdentifier,
         sku: productCode,
         price,
         stock: available ? 1 : 0,

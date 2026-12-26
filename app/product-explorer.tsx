@@ -1,10 +1,16 @@
 "use client";
 
 import Image from "next/image";
+import Link from "next/link";
+import { SiteHeader } from "./site-header";
 import type { FormEvent, KeyboardEvent as ReactKeyboardEvent, ReactNode } from "react";
 import { useEffect, useMemo, useState, useSyncExternalStore } from "react";
 import type { FilamentWeightGroup, Product, StoreArea, StoreSource } from "@/lib/catalog";
 import { outboundProductUrl, outboundStoreUrl } from "@/lib/outbound-links";
+import { isUsedProduct, productConditionOptions, type ProductConditionFilter } from "@/lib/product-condition";
+import { normalizeQuery } from "@/lib/filter-utils";
+import { listingAreas, type UsedPrinter } from "@/lib/used-printers";
+import { getPhotos } from "./impresoras-usadas/photos";
 import { parseSafePositiveInteger } from "@/lib/security";
 import { Ruta3DMark } from "./ruta-3d-mark";
 import { StoreMap } from "./store-map";
@@ -33,6 +39,9 @@ type ProductExplorerProps = {
     newestScrapedAt: string | null;
   };
   initialQuery?: string;
+  initialStore?: string;
+  initialSaved?: boolean;
+  initialContact?: ContactModal;
 };
 
 type StoreLink = Pick<StoreSource, "name" | "url" | "locations" | "storeLocationSummary" | "isOnlineOnly">;
@@ -326,6 +335,39 @@ function CategoryFilterOption({
   );
 }
 
+const emptyUsedListings = '{"listings":[]}';
+function subscribeToUsedListings(callback: () => void) {
+  window.addEventListener("ruta3d-used-printers-changed", callback);
+  window.addEventListener("storage", callback);
+  return () => {
+    window.removeEventListener("ruta3d-used-printers-changed", callback);
+    window.removeEventListener("storage", callback);
+  };
+}
+function usedListingsSnapshot() {
+  try { return localStorage.getItem("ruta3d-used-printers-v1") ?? emptyUsedListings; }
+  catch { return emptyUsedListings; }
+}
+function parseUsedListings(raw: string): UsedPrinter[] {
+  try {
+    const data = JSON.parse(raw);
+    return Array.isArray(data.listings) ? data.listings.filter((item: UsedPrinter) => item && !item.sold && !item.demo) : [];
+  } catch { return []; }
+}
+
+function UsedListingPhoto({ item }: { item: UsedPrinter }) {
+  const [storedPhoto, setStoredPhoto] = useState<string>();
+  useEffect(() => {
+    if (!item.photoStore) return;
+    let cancelled = false;
+    void getPhotos(item.id).then(photos => { if (!cancelled) setStoredPhoto(photos[0]); }).catch(() => {});
+    return () => { cancelled = true; };
+  }, [item.id, item.photoStore]);
+  const src = item.photos?.[0] || storedPhoto;
+  // eslint-disable-next-line @next/next/no-img-element
+  return src ? <img src={src} alt={item.brand + " " + item.model} /> : <span className="product-image-fallback"><CategoryIcon type="printer" /><b>Sin foto</b></span>;
+}
+
 export function ProductExplorer({
   products: initialProducts,
   filamentBrands,
@@ -333,15 +375,18 @@ export function ProductExplorer({
   storeLinks,
   stores,
   catalogFreshness,
-  initialQuery,
+  initialQuery, initialStore, initialSaved, initialContact,
 }: ProductExplorerProps) {
+  const [conditionFilter, setConditionFilter] = useState<ProductConditionFilter>("new");
+  const usedListingsRaw = useSyncExternalStore(subscribeToUsedListings, usedListingsSnapshot, () => emptyUsedListings);
+  const usedListings = useMemo(() => parseUsedListings(usedListingsRaw), [usedListingsRaw]);
   const [products, setProducts] = useState<Product[]>(initialProducts);
   const [catalogLoadState, setCatalogLoadState] = useState<"loading" | "ready" | "error">(
     initialProducts.length ? "ready" : "loading",
   );
   const isDark = useSyncExternalStore(subscribeToTheme, getStoredTheme, getServerTheme);
   const [isStoreMenuOpen, setIsStoreMenuOpen] = useState(false);
-  const [isSavedPanelOpen, setIsSavedPanelOpen] = useState(false);
+  const [isSavedPanelOpen, setIsSavedPanelOpen] = useState(Boolean(initialSaved));
   const [savedProductIds, setSavedProductIds] = useState<string[]>([]);
   const [savedProductsRestored, setSavedProductsRestored] = useState(false);
   const [selectedFilamentMenuTerms, setSelectedFilamentMenuTerms] = useState<string[]>([]);
@@ -350,7 +395,7 @@ export function ProductExplorer({
   const [selectedCuringBrands, setSelectedCuringBrands] = useState<string[]>([]);
   const [selectedLaserTerms, setSelectedLaserTerms] = useState<string[]>([]);
   const [mobileCategoryPanel, setMobileCategoryPanel] = useState<MobileCategoryPanel | null>(null);
-  const [contactModal, setContactModal] = useState<ContactModal>(null);
+  const [contactModal, setContactModal] = useState<ContactModal>(initialContact ?? null);
   const [showBackToTop, setShowBackToTop] = useState(false);
   const availableResinPrinterBrands = useMemo(
     () => availableBrands(products, (product) => product.isResinPrinter, resinPrinterBrands),
@@ -477,7 +522,7 @@ export function ProductExplorer({
     toggleResinPrinterBrand,
     toggleResinType,
     visibleCount,
-  } = useProductFilters(products, filamentBrands, filamentMaterials, availableResinPrinterBrands, availableResinMaterialBrands, initialQuery);
+  } = useProductFilters(products, filamentBrands, filamentMaterials, availableResinPrinterBrands, availableResinMaterialBrands, initialQuery, initialStore);
 
   const categoryMenuHasActiveFilters =
     selectedFilamentMenuTerms.length > 0 ||
@@ -485,9 +530,11 @@ export function ProductExplorer({
     selectedSpareBrands.length > 0 ||
     selectedCuringBrands.length > 0 ||
     selectedLaserTerms.length > 0;
-  const hasActiveFilters = baseHasActiveFilters || categoryMenuHasActiveFilters;
+  const hasActiveFilters = baseHasActiveFilters || categoryMenuHasActiveFilters || conditionFilter !== "new";
   const filtered = useMemo(() => {
     return baseFiltered.filter((product) => {
+      const used = isUsedProduct(product.name);
+      if ((conditionFilter === "new" && used) || (conditionFilter === "used" && !used)) return false;
       if (selectedFilamentMenuTerms.length > 0) {
         return product.isFilament && productMatchesAnyTermSet(product, selectedFilamentMenuTerms);
       }
@@ -516,9 +563,34 @@ export function ProductExplorer({
 
       return true;
     });
-  }, [baseFiltered, selectedCuringBrands, selectedFilamentMenuTerms, selectedLaserTerms, selectedSpareBrands, selectedSpareParts]);
-  const visibleProducts = filtered.slice(0, visibleCount);
-  const hiddenProducts = Math.max(filtered.length - visibleProducts.length, 0);
+  }, [baseFiltered, conditionFilter, selectedCuringBrands, selectedFilamentMenuTerms, selectedLaserTerms, selectedSpareBrands, selectedSpareParts]);
+  const matchingUsedListings = useMemo(() => {
+    if (conditionFilter === "new" || categoryMenuHasActiveFilters || store !== "Todas") return [];
+    const terms = normalizeQuery(query);
+    return usedListings.filter(item => {
+      const text = normalizeQuery(item.brand + " " + item.model + " impresora impresoras printer 3d " + item.type + " usada usado").join(" ");
+      return (category === "Todas" || category === (item.type === "Resina" ? "Impresoras de Resina" : "Impresoras FDM"))
+        && terms.every(term => text.includes(term))
+        && (!nearbyOnly || (nearbyPostalCode.match(/\d{4}/)?.[0] && listingAreas(item).some(area => area.code === nearbyPostalCode.match(/\d{4}/)?.[0])))
+        && (priceMin === null || item.price >= priceMin)
+        && (priceMax === null || item.price <= priceMax)
+        && (item.type !== "FDM" || !selectedPrinterBrands.length || selectedPrinterBrands.includes(item.brand))
+        && (item.type !== "Resina" || category !== "Impresoras de Resina" || selectedResinPrinterBrands.includes(item.brand))
+        && showImmediate;
+    });
+  }, [conditionFilter, usedListings, categoryMenuHasActiveFilters, store, nearbyOnly, nearbyPostalCode, query, category, priceMin, priceMax, selectedPrinterBrands, selectedResinPrinterBrands, showImmediate]);
+  const resultCount = filtered.length + matchingUsedListings.length;
+  const allResults = useMemo(() => {
+    const results = [
+      ...filtered.map(product => ({ kind: "catalog" as const, price: product.bestPrice, product })),
+      ...matchingUsedListings.map(item => ({ kind: "listing" as const, price: item.price, item })),
+    ];
+    if (matchingUsedListings.length && sort) results.sort((a, b) => sort === "asc" ? a.price - b.price : b.price - a.price);
+    return results;
+  }, [filtered, matchingUsedListings, sort]);
+  const visibleProducts = allResults.slice(0, visibleCount);
+  const hiddenProducts = Math.max(resultCount - visibleProducts.length, 0);
+  const selectCondition = (value: ProductConditionFilter) => { setConditionFilter(value); resetVisibleCount(); };
   const clearCategoryMenuFilters = () => {
     setSelectedFilamentMenuTerms([]);
     setSelectedSpareParts([]);
@@ -536,17 +608,17 @@ export function ProductExplorer({
         query: trackedQuery,
         category,
         store,
-        resultCount: String(filtered.length),
+        resultCount: String(resultCount),
       });
 
       void fetch(`/api/search-metrics?${params.toString()}`, { cache: "no-store", keepalive: true }).catch(() => {});
     }, 900);
 
     return () => window.clearTimeout(timeoutId);
-  }, [category, filtered.length, query, store]);
+  }, [category, resultCount, query, store]);
 
   const hasSearchQuery = query.trim().length > 0;
-  const showsResults = hasSearchQuery || category !== "Todas" || store !== "Todas" || nearbyOnly || categoryMenuHasActiveFilters;
+  const showsResults = hasSearchQuery || category !== "Todas" || store !== "Todas" || nearbyOnly || categoryMenuHasActiveFilters || conditionFilter !== "new";
   const materialMenuOptions = filamentMaterials
     .filter((material) => material !== "PLA Silk" && !technicalFilamentMaterialSet.has(material))
     .flatMap((material) => material === "PLA" ? plaVariants : [material]);
@@ -575,6 +647,7 @@ export function ProductExplorer({
     ? `Disponibles en ${selectedFilamentColors.map((color) => color.toLocaleLowerCase("es-AR")).join(", ")}`
     : null;
   const appliedFilters: AppliedFilter[] = [
+    conditionFilter !== "new" ? { key: "condition", label: productConditionOptions.find(option => option.value === conditionFilter)!.label, onRemove: () => selectCondition("new") } : null,
     query.trim() ? { key: "query", label: `Búsqueda: ${query.trim()}`, onRemove: () => handleQueryChange("", false) } : null,
     category !== "Todas" ? { key: "category", label: category, onRemove: () => { setCategory("Todas"); resetVisibleCount(); } } : null,
     store !== "Todas" ? { key: "store", label: store, onRemove: () => { setStore("Todas"); resetVisibleCount(); } } : null,
@@ -707,6 +780,7 @@ export function ProductExplorer({
     setSelectedLaserTerms([term]);
   };
   const resetAllFilters = () => {
+    selectCondition("new");
     clearCategoryMenuFilters();
     resetFilters();
   };
@@ -1004,74 +1078,7 @@ export function ProductExplorer({
 
   return (
     <main id="inicio" className={`app-shell ${isDark ? "theme-dark" : "theme-light"}`}>
-      <header className="site-header">
-        <div className="site-header-main">
-          <a className="header-coffee-link" href="#cafecito" aria-label="Invitame un cafecito">
-            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8h13v7a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5Z" /><path d="M17 10h1a3 3 0 0 1 0 6h-1M7 4v2M11 3v3M15 4v2" /></svg>
-            <span>Invitame un cafecito</span>
-          </a>
-          <a className="site-header-brand" href="#inicio" aria-label="Ruta 3D, inicio">
-            <Ruta3DMark className="site-header-mark" />
-          </a>
-          <div className="site-header-actions">
-            <button
-              type="button"
-              className="saved-products-trigger"
-              onClick={() => setIsSavedPanelOpen((open) => !open)}
-              aria-expanded={isSavedPanelOpen}
-              aria-controls="saved-products-panel"
-            >
-              <BookmarkIcon filled={savedProducts.length > 0} />
-              <span>Guardados</span>
-              {savedProducts.length ? <b>{savedProducts.length}</b> : null}
-            </button>
-            <button type="button" className="header-contact" onClick={() => openContactModal("recommendation")}>Contacto</button>
-            <button
-              type="button"
-              className="theme-switch"
-              onClick={toggleTheme}
-              aria-label={`Cambiar a tema ${isDark ? "claro" : "oscuro"}`}
-              aria-pressed={isDark}
-            >
-              {isDark ? (
-                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.4 15.4A8.7 8.7 0 0 1 8.6 3.6 8.7 8.7 0 1 0 20.4 15.4Z" /></svg>
-              ) : (
-                <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4" /><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4" /></svg>
-              )}
-              <span className="theme-switch-label">{isDark ? "Oscuro" : "Claro"}</span>
-            </button>
-          </div>
-        </div>
-        <nav className="site-header-nav" aria-label="Navegación principal">
-          <div className={`site-nav-dropdown ${isStoreMenuOpen ? "open" : ""}`}>
-            <button type="button" aria-expanded={isStoreMenuOpen} aria-controls="store-menu" onClick={() => setIsStoreMenuOpen((open) => !open)} onKeyDown={(event) => { if (event.key === "Escape") setIsStoreMenuOpen(false); }}>Tiendas <span aria-hidden="true">⌄</span></button>
-            <div id="store-menu" className="site-nav-dropdown-menu" aria-label="Lista de tiendas">
-              {storeMenuGroups.map((group) => (
-                <section className={`store-menu-group ${group.label === "Online" ? "is-online" : ""}`} key={group.label} aria-label={`Tiendas: ${group.label}`}>
-                  <h3>{group.label}</h3>
-                  <div className="store-menu-items">
-                    {group.stores.map((store) => (
-                      <div className="store-menu-row" key={store.name}>
-                        <button type="button" onClick={() => selectStore(store.name)}>
-                          <span>{store.name}</span>
-                          <small>{store.summary}</small>
-                        </button>
-                        <a className="store-menu-visit" href={outboundStoreUrl({ store: store.name, url: store.url, source: "store-menu" })} target="_blank" rel="noreferrer" aria-label={`Visitar tienda original de ${store.name}`}>
-                          Visitar
-                        </a>
-                      </div>
-                    ))}
-                  </div>
-                </section>
-              ))}
-            </div>
-          </div>
-          <a href="#como-funciona" onClick={() => setIsStoreMenuOpen(false)}>Cómo funciona</a>
-          <a href="#mapa-tiendas" onClick={() => setIsStoreMenuOpen(false)}>Mapa</a>
-          <a href="#canje-impresoras" onClick={() => setIsStoreMenuOpen(false)}>Canje</a>
-          <a className="printer-guide-trigger" href="/que-impresora-compro" onClick={() => setIsStoreMenuOpen(false)}>¿Qué impresora compro?</a>
-          <button type="button" className="nav-link-button" onClick={() => openContactModal("store")}>Sumá tu tienda</button>
-        </nav>
+      <SiteHeader isDark={isDark} toggleTheme={toggleTheme} isStoreMenuOpen={isStoreMenuOpen} setIsStoreMenuOpen={setIsStoreMenuOpen} isSavedPanelOpen={isSavedPanelOpen} savedCount={savedProducts.length} onSaved={() => setIsSavedPanelOpen(open => !open)} onContact={openContactModal} onStore={selectStore} storeMenuGroups={storeMenuGroups}>
         {isSavedPanelOpen ? (
           <section id="saved-products-panel" className="saved-products-panel" aria-label="Productos guardados">
             <div className="saved-products-heading">
@@ -1100,7 +1107,7 @@ export function ProductExplorer({
             ) : null}
           </section>
         ) : null}
-      </header>
+      </SiteHeader>
       <section className="search-band comparison-hero" id="comparador">
         <Image className="comparison-art" src="/hero-printing-kit.png" alt="" aria-hidden="true" width={1672} height={941} sizes="(max-width: 1100px) 92vw, 58vw" />
         <div className="hero-grid">
@@ -1121,6 +1128,9 @@ export function ProductExplorer({
                     <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5" /><path d="m16 16 4.2 4.2" /></svg>
                     <input id="search" value={query} onChange={(event) => { clearCategoryMenuFilters(); handleQueryChange(event.target.value); }} aria-label="Buscar productos" />
                   </label>
+                  <div className="segmented condition-selector" role="group" aria-label="Condición del producto">
+                    {productConditionOptions.map(option => <button key={option.value} type="button" className={conditionFilter === option.value ? "active" : ""} aria-pressed={conditionFilter === option.value} onClick={() => selectCondition(option.value)}>{option.label}</button>)}
+                  </div>
                   <div className="toolbar comparator-toolbar" aria-label="Orden y ubicación">
                     <div className="segmented">
                       <button type="button" className={sort === "desc" ? "active" : ""} aria-pressed={sort === "desc"} onClick={() => { setSort("desc"); resetVisibleCount(); }}>Mayor precio</button>
@@ -1476,7 +1486,7 @@ export function ProductExplorer({
                     <div className="search-results-heading comparator-results-heading">
                       <div>
                         <h2>{resultsTitle}</h2>
-                        <p>{filtered.length} {filtered.length === 1 ? "producto encontrado" : "productos encontrados"}{selectedColorContext ? <><span aria-hidden="true"> · </span><strong className="results-color-context">{selectedColorContext}</strong></> : null}</p>
+                        <p>{resultCount} {resultCount === 1 ? "producto encontrado" : "productos encontrados"}{selectedColorContext ? <><span aria-hidden="true"> · </span><strong className="results-color-context">{selectedColorContext}</strong></> : null}</p>
                       </div>
                       {hasNoNearbyStores ? (
                         <aside className="nearby-store-guide" aria-label="Tiendas por cercanía aproximada">
@@ -1534,7 +1544,25 @@ export function ProductExplorer({
                           <p className="search-results-empty">Cargando el catálogo actualizado...</p>
                         ) : hasCatalogLoadError ? (
                           <p className="search-results-empty">No pudimos cargar el catálogo. Recargá la página y volvé a intentar.</p>
-                        ) : visibleProducts.length ? visibleProducts.map((product) => (
+                        ) : visibleProducts.length ? visibleProducts.map(result => {
+                          if (result.kind === "listing") return (
+                          <article className="product-search-card" key={"used-" + result.item.id}>
+                            <Link className="product-search-link" href={"/impresoras-usadas?q=" + encodeURIComponent(result.item.brand + " " + result.item.model)}>
+                              <div className="product-search-image">
+                                <UsedListingPhoto item={result.item} />
+                              </div>
+                              <div className="product-search-copy">
+                                <p className="product-store-line"><span>Publicación local</span><b className="store-mode-label">{result.item.city}</b></p>
+                                <h3>{result.item.brand} {result.item.model}</h3>
+                                <span className="product-condition-tag">Usado · {result.item.condition}</span>
+                                <strong>{price.format(result.item.price)}</strong>
+                                <span>Ver publicación</span>
+                              </div>
+                            </Link>
+                          </article>
+                        );
+                          const product = result.product;
+                          return (
                           <article className={`product-search-card ${savedProductIdSet.has(String(product.id)) ? "is-saved" : ""}`} key={product.id}>
                             <button
                               type="button"
@@ -1560,6 +1588,7 @@ export function ProductExplorer({
                               <div className="product-search-copy">
                                 <p className="product-store-line"><span>{product.store}</span><b className={`store-mode-label ${product.isOnlineOnly ? "is-online" : ""}`}>{product.storeLocationSummary}</b></p>
                                 <h3>{product.name}</h3>
+                                {conditionFilter !== "new" && <span className="product-condition-tag">{isUsedProduct(product.name) ? "Usado / reacondicionado" : "Nuevo"}</span>}
                                 {product.purchaseModes.some((mode) => mode !== "Entrega inmediata") ? (
                                   <span className="product-purchase-modes">
                                     {product.purchaseModes.filter((mode) => mode !== "Entrega inmediata").map((mode) => (
@@ -1579,16 +1608,29 @@ export function ProductExplorer({
                               </div>
                             </a>
                           </article>
-                        )) : <p className="search-results-empty">No encontramos productos para esta búsqueda. Probá con otra marca, material o medida.</p>}
+                        );
+                        }) : <p className="search-results-empty">No encontramos productos para esta búsqueda. Probá con otra marca, material o medida.</p>}
                       </div>
                       </div>
                     ) : <p className="search-results-empty">No encontramos productos para esta búsqueda. Probá con otra marca, material o medida.</p>}
+                    {(isPrinterSearch || conditionFilter !== "new") && <Link className="used-search-crosslink" href={"/impresoras-usadas" + (query.trim() ? "?q=" + encodeURIComponent(query.trim()) : "")}>Ver publicaciones de impresoras usadas</Link>}
                     {hiddenProducts ? <button className="show-more-results" type="button" onClick={() => setVisibleCount(visibleCount + 48)}>Ver {Math.min(hiddenProducts, 48)} productos más</button> : null}
                   </>
                 ) : null}
               </div>
             </div>
           </div>
+        </div>
+      </section>
+
+      <section className="used-home-entry" aria-labelledby="used-home-title">
+        <div>
+          <h2 id="used-home-title">Impresoras 3D usadas</h2>
+          <p>Buscá impresoras de segunda mano cerca de tu localidad o publicá la tuya.</p>
+        </div>
+        <div className="used-home-actions">
+          <Link href="/impresoras-usadas">Ver impresoras usadas</Link>
+          <Link href="/impresoras-usadas?publicar=1">Publicar impresora</Link>
         </div>
       </section>
 
@@ -1743,6 +1785,7 @@ export function ProductExplorer({
       <footer className="site-footer">
         <p>Ruta 3D compara ofertas; no procesa pagos ni reemplaza la información publicada por cada tienda.</p>
         <div className="site-footer-links">
+          <Link href="/impresoras-usadas">Impresoras usadas</Link>
           <a href="/privacidad">Privacidad</a>
           <a href="/terminos">Términos</a>
           <a href="#inicio">Volver arriba</a>

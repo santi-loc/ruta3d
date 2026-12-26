@@ -15,6 +15,7 @@ import {
   type StoreClickSummary,
 } from "@/lib/outbound-clicks";
 import { siteName } from "@/lib/site";
+import { requireChatGPTUser } from "@/app/chatgpt-auth";
 
 export const metadata: Metadata = {
   title: "Métricas de tiendas",
@@ -43,6 +44,8 @@ function dateLabel(value: string | null, emptyLabel = "Sin clics") {
 }
 
 export default async function StoreMetricsPage() {
+  await requireChatGPTUser("/metricas-tiendas");
+
   let overview: ClickMetricsOverview = {
     totalClicks: 0,
     recentClicks: 0,
