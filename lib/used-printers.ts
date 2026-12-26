@@ -25,7 +25,7 @@ export type PrinterCondition = typeof usedPrinterConditions[number];
 export type UsedPrinter = {
   id: string; brand: string; model: string; price: number; city: string; condition: PrinterCondition;
   type: "FDM" | "Resina"; hours: string; age: string; description: string; accessories: string; modifications: string; faults: string; maintenance: string;
-  photos: string[]; createdAt: number; sold?: boolean; demo?: boolean; areas?: PostalArea[]; contact?: SellerContact; warranty?: boolean; warrantyUntil?: string; photoStore?: boolean;
+  photos: string[]; createdAt: number; sold?: boolean; demo?: boolean; areas?: PostalArea[]; contact?: SellerContact; warranty?: boolean; warrantyUntil?: string; photoStore?: boolean; moderationStatus?: "pending" | "approved" | "rejected";
 };
 export function cityFor(label: string) { return usedPrinterCities.find(city => city.label === label); }
 export function distanceKm(a: { lat: number; lng: number }, b: { lat: number; lng: number }) {

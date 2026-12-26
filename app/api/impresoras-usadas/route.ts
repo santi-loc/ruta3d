@@ -13,13 +13,14 @@ export async function GET(request: Request) {
     const sql = await marketDb(), foto = new URL(request.url).searchParams.get("foto");
     if (foto) {
       if (!uuid.test(foto)) return json({error:"Foto inexistente."}, 404);
-      const [row] = await sql`SELECT p.content FROM used_printer_photos p JOIN used_printer_listings l ON l.id=p.listing_id WHERE p.id=${foto} AND l.published AND l.payload->'photos' ? ${foto}`;
+      const hash = tokenFrom(request);
+      const [row] = await sql`SELECT p.content FROM used_printer_photos p JOIN used_printer_listings l ON l.id=p.listing_id WHERE p.id=${foto} AND l.payload IS NOT NULL AND ((l.published AND l.moderation_status='approved') OR l.owner_hash=${hash ?? ""}) AND l.payload->'photos' ? ${foto}`;
       if (!row) return json({error:"Foto inexistente."},404);
       return new Response(Uint8Array.from(Buffer.from(row.content as string,"base64")), {headers:{"Content-Type":"image/jpeg","X-Content-Type-Options":"nosniff","Cache-Control":"no-store"}});
     }
     const hash = tokenFrom(request);
-    const rows = await sql`SELECT id, payload, sold, created_at, (owner_hash=${hash ?? ""}) AS owned FROM used_printer_listings WHERE published AND (NOT sold OR owner_hash=${hash ?? ""}) ORDER BY created_at DESC`;
-    return json({listings:rows.map(row => { const item = row.payload as UsedPrinter; return {...item, createdAt:new Date(row.created_at as string).getTime(), sold:row.sold, photos:item.photos.map(photoUrl)}; }),ownedIds:rows.filter(r=>r.owned).map(r=>r.id)});
+    const rows = await sql`SELECT id, payload, sold, created_at, moderation_status, (owner_hash=${hash ?? ""}) AS owned FROM used_printer_listings WHERE payload IS NOT NULL AND ((published AND moderation_status='approved' AND NOT sold) OR owner_hash=${hash ?? ""}) ORDER BY created_at DESC`;
+    return json({listings:rows.map(row => { const item = row.payload as UsedPrinter; return {...item, createdAt:new Date(row.created_at as string).getTime(), sold:row.sold, moderationStatus:row.moderation_status, photos:item.photos.map(photoUrl)}; }),ownedIds:rows.filter(r=>r.owned).map(r=>r.id)});
   } catch(e) {return fail(e);}
 }
 export async function POST(request: Request) {
@@ -54,7 +55,7 @@ export async function POST(request: Request) {
     if (action === "save") {
       if (!Array.isArray(body.photoIds) || body.photoIds.some((p: unknown)=>typeof p!=="string" || !uuid.test(p))) throw new MarketError("Fotos inválidas.");
       const article=validateListing(body.item,id,body.photoIds);
-      const [updated] = await sql`UPDATE used_printer_listings SET payload=${JSON.stringify(article)}::jsonb,published=TRUE WHERE id=${id} AND owner_hash=${hash} AND (SELECT count(*) FROM used_printer_photos WHERE listing_id=${id} AND id::text IN (SELECT jsonb_array_elements_text(${JSON.stringify(body.photoIds)}::jsonb)))=${body.photoIds.length} RETURNING id`;
+      const [updated] = await sql`UPDATE used_printer_listings SET payload=${JSON.stringify(article)}::jsonb,published=FALSE,moderation_status='pending',moderation_revision=moderation_revision+1 WHERE id=${id} AND owner_hash=${hash} AND (SELECT count(*) FROM used_printer_photos WHERE listing_id=${id} AND id::text IN (SELECT jsonb_array_elements_text(${JSON.stringify(body.photoIds)}::jsonb)))=${body.photoIds.length} RETURNING id`;
       if (!updated) throw new MarketError("No se pudieron guardar todas las fotos.");
       return json({id});
     }

@@ -18,6 +18,12 @@ export async function fetchMarket(): Promise<{listings: UsedPrinter[]; ownedIds:
   const secret = token();
   return responseData(await fetch(endpoint,{cache:"no-store",headers:secret?{Authorization:"Bearer "+secret}:{}}));
 }
+export async function fetchMarketPhoto(src:string,signal:AbortSignal) {
+  const secret=token();
+  const r=await fetch(src,{signal,cache:"no-store",headers:secret?{Authorization:"Bearer "+secret}:{}});
+  if(!r.ok)throw new Error("Foto no disponible.");
+  return r.blob();
+}
 async function action(body: Record<string,unknown>) {
   return responseData(await fetch(endpoint,{method:"POST",headers:{"Content-Type":"application/json",Authorization:"Bearer "+token(true)},body:JSON.stringify(body)}));
 }

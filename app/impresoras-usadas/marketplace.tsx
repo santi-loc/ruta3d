@@ -6,7 +6,7 @@ import { SiteHeader, type HeaderStoreGroup } from "../site-header";
 import { useRouter } from "next/navigation";
 import { PostalFields } from "./postal-fields";
 import { getPhotos, putPhotos } from "./photos";
-import { fetchMarket, saveMarket, deleteMarket, soldMarket } from "./shared-market";
+import { fetchMarket, fetchMarketPhoto, saveMarket, deleteMarket, soldMarket } from "./shared-market";
 import { MarketMap } from "./market-map";
 import { formatARS, listingDistance, listingAreas, sellerContactUrl, validateSellerContact, usedPrinterCities, usedPrinterConditions, type PostalArea, type UsedPrinter, type PrinterCondition } from "@/lib/used-printers";
 import "./marketplace.css";
@@ -49,9 +49,18 @@ function demos(images: Record<string, string>): UsedPrinter[] {
 function CityOptions() { return <>{usedPrinterCities.map(city => <option value={city.label} key={city.label}>{city.label}</option>)}</>; }
 function Photo({ src, alt, className }: { src?: string; alt: string; className?: string }) {
   const [failed, setFailed] = useState(false);
-  // Uploaded photos are browser-local data URLs; examples use existing catalog image URLs.
+  const [objectUrl,setObjectUrl]=useState("");
+  const fromMarket=Boolean(src?.startsWith("/api/impresoras-usadas?foto="));
+  useEffect(()=>{
+    setFailed(false);setObjectUrl("");
+    if(!src||!fromMarket)return;
+    const abort=new AbortController();let url="";
+    void fetchMarketPhoto(src,abort.signal).then(blob=>{if(!abort.signal.aborted){url=URL.createObjectURL(blob);setObjectUrl(url);}}).catch(()=>{if(!abort.signal.aborted)setFailed(true);});
+    return ()=>{abort.abort();if(url)URL.revokeObjectURL(url);};
+  },[src,fromMarket]);
+  const visible=fromMarket?objectUrl:src;
   // eslint-disable-next-line @next/next/no-img-element
-  return src && !failed ? <img className={className} src={src} alt={alt} onError={() => setFailed(true)} /> : <div className={"used-no-photo " + (className ?? "")}><span aria-hidden="true">▧</span><small>Sin foto</small></div>;
+  return visible && !failed ? <img className={className} src={visible} alt={alt} onError={() => setFailed(true)} /> : <div className={"used-no-photo " + (className ?? "")}><span aria-hidden="true">▧</span><small>{fromMarket&&!failed?"Cargando foto…":"Sin foto"}</small></div>;
 }
 async function compressPhoto(file: File): Promise<string> {
   if (!["image/jpeg", "image/png", "image/webp"].includes(file.type) || file.size > 15 * 1024 * 1024) throw new Error("Elegí una imagen JPG, PNG o WebP de hasta 15 MB.");
@@ -109,7 +118,7 @@ function PublishForm({ item, onSave, onClose }: { item?: UsedPrinter; onSave: (i
   }
   return <Popup title={item ? "Editar publicación" : "Publicá tu impresora"} onClose={onClose}>
     <form className="used-form" onSubmit={submit}>
-      <p className="used-muted">La publicación será visible para todos. No incluyas domicilios, rostros ni información privada en las fotos o la descripción.</p>
+      <p className="used-muted">La publicación quedará pendiente de aprobación antes de ser visible para todos. No incluyas domicilios, rostros ni información privada en las fotos o la descripción.</p>
       <div className="used-form-grid">
         <label>Marca<input name="brand" placeholder="Ej. Creality" defaultValue={item?.brand} maxLength={60} required /></label>
         <label>Modelo<input name="model" placeholder="Ej. Ender 3 V2" defaultValue={item?.model} maxLength={90} required /></label>
@@ -125,7 +134,7 @@ function PublishForm({ item, onSave, onClose }: { item?: UsedPrinter; onSave: (i
         <label>Medio de contacto *<select value={contactMethod} onChange={e => setContactMethod(e.target.value as "whatsapp" | "email")}><option value="whatsapp">WhatsApp</option><option value="email">Correo electrónico</option></select></label>
         <label>{contactMethod === "whatsapp" ? "Número con código de país *" : "Correo electrónico *"}<input key={contactMethod} name="contact" type={contactMethod === "email" ? "email" : "tel"} placeholder={contactMethod === "whatsapp" ? "+54 9 …" : "contacto@ejemplo.com"} defaultValue={item?.contact?.method === contactMethod ? item.contact.value : ""} required maxLength={254} /></label>
       </div>
-      <p className="used-muted used-small">Usá un contacto comercial autorizado o de un adulto responsable. Ese contacto será público; no uses un número personal.</p>
+      <p className="used-muted used-small">Usá un contacto comercial autorizado o de un adulto responsable. Ese contacto será público solo después de la aprobación; no uses un número personal.</p>
       <label>Descripción<textarea name="description" rows={3} maxLength={1500} defaultValue={item?.description} required /></label>
       <div className="used-form-grid">
         <label>Accesorios incluidos<textarea name="accessories" maxLength={400} rows={2} defaultValue={item?.accessories} /></label>
@@ -137,7 +146,7 @@ function PublishForm({ item, onSave, onClose }: { item?: UsedPrinter; onSave: (i
       <div className="used-photo-previews">{photos.map((src, i) => <div key={i}><Photo src={src} alt={"Foto " + (i + 1)} /><button type="button" onClick={() => setPhotos(prev => prev.filter((_, index) => index !== i))}>Quitar</button></div>)}</div>
       <label className="used-check"><input type="checkbox" checked={consent} onChange={e=>setConsent(e.target.checked)} required /> Confirmo que tengo autorización para publicar las fotos y el contacto comercial o de un adulto responsable.</label>
       {error && <p className="used-error" role="alert">{error}</p>}
-      <button className="used-primary" disabled={loading || saving} type="submit">{loading ? "Procesando fotos…" : saving ? "Guardando…" : item ? "Guardar cambios" : "Publicar impresora"}</button>
+      <button className="used-primary" disabled={loading || saving} type="submit">{loading ? "Procesando fotos…" : saving ? "Guardando…" : item ? "Guardar cambios" : "Enviar a revisión"}</button>
     </form>
   </Popup>;
 }
@@ -182,7 +191,7 @@ export function UsedPrinterMarketplace({ demoImages, storeMenuGroups, initialQue
   const [activePhoto, setActivePhoto] = useState(0);
   const examples = useMemo(() => demos(demoImages), [demoImages]);
   const localDrafts = useMemo(() => storage.listings.filter(item=>!shared.some(p=>p.id===item.id)).map(item => item.photoStore ? {...item, photos: storedPhotos[item.id] ?? item.photos} : item), [storage.listings,storedPhotos,shared]);
-  const all = useMemo(() => [...shared, ...(tab === "mine" ? localDrafts : []), ...(showDemo ? examples : [])], [shared,localDrafts,tab,examples,showDemo]);
+  const all = useMemo(() => [...shared.filter(item=>tab==="mine"||item.moderationStatus==="approved"), ...(tab === "mine" ? localDrafts : []), ...(showDemo ? examples : [])], [shared,localDrafts,tab,examples,showDemo]);
   const owns = (item: UsedPrinter) => ownedIds.includes(item.id) || localDrafts.some(p=>p.id===item.id);
   const brands = useMemo(() => [...new Set(all.map(p => p.brand))].sort(), [all]);
   const filtered = useMemo(() => {
@@ -204,7 +213,7 @@ export function UsedPrinterMarketplace({ demoImages, storeMenuGroups, initialQue
     await saveMarket(item);
     try { writeStorage({...readStorage(snapshot()), listings:readStorage(snapshot()).listings.filter(p=>p.id!==item.id)}); await putPhotos(item.id,null); } catch { /* the shared publication has already been saved */ }
     try { await refreshMarket(); } catch { setMarketState("error"); }
-    setTab("mine"); resetFilters(); setMessage("Publicación guardada. Ya es visible para todos.");
+    setTab("mine"); resetFilters(); setMessage("Publicación enviada a revisión. Aparecerá en el mercado después de ser aprobada.");
   }
   async function deleteListing(item: UsedPrinter) {
     if (!window.confirm("¿Eliminar esta publicación?")) return;
@@ -236,11 +245,11 @@ export function UsedPrinterMarketplace({ demoImages, storeMenuGroups, initialQue
           {filtered.length ? <div className="used-grid">{filtered.map(item => {
             const distance = listingDistance(item, origin);
             return <article className="used-card" key={item.id}>
-              <div className="used-card-photo"><button className="used-image-button" onClick={() => selectListing(item)} aria-label={"Ver " + item.brand + " " + item.model}><Photo key={item.photos[0]} src={item.photos[0]} alt={item.brand + " " + item.model} /></button><span className="used-card-badge">{item.demo ? "Ejemplo ficticio" : localDrafts.some(d=>d.id===item.id) ? "Borrador local" : item.sold ? "Vendida" : item.condition}</span><button className="used-favorite" aria-label={storage.favorites.includes(item.id) ? "Quitar de favoritos" : "Guardar en favoritos"} aria-pressed={storage.favorites.includes(item.id)} onClick={() => toggleFavorite(item.id)}>{storage.favorites.includes(item.id) ? "♥" : "♡"}</button></div>
+              <div className="used-card-photo"><button className="used-image-button" onClick={() => selectListing(item)} aria-label={"Ver " + item.brand + " " + item.model}><Photo key={item.photos[0]} src={item.photos[0]} alt={item.brand + " " + item.model} /></button><span className="used-card-badge">{item.demo ? "Ejemplo ficticio" : localDrafts.some(d=>d.id===item.id) ? "Borrador local" : item.moderationStatus==="pending" ? "Pendiente de aprobación" : item.moderationStatus==="rejected" ? "Rechazada" : item.sold ? "Vendida" : item.condition}</span><button className="used-favorite" aria-label={storage.favorites.includes(item.id) ? "Quitar de favoritos" : "Guardar en favoritos"} aria-pressed={storage.favorites.includes(item.id)} onClick={() => toggleFavorite(item.id)}>{storage.favorites.includes(item.id) ? "♥" : "♡"}</button></div>
               <div className="used-card-body"><p className="used-muted used-small">{item.type} · {item.condition}</p><button className="used-card-title" onClick={() => selectListing(item)}>{item.brand} {item.model}</button><strong className="used-card-price">{formatARS(item.price)}</strong><p className="used-location">⌖ {listingAreas(item).map(area => area.label).join(" · ")}{distance !== null && <span> · {distance < 1 ? "Misma localidad" : "≈ " + Math.round(distance) + " km"}</span>}</p>{item.warranty && item.warrantyUntil && item.warrantyUntil >= new Date().toLocaleDateString("sv-SE") && <span className="used-warranty-badge">En garantía</span>}{item.hours && <p className="used-muted used-small">{item.hours} h de impresión</p>}<button className="used-secondary used-card-detail" onClick={() => selectListing(item)}>Ver detalles</button></div>
             </article>;
           })}</div> : <div className="used-empty"><h2>{tab === "mine" ? "Todavía no tenés publicaciones" : "No encontramos impresoras"}</h2><p>{tab === "mine" ? "Publicá una impresora para ofrecerla a otros usuarios." : "Probá ampliar la distancia o cambiar los filtros."}</p><button className="used-primary" onClick={tab === "mine" ? () => setForm("new") : resetFilters}>{tab === "mine" ? "Publicar impresora" : "Limpiar filtros"}</button></div>}
-          <p className="used-muted used-small">Las publicaciones son públicas. Tus favoritos y el permiso de edición se conservan en este navegador; los borradores anteriores solo se publican cuando los confirmás.</p>
+          <p className="used-muted used-small">Las publicaciones aparecen públicamente tras la aprobación. Tus favoritos y el permiso de edición se conservan en este navegador; los borradores anteriores solo se publican cuando los confirmás.</p>
         </section>
       </div>
     </div>
@@ -249,11 +258,13 @@ export function UsedPrinterMarketplace({ demoImages, storeMenuGroups, initialQue
       <div className="used-detail"><Photo key={selected.photos[activePhoto]} src={selected.photos[activePhoto]} alt={selected.brand + " " + selected.model} className="used-detail-photo" />
         {selected.photos.length > 1 && <div className="used-photo-previews">{selected.photos.map((src,i) => <button key={i} aria-pressed={i === activePhoto} onClick={() => setActivePhoto(i)}><Photo src={src} alt={"Ver foto " + (i + 1)} /></button>)}</div>}
         <strong className="used-detail-price">{formatARS(selected.price)}</strong><p className="used-muted">{listingAreas(selected).map(area => area.label).join(" · ")} · {selected.condition} · {selected.type}</p>
+        {selected.moderationStatus==="pending"&&<p className="used-status">Pendiente de aprobación. Todavía no es visible para otros visitantes.</p>}
+        {selected.moderationStatus==="rejected"&&<p className="used-status">Publicación rechazada. Podés corregirla y enviarla a revisión nuevamente.</p>}
         {selected.demo && <p className="used-status">Ejemplo ficticio; imagen de referencia del catálogo, no de una impresora en venta.</p>}
         <p>{selected.description}</p><dl className="used-detail-data">{[["Horas de impresión",selected.hours],["Antigüedad",selected.age],["Garantía",selected.warranty && selected.warrantyUntil ? (selected.warrantyUntil >= new Date().toLocaleDateString("sv-SE") ? "Hasta " : "Vencida el ") + selected.warrantyUntil : "Sin garantía informada"],["Accesorios",selected.accessories],["Modificaciones",selected.modifications],["Fallas conocidas",selected.faults],["Último mantenimiento",selected.maintenance]].map(([label,value]) => <div key={label}><dt>{label}</dt><dd>{value || "Sin informar"}</dd></div>)}</dl>
-        {!selected.demo && !selected.sold && !localDrafts.some(d=>d.id===selected.id) && sellerContactUrl(selected.contact) && <a className="used-primary" href={sellerContactUrl(selected.contact)!} target={selected.contact?.method === "whatsapp" ? "_blank" : undefined} rel="noopener noreferrer">Contactar por {selected.contact?.method === "whatsapp" ? "WhatsApp" : "correo electrónico"}</a>}
+        {!selected.demo && !selected.sold && selected.moderationStatus==="approved" && !localDrafts.some(d=>d.id===selected.id) && sellerContactUrl(selected.contact) && <a className="used-primary" href={sellerContactUrl(selected.contact)!} target={selected.contact?.method === "whatsapp" ? "_blank" : undefined} rel="noopener noreferrer">Contactar por {selected.contact?.method === "whatsapp" ? "WhatsApp" : "correo electrónico"}</a>}
         <Link className="used-primary" href={"/?q=" + encodeURIComponent(selected.brand + " " + selected.model)}>Comparar con modelos nuevos</Link>
-        {!selected.demo && owns(selected) && <div className="used-detail-actions"><button className="used-secondary" onClick={() => { setForm(selected); setSelected(null); }}>{localDrafts.some(d=>d.id===selected.id)?"Publicar borrador":"Editar"}</button>{ownedIds.includes(selected.id) && <button className="used-secondary" onClick={() => void toggleSold(selected)}>{selected.sold ? "Reactivar" : "Marcar vendida"}</button>}<button className="used-secondary used-danger" onClick={() => deleteListing(selected)}>Eliminar</button></div>}
+        {!selected.demo && owns(selected) && <div className="used-detail-actions"><button className="used-secondary" onClick={() => { setForm(selected); setSelected(null); }}>{localDrafts.some(d=>d.id===selected.id)?"Publicar borrador":"Editar"}</button>{ownedIds.includes(selected.id) && selected.moderationStatus==="approved" && <button className="used-secondary" onClick={() => void toggleSold(selected)}>{selected.sold ? "Reactivar" : "Marcar vendida"}</button>}<button className="used-secondary used-danger" onClick={() => deleteListing(selected)}>Eliminar</button></div>}
       </div>
     </Popup>}
   </main>;

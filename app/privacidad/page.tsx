@@ -26,7 +26,7 @@ export default function PrivacyPage() {
         </section>
         <section>
           <h2>Publicaciones de impresoras usadas</h2>
-          <p>Los avisos publicados, fotos, localidades aproximadas y contactos comerciales autorizados se guardan en una base de datos compartida y pueden verse públicamente. No publiques domicilios, imágenes de personas ni datos de contacto personales. El navegador conserva un identificador privado que permite editar o eliminar tus avisos; no se comparte con los visitantes. Los borradores anteriores no se publican automáticamente.</p>
+          <p>Los avisos publicados, fotos, localidades aproximadas y contactos comerciales autorizados se guardan en una base de datos compartida y solo pueden verse públicamente después de una aprobación de moderación. Los avisos pendientes y rechazados solo son visibles para su propietario y el equipo de moderación. No publiques domicilios, imágenes de personas ni datos de contacto personales. El navegador conserva un identificador privado que permite editar o eliminar tus avisos; no se comparte con los visitantes. Los borradores anteriores no se publican automáticamente.</p>
         </section>
         <section>
           <h2>Métricas de uso</h2>

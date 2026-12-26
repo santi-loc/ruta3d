@@ -1,0 +1,33 @@
+"use client";
+import Link from "next/link";
+import { useEffect,useState,type FormEvent } from "react";
+import { formatARS, type UsedPrinter } from "@/lib/used-printers";
+import "./panel.css";
+type Listing=UsedPrinter & {revision:number;moderationStatus:"pending"|"approved"|"rejected"};
+const endpoint="/api/moderacion-impresoras";
+const labels={pending:"Pendientes",approved:"Aprobadas",rejected:"Rechazadas"};
+async function send(body:Record<string,unknown>){const r=await fetch(endpoint,{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify(body)});const data=await r.json();if(!r.ok)throw new Error(data.error??"No se pudo completar la operación.");return data;}
+function ReviewCard({item,decide,busy}:{item:Listing;decide:(action:"approve"|"reject",reviewed:boolean)=>void;busy:boolean}){
+  const [show,setShow]=useState(false),[checked,setChecked]=useState(false);
+  return <article className="mod-card"><header><div><span className={`mod-tag ${item.moderationStatus}`}>{labels[item.moderationStatus]}</span><h2>{item.brand} {item.model}</h2><p>{formatARS(item.price)} · {item.type} · {item.condition}</p></div><small>{new Date(item.createdAt).toLocaleDateString("es-AR")}</small></header>
+  <dl><div><dt>Localidades</dt><dd>{item.areas?.map(a=>a.label).join(" · ")??item.city}</dd></div><div><dt>Antigüedad</dt><dd>{item.age||"No informada"}</dd></div><div><dt>Contacto autorizado</dt><dd>{item.contact?.method==="whatsapp"?"WhatsApp":"Correo"} · {item.contact?.value??"No informado"}</dd></div></dl>
+  <p className="mod-description">{item.description}</p><dl>{[["Accesorios",item.accessories],["Modificaciones",item.modifications],["Fallas",item.faults],["Mantenimiento",item.maintenance]].filter(([,value])=>value).map(([label,value])=><div key={label}><dt>{label}</dt><dd>{value}</dd></div>)}</dl>
+  <div className="mod-photos"><strong>{item.photos.length} {item.photos.length===1?"foto":"fotos"} sin vista previa</strong><p>Las imágenes no se muestran automáticamente. Pedí a un adulto responsable que revise cualquier contenido desconocido o sospechoso.</p><button className="mod-secondary" onClick={()=>{setShow(!show);setChecked(false)}}>{show?"Ocultar fotos":"Revisión de fotos por adulto responsable"}</button>{show&&<div className="mod-images">{item.photos.map((photo,i)=><figure key={photo}><img src={photo} alt={`Foto ${i+1} de la publicación`} loading="lazy"/><figcaption>Foto {i+1}</figcaption></figure>)}</div>}</div>
+  {item.moderationStatus!=="approved"&&show&&<label className="mod-check"><input type="checkbox" checked={checked} onChange={e=>setChecked(e.target.checked)}/> Un adulto responsable revisó todas las fotos y el texto; no contienen datos privados ni contenido inapropiado.</label>}
+  <footer>{item.moderationStatus!=="approved"&&<button className="mod-primary" disabled={busy||!checked} onClick={()=>decide("approve",checked)}>Aprobar y publicar</button>}{item.moderationStatus!=="rejected"&&<button className="mod-danger" disabled={busy} onClick={()=>decide("reject",false)}>{item.moderationStatus==="approved"?"Retirar publicación":"Rechazar"}</button>}</footer></article>;
+}
+export function ModerationPanel(){
+ const [state,setState]=useState<"loading"|"locked"|"ready"|"unconfigured"|"error">("loading"),[password,setPassword]=useState(""),[list,setList]=useState<Listing[]>([]),[tab,setTab]=useState<keyof typeof labels>("pending"),[message,setMessage]=useState(""),[busy,setBusy]=useState(false);
+ async function load(){try{const r=await fetch(endpoint,{cache:"no-store"});const d=await r.json();if(r.status===401){setState("locked");setList([]);return;}if(d.configured===false){setState("unconfigured");return;}if(!r.ok)throw new Error(d.error);setList(d.listings);setState("ready");}catch{setState("error");}}
+ useEffect(()=>{void load()},[]);
+ async function login(e:FormEvent){e.preventDefault();setBusy(true);setMessage("");try{await send({action:"login",password});setPassword("");await load()}catch(e){setMessage(e instanceof Error?e.message:"No se pudo ingresar.")}finally{setBusy(false)}}
+ async function decide(item:Listing,action:"approve"|"reject",reviewed:boolean){setBusy(true);setMessage("");try{await send({action,id:item.id,revision:item.revision,reviewed});setMessage(action==="approve"?"Publicación aprobada. Ya es visible en el mercado.":"Publicación rechazada y oculta para el público.");await load()}catch(e){setMessage(e instanceof Error?e.message:"No se pudo guardar.");await load()}finally{setBusy(false)}}
+ return <main className="mod-shell"><div className="mod-top"><Link href="/impresoras-usadas">← Volver al mercado</Link>{state==="ready"&&<button className="mod-secondary" onClick={async()=>{await send({action:"logout"});setList([]);setState("locked");setMessage("")}}>Cerrar sesión</button>}</div><div className="mod-heading"><p>RUTA 3D · ADMINISTRACIÓN PRIVADA</p><h1>Moderación de publicaciones</h1><p>Los avisos nuevos y editados no se muestran públicamente hasta que se aprueban.</p></div>
+ {state==="loading"&&<p role="status">Cargando…</p>}
+ {state==="unconfigured"&&<section className="mod-login"><h2>Configuración pendiente</h2><p>Agregá la variable de entorno <code>MARKET_ADMIN_PASSWORD</code> en Vercel, con una contraseña de al menos 16 caracteres y volvé a desplegar. No compartas la clave.</p></section>}
+ {state==="error"&&<section className="mod-login"><p>No se pudo cargar el panel.</p><button onClick={()=>void load()} className="mod-secondary">Reintentar</button></section>}
+ {state==="locked"&&<form className="mod-login" onSubmit={login}><h2>Ingresar al panel</h2><label>Contraseña<input type="password" autoComplete="current-password" value={password} onChange={e=>setPassword(e.target.value)} required/></label><button className="mod-primary" disabled={busy}>Ingresar</button></form>}
+ {message&&<p role="status" className="mod-message">{message}</p>}
+ {state==="ready"&&<><div className="mod-toolbar"><nav aria-label="Estado de revisión">{(Object.keys(labels) as (keyof typeof labels)[]).map(key=><button key={key} aria-pressed={key===tab} onClick={()=>setTab(key)}>{labels[key]} ({list.filter(x=>x.moderationStatus===key).length})</button>)}</nav><button className="mod-secondary" onClick={()=>void load()}>Actualizar</button></div><div className="mod-list">{list.filter(x=>x.moderationStatus===tab).map(item=><ReviewCard key={item.id+":"+item.revision} item={item} busy={busy} decide={(action,reviewed)=>void decide(item,action,reviewed)}/>)}{!list.some(x=>x.moderationStatus===tab)&&<section className="mod-empty"><h2>No hay publicaciones {labels[tab].toLowerCase()}</h2><p>Los avisos aparecerán acá cuando corresponda.</p></section>}</div></>}
+ </main>;
+}

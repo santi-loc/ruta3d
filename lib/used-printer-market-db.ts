@@ -13,6 +13,10 @@ export async function marketDb() {
   const sql = neon(process.env.DATABASE_URL);
   if (!schema) schema = sql.transaction([
     sql`CREATE TABLE IF NOT EXISTS used_printer_listings (id UUID PRIMARY KEY, owner_hash TEXT NOT NULL, payload JSONB, published BOOLEAN NOT NULL DEFAULT FALSE, sold BOOLEAN NOT NULL DEFAULT FALSE, created_at TIMESTAMPTZ NOT NULL DEFAULT NOW())`,
+    sql`ALTER TABLE used_printer_listings ADD COLUMN IF NOT EXISTS moderation_status TEXT NOT NULL DEFAULT 'pending'`,
+    sql`ALTER TABLE used_printer_listings ADD COLUMN IF NOT EXISTS moderation_revision INTEGER NOT NULL DEFAULT 0`,
+    sql`UPDATE used_printer_listings SET published=FALSE WHERE published AND moderation_status<>'approved'`,
+    sql`CREATE INDEX IF NOT EXISTS used_printer_moderation_idx ON used_printer_listings(moderation_status,created_at)`,
     sql`CREATE INDEX IF NOT EXISTS used_printer_owner_idx ON used_printer_listings(owner_hash)`,
     sql`CREATE TABLE IF NOT EXISTS used_printer_photos (id UUID PRIMARY KEY, listing_id UUID NOT NULL REFERENCES used_printer_listings(id) ON DELETE CASCADE, content TEXT NOT NULL, created_at TIMESTAMPTZ NOT NULL DEFAULT NOW())`,
     sql`CREATE INDEX IF NOT EXISTS used_printer_photo_listing_idx ON used_printer_photos(listing_id)`,
@@ -52,14 +56,14 @@ export function validateListing(input: unknown, id: string, photoIds: string[]):
 
 // Short-lived pseudonymous rate limits protect the public upload endpoint without storing addresses.
 export async function enforceMarketRate(sql: NeonQueryFunction<false,false>, request: Request, action: string) {
-  const limit = action === "draft" ? 12 : action === "photo" ? 240 : 90;
+  const limit = action === "admin-login" ? 8 : action === "draft" ? 12 : action === "photo" ? 240 : 90;
   const ip = (request.headers.get("x-vercel-forwarded-for") ?? request.headers.get("x-forwarded-for") ?? "local").split(",")[0].trim();
   const bucket = createHmac("sha256",process.env.DATABASE_URL!).update(`${ip}:${action}:${Math.floor(Date.now()/3600000)}`).digest("hex");
   const [row] = await sql`INSERT INTO used_printer_rate_limits(bucket,count,expires_at) VALUES (${bucket},1,NOW()+INTERVAL '2 hours') ON CONFLICT (bucket) DO UPDATE SET count=used_printer_rate_limits.count+1 WHERE used_printer_rate_limits.count<${limit} RETURNING count`;
   if (!row) throw new MarketError("Demasiadas solicitudes. Volvé a intentar más tarde.",429);
   if (action === "draft") {
     await sql`DELETE FROM used_printer_rate_limits WHERE expires_at<NOW()`;
-    await sql`DELETE FROM used_printer_listings WHERE NOT published AND created_at<NOW()-INTERVAL '2 days'`;
-    await sql`DELETE FROM used_printer_photos p USING used_printer_listings l WHERE l.id=p.listing_id AND l.published AND p.created_at<NOW()-INTERVAL '2 days' AND NOT (l.payload->'photos' ? p.id::text)`;
+    await sql`DELETE FROM used_printer_listings WHERE payload IS NULL AND created_at<NOW()-INTERVAL '2 days'`;
+    await sql`DELETE FROM used_printer_photos p USING used_printer_listings l WHERE l.id=p.listing_id AND l.payload IS NOT NULL AND p.created_at<NOW()-INTERVAL '2 days' AND NOT (l.payload->'photos' ? p.id::text)`;
   }
 }
