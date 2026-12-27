@@ -5,7 +5,7 @@
     "baseUrl": "https://creaxis.com.ar",
     "apiPath": "/wp-json/wc/store/v1/products"
   },
-  "scrapedAt": "2026-11-09T18:32:24.358Z",
+  "scrapedAt": "2026-12-27T15:11:28.851Z",
   "source": "https://creaxis.com.ar/wp-json/wc/store/v1/products",
   "pages": [
     {
@@ -17,8 +17,8 @@
     {
       "page": 2,
       "url": "https://creaxis.com.ar/wp-json/wc/store/v1/products?per_page=100&page=2",
-      "found": 15,
-      "added": 15
+      "found": 43,
+      "added": 43
     }
   ],
   "products": [
@@ -60,7 +60,7 @@
       "purchaseModes": [
         "Entrega inmediata"
       ],
-      "stock": 9,
+      "stock": 6,
       "stockLabel": "En stock",
       "available": true,
       "brand": "Anycubic",
@@ -84,12 +84,10 @@
       "currency": "ARS",
       "previousPrice": null,
       "transferPrice": 25200,
-      "purchaseModes": [
-        "Entrega inmediata"
-      ],
-      "stock": 5,
-      "stockLabel": "En stock",
-      "available": true,
+      "purchaseModes": [],
+      "stock": null,
+      "stockLabel": "Consultar",
+      "available": false,
       "brand": "Anycubic",
       "tags": [
         "Anycubic",
@@ -107,16 +105,14 @@
       "domain": "creaxis.com.ar",
       "name": "Bambu Lab A1",
       "category": "Impresoras",
-      "price": 1160900,
+      "price": 996900,
       "currency": "ARS",
       "previousPrice": null,
       "transferPrice": 851900,
-      "purchaseModes": [
-        "Entrega inmediata"
-      ],
-      "stock": 5,
-      "stockLabel": "En stock",
-      "available": true,
+      "purchaseModes": [],
+      "stock": null,
+      "stockLabel": "Consultar",
+      "available": false,
       "brand": "Bambu Lab",
       "tags": [
         "Bambu Lab"
@@ -133,15 +129,15 @@
       "domain": "creaxis.com.ar",
       "name": "Bambu Lab A1 Combo",
       "category": "Impresoras",
-      "price": 1754900,
+      "price": 1506900,
       "currency": "ARS",
       "previousPrice": null,
       "transferPrice": 1287900,
       "purchaseModes": [
         "Entrega inmediata"
       ],
-      "stock": 1,
-      "stockLabel": "Pocas unidades",
+      "stock": 12,
+      "stockLabel": "En stock",
       "available": true,
       "brand": "Bambu Lab",
       "tags": [
@@ -159,14 +155,14 @@
       "domain": "creaxis.com.ar",
       "name": "Bambu Lab A1 Combo + 4 Filamentos",
       "category": "Impresoras",
-      "price": 1869900,
+      "price": 1606900,
       "currency": "ARS",
       "previousPrice": null,
       "transferPrice": 1367900,
       "purchaseModes": [
         "Entrega inmediata"
       ],
-      "stock": 6,
+      "stock": 5,
       "stockLabel": "En stock",
       "available": true,
       "brand": "Bambu Lab",
@@ -179,21 +175,47 @@
       "variants": []
     },
     {
+      "id": "creaxis-3395",
+      "sourceProductId": "3395",
+      "store": "Creaxis 3D",
+      "domain": "creaxis.com.ar",
+      "name": "Bambu Lab A1 Combo + 4 Filamentos Bambu Lab",
+      "category": "Impresoras",
+      "price": 1632000,
+      "currency": "ARS",
+      "previousPrice": null,
+      "transferPrice": 1392000,
+      "purchaseModes": [
+        "Entrega inmediata"
+      ],
+      "stock": 1,
+      "stockLabel": "Pocas unidades",
+      "available": true,
+      "brand": "Bambu Lab",
+      "tags": [
+        "Bambu Lab"
+      ],
+      "image": "https://creaxis.com.ar/wp-content/uploads/2025/11/bambulab-a1-combo.webp",
+      "url": "https://creaxis.com.ar/producto/bambu-lab-a1-combo-4-filamentos-bambu-lab/",
+      "scrapedFrom": "https://creaxis.com.ar/wp-json/wc/store/v1/products",
+      "variants": []
+    },
+    {
       "id": "creaxis-732",
       "sourceProductId": "732",
       "store": "Creaxis 3D",
       "domain": "creaxis.com.ar",
       "name": "Bambu Lab A1 Mini",
       "category": "Impresoras",
-      "price": 692900,
+      "price": 667300,
       "currency": "ARS",
       "previousPrice": null,
-      "transferPrice": 508900,
+      "transferPrice": 569900,
       "purchaseModes": [
         "Entrega inmediata"
       ],
-      "stock": 2,
-      "stockLabel": "Pocas unidades",
+      "stock": 5,
+      "stockLabel": "En stock",
       "available": true,
       "brand": "Bambu Lab",
       "tags": [
@@ -211,14 +233,14 @@
       "domain": "creaxis.com.ar",
       "name": "Bambu Lab A1 Mini + 4 Filamentos",
       "category": "Impresoras",
-      "price": 799900,
+      "price": 779500,
       "currency": "ARS",
       "previousPrice": null,
-      "transferPrice": 587900,
+      "transferPrice": 659900,
       "purchaseModes": [
         "Preventa"
       ],
-      "stock": 13,
+      "stock": 6,
       "stockLabel": "En stock",
       "available": true,
       "brand": "Bambu Lab",
@@ -238,15 +260,15 @@
       "domain": "creaxis.com.ar",
       "name": "Bambu Lab A1 Mini Combo",
       "category": "Impresoras",
-      "price": 1265900,
+      "price": 1086900,
       "currency": "ARS",
       "previousPrice": null,
       "transferPrice": 928900,
       "purchaseModes": [
         "Entrega inmediata"
       ],
-      "stock": 5,
-      "stockLabel": "En stock",
+      "stock": 2,
+      "stockLabel": "Pocas unidades",
       "available": true,
       "brand": "Bambu Lab",
       "tags": [
@@ -258,21 +280,47 @@
       "variants": []
     },
     {
+      "id": "creaxis-3425",
+      "sourceProductId": "3425",
+      "store": "Creaxis 3D",
+      "domain": "creaxis.com.ar",
+      "name": "Bambu Lab A1 Mini Combo + 4 Filamentos Bambu Lab Lite",
+      "category": "Impresoras",
+      "price": 1212000,
+      "currency": "ARS",
+      "previousPrice": null,
+      "transferPrice": 1032860,
+      "purchaseModes": [
+        "Entrega inmediata"
+      ],
+      "stock": 1,
+      "stockLabel": "Pocas unidades",
+      "available": true,
+      "brand": "Bambu Lab",
+      "tags": [
+        "Bambu Lab"
+      ],
+      "image": "https://creaxis.com.ar/wp-content/uploads/2026/01/bambulab-a1-mini-combo-color3.webp",
+      "url": "https://creaxis.com.ar/producto/bambu-lab-a1-mini-combo-4-filamentos-bambu-lab-lite/",
+      "scrapedFrom": "https://creaxis.com.ar/wp-json/wc/store/v1/products",
+      "variants": []
+    },
+    {
       "id": "creaxis-2752",
       "sourceProductId": "2752",
       "store": "Creaxis 3D",
       "domain": "creaxis.com.ar",
       "name": "Bambu Lab A1 Mini Combo + 5 Filamentos",
       "category": "Impresoras",
-      "price": 1415900,
+      "price": 1235880,
       "currency": "ARS",
       "previousPrice": null,
       "transferPrice": 1029900,
       "purchaseModes": [
         "Entrega inmediata"
       ],
-      "stock": 5,
-      "stockLabel": "En stock",
+      "stock": 2,
+      "stockLabel": "Pocas unidades",
       "available": true,
       "brand": "Bambu Lab",
       "tags": [
@@ -338,7 +386,7 @@
       "domain": "creaxis.com.ar",
       "name": "Bambu Lab AMS Lite",
       "category": "Impresoras",
-      "price": 850900,
+      "price": 730900,
       "currency": "ARS",
       "previousPrice": null,
       "transferPrice": 673900,
@@ -364,14 +412,16 @@
       "domain": "creaxis.com.ar",
       "name": "Bambu Lab P1S Combo con AMS",
       "category": "Impresoras",
-      "price": 2419900,
+      "price": 2076900,
       "currency": "ARS",
       "previousPrice": null,
       "transferPrice": 1774900,
-      "purchaseModes": [],
-      "stock": null,
-      "stockLabel": "Consultar",
-      "available": false,
+      "purchaseModes": [
+        "Entrega inmediata"
+      ],
+      "stock": 5,
+      "stockLabel": "En stock",
+      "available": true,
       "brand": "Bambu Lab",
       "tags": [
         "Bambu Lab"
@@ -388,7 +438,7 @@
       "domain": "creaxis.com.ar",
       "name": "Bambu Lab P2S Combo con AMS 2 Pro",
       "category": "Impresoras",
-      "price": 3595900,
+      "price": 3086900,
       "currency": "ARS",
       "previousPrice": null,
       "transferPrice": 2638900,
@@ -406,21 +456,75 @@
       "variants": []
     },
     {
+      "id": "creaxis-3240",
+      "sourceProductId": "3240",
+      "store": "Creaxis 3D",
+      "domain": "creaxis.com.ar",
+      "name": "Bambu Lab PLA Basic Amarillo 1kg",
+      "category": "Filamentos",
+      "price": 44388,
+      "currency": "ARS",
+      "previousPrice": null,
+      "transferPrice": 36990,
+      "purchaseModes": [
+        "Entrega inmediata"
+      ],
+      "stock": 3,
+      "stockLabel": "Pocas unidades",
+      "available": true,
+      "brand": "Bambu Lab",
+      "tags": [
+        "Bambu Lab",
+        "PLA",
+        "1kg"
+      ],
+      "image": "https://creaxis.com.ar/wp-content/uploads/2026/12/Bambu-lab-pla-basic-amarillo.webp",
+      "url": "https://creaxis.com.ar/producto/bambu-lab-pla-basic-amarillo-1kg/",
+      "scrapedFrom": "https://creaxis.com.ar/wp-json/wc/store/v1/products",
+      "variants": []
+    },
+    {
+      "id": "creaxis-3354",
+      "sourceProductId": "3354",
+      "store": "Creaxis 3D",
+      "domain": "creaxis.com.ar",
+      "name": "Bambu Lab PLA Basic Azul 1kg",
+      "category": "Filamentos",
+      "price": 44388,
+      "currency": "ARS",
+      "previousPrice": null,
+      "transferPrice": 36990,
+      "purchaseModes": [],
+      "stock": null,
+      "stockLabel": "Consultar",
+      "available": false,
+      "brand": "Bambu Lab",
+      "tags": [
+        "Bambu Lab",
+        "PLA",
+        "1kg"
+      ],
+      "image": "https://creaxis.com.ar/wp-content/uploads/2026/12/Filamento-bambu-lab-basic-azul.webp",
+      "url": "https://creaxis.com.ar/producto/bambu-lab-pla-basic-azul-1kg/",
+      "scrapedFrom": "https://creaxis.com.ar/wp-json/wc/store/v1/products",
+      "variants": []
+    },
+    {
       "id": "creaxis-2715",
       "sourceProductId": "2715",
       "store": "Creaxis 3D",
       "domain": "creaxis.com.ar",
       "name": "Bambu Lab PLA Basic Azul Gris 1kg",
       "category": "Filamentos",
-      "price": 38280,
+      "price": 44388,
       "currency": "ARS",
       "previousPrice": null,
-      "transferPrice": 31900,
+      "transferPrice": 36990,
       "purchaseModes": [
         "Entrega inmediata"
       ],
-      "stock": 5,
-      "stockLabel": "En stock",
+      "stock": 3,
+      "stockLabel": "Pocas unidades",
       "available": true,
       "brand": "Bambu Lab",
       "tags": [
@@ -440,16 +544,14 @@
       "domain": "creaxis.com.ar",
       "name": "Bambu Lab PLA Basic Beige 1kg",
       "category": "Filamentos",
-      "price": 38280,
+      "price": 44388,
       "currency": "ARS",
       "previousPrice": null,
-      "transferPrice": 31900,
-      "purchaseModes": [
-        "Entrega inmediata"
-      ],
-      "stock": 4,
-      "stockLabel": "En stock",
-      "available": true,
+      "transferPrice": 36990,
+      "purchaseModes": [],
+      "stock": null,
+      "stockLabel": "Consultar",
+      "available": false,
       "brand": "Bambu Lab",
       "tags": [
         "Bambu Lab",
@@ -462,20 +564,76 @@
       "variants": []
     },
     {
+      "id": "creaxis-3356",
+      "sourceProductId": "3356",
+      "store": "Creaxis 3D",
+      "domain": "creaxis.com.ar",
+      "name": "Bambu Lab PLA Basic Brisa Ártica 1kg",
+      "category": "Filamentos",
+      "price": 44388,
+      "currency": "ARS",
+      "previousPrice": null,
+      "transferPrice": 36990,
+      "purchaseModes": [
+        "Entrega inmediata"
+      ],
+      "stock": 2,
+      "stockLabel": "Pocas unidades",
+      "available": true,
+      "brand": "Bambu Lab",
+      "tags": [
+        "Bambu Lab",
+        "PLA",
+        "1kg"
+      ],
+      "image": "https://creaxis.com.ar/wp-content/uploads/2026/12/Filamento-bambu-lab-basic-Brisa-Artica.webp",
+      "url": "https://creaxis.com.ar/producto/bambu-lab-pla-basic-brisa-artica-1kg/",
+      "scrapedFrom": "https://creaxis.com.ar/wp-json/wc/store/v1/products",
+      "variants": []
+    },
+    {
+      "id": "creaxis-3244",
+      "sourceProductId": "3244",
+      "store": "Creaxis 3D",
+      "domain": "creaxis.com.ar",
+      "name": "Bambu Lab PLA Basic Brisa Solar 1kg",
+      "category": "Filamentos",
+      "price": 44388,
+      "currency": "ARS",
+      "previousPrice": null,
+      "transferPrice": 36990,
+      "purchaseModes": [
+        "Entrega inmediata"
+      ],
+      "stock": 2,
+      "stockLabel": "Pocas unidades",
+      "available": true,
+      "brand": "Bambu Lab",
+      "tags": [
+        "Bambu Lab",
+        "PLA",
+        "1kg"
+      ],
+      "image": "https://creaxis.com.ar/wp-content/uploads/2026/12/bambu-lab-basic-pla-brisa-solar.webp",
+      "url": "https://creaxis.com.ar/producto/bambu-lab-pla-basic-brisa-solar-1kg/",
+      "scrapedFrom": "https://creaxis.com.ar/wp-json/wc/store/v1/products",
+      "variants": []
+    },
+    {
       "id": "creaxis-2714",
       "sourceProductId": "2714",
       "store": "Creaxis 3D",
       "domain": "creaxis.com.ar",
       "name": "Bambu Lab PLA Basic Gris 1kg",
       "category": "Filamentos",
-      "price": 38280,
+      "price": 44388,
       "currency": "ARS",
       "previousPrice": null,
-      "transferPrice": 31900,
+      "transferPrice": 36990,
       "purchaseModes": [
         "Entrega inmediata"
       ],
-      "stock": 5,
+      "stock": 4,
       "stockLabel": "En stock",
       "available": true,
       "brand": "Bambu Lab",
@@ -490,21 +648,49 @@
       "variants": []
     },
     {
+      "id": "creaxis-3241",
+      "sourceProductId": "3241",
+      "store": "Creaxis 3D",
+      "domain": "creaxis.com.ar",
+      "name": "Bambu Lab PLA Basic Hot Rosa 1kg",
+      "category": "Filamentos",
+      "price": 44388,
+      "currency": "ARS",
+      "previousPrice": null,
+      "transferPrice": 36990,
+      "purchaseModes": [
+        "Entrega inmediata"
+      ],
+      "stock": 2,
+      "stockLabel": "Pocas unidades",
+      "available": true,
+      "brand": "Bambu Lab",
+      "tags": [
+        "Bambu Lab",
+        "PLA",
+        "1kg"
+      ],
+      "image": "https://creaxis.com.ar/wp-content/uploads/2026/12/bambu-lab-pla-basic-hot-pink-rosa-neon.webp",
+      "url": "https://creaxis.com.ar/producto/bambu-lab-pla-basic-hot-rosa-1kg/",
+      "scrapedFrom": "https://creaxis.com.ar/wp-json/wc/store/v1/products",
+      "variants": []
+    },
+    {
       "id": "creaxis-2710",
       "sourceProductId": "2710",
       "store": "Creaxis 3D",
       "domain": "creaxis.com.ar",
       "name": "Bambu Lab PLA Basic Marrón 1kg",
       "category": "Filamentos",
-      "price": 38280,
+      "price": 44388,
       "currency": "ARS",
       "previousPrice": null,
-      "transferPrice": 31900,
+      "transferPrice": 36990,
       "purchaseModes": [
         "Entrega inmediata"
       ],
-      "stock": 5,
-      "stockLabel": "En stock",
+      "stock": 2,
+      "stockLabel": "Pocas unidades",
       "available": true,
       "brand": "Bambu Lab",
       "tags": [
@@ -518,20 +704,48 @@
       "variants": []
     },
     {
+      "id": "creaxis-3242",
+      "sourceProductId": "3242",
+      "store": "Creaxis 3D",
+      "domain": "creaxis.com.ar",
+      "name": "Bambu Lab PLA Basic Naranja 1kg",
+      "category": "Filamentos",
+      "price": 44388,
+      "currency": "ARS",
+      "previousPrice": null,
+      "transferPrice": 36990,
+      "purchaseModes": [
+        "Entrega inmediata"
+      ],
+      "stock": 5,
+      "stockLabel": "En stock",
+      "available": true,
+      "brand": "Bambu Lab",
+      "tags": [
+        "Bambu Lab",
+        "PLA",
+        "1kg"
+      ],
+      "image": "https://creaxis.com.ar/wp-content/uploads/2026/12/bambu-lab-pla-basic-naranja.webp",
+      "url": "https://creaxis.com.ar/producto/bambu-lab-pla-basic-naranja-1kg/",
+      "scrapedFrom": "https://creaxis.com.ar/wp-json/wc/store/v1/products",
+      "variants": []
+    },
+    {
       "id": "creaxis-2716",
       "sourceProductId": "2716",
       "store": "Creaxis 3D",
       "domain": "creaxis.com.ar",
       "name": "Bambu Lab PLA Basic Negro 1kg",
       "category": "Filamentos",
-      "price": 38280,
+      "price": 44388,
       "currency": "ARS",
       "previousPrice": null,
-      "transferPrice": 31900,
+      "transferPrice": 36990,
       "purchaseModes": [
         "Entrega inmediata"
       ],
-      "stock": 10,
+      "stock": 5,
       "stockLabel": "En stock",
       "available": true,
       "brand": "Bambu Lab",
@@ -546,22 +760,48 @@
       "variants": []
     },
     {
+      "id": "creaxis-3355",
+      "sourceProductId": "3355",
+      "store": "Creaxis 3D",
+      "domain": "creaxis.com.ar",
+      "name": "Bambu Lab PLA Basic Pumpkin Naranja 1kg",
+      "category": "Filamentos",
+      "price": 44388,
+      "currency": "ARS",
+      "previousPrice": null,
+      "transferPrice": 36990,
+      "purchaseModes": [
+        "Entrega inmediata"
+      ],
+      "stock": 1,
+      "stockLabel": "Pocas unidades",
+      "available": true,
+      "brand": "Bambu Lab",
+      "tags": [
+        "Bambu Lab",
+        "PLA",
+        "1kg"
+      ],
+      "image": "https://creaxis.com.ar/wp-content/uploads/2026/12/Filamento-bambu-lab-basic-pumpkin-Naranja.webp",
+      "url": "https://creaxis.com.ar/producto/bambu-lab-pla-basic-pumpkin-naranja-1kg/",
+      "scrapedFrom": "https://creaxis.com.ar/wp-json/wc/store/v1/products",
+      "variants": []
+    },
+    {
       "id": "creaxis-2712",
       "sourceProductId": "2712",
       "store": "Creaxis 3D",
       "domain": "creaxis.com.ar",
       "name": "Bambu Lab PLA Basic Rojo 1kg",
       "category": "Filamentos",
-      "price": 38280,
+      "price": 44388,
       "currency": "ARS",
       "previousPrice": null,
-      "transferPrice": 31900,
-      "purchaseModes": [
-        "Entrega inmediata"
-      ],
-      "stock": 5,
-      "stockLabel": "En stock",
-      "available": true,
+      "transferPrice": 36990,
+      "purchaseModes": [],
+      "stock": null,
+      "stockLabel": "Consultar",
+      "available": false,
       "brand": "Bambu Lab",
       "tags": [
         "Bambu Lab",
@@ -574,16 +814,16 @@
       "variants": []
     },
     {
-      "id": "creaxis-2713",
-      "sourceProductId": "2713",
+      "id": "creaxis-3243",
+      "sourceProductId": "3243",
       "store": "Creaxis 3D",
       "domain": "creaxis.com.ar",
-      "name": "Bambu Lab PLA Basic Verde 1kg",
+      "name": "Bambu Lab PLA Basic Sunflower Amarillo 1kg",
       "category": "Filamentos",
-      "price": 38280,
+      "price": 44388,
       "currency": "ARS",
       "previousPrice": null,
-      "transferPrice": 31900,
+      "transferPrice": 36990,
       "purchaseModes": [
         "Entrega inmediata"
       ],
@@ -596,8 +836,197 @@
         "PLA",
         "1kg"
       ],
+      "image": "https://creaxis.com.ar/wp-content/uploads/2026/12/bambu-lab-pla-basic-sunflower-amarillo.webp",
+      "url": "https://creaxis.com.ar/producto/bambu-lab-pla-basic-sunflower-amarillo-1kg/",
+      "scrapedFrom": "https://creaxis.com.ar/wp-json/wc/store/v1/products",
+      "variants": []
+    },
+    {
+      "id": "creaxis-2713",
+      "sourceProductId": "2713",
+      "store": "Creaxis 3D",
+      "domain": "creaxis.com.ar",
+      "name": "Bambu Lab PLA Basic Verde 1kg",
+      "category": "Filamentos",
+      "price": 44388,
+      "currency": "ARS",
+      "previousPrice": null,
+      "transferPrice": 36990,
+      "purchaseModes": [],
+      "stock": null,
+      "stockLabel": "Consultar",
+      "available": false,
+      "brand": "Bambu Lab",
+      "tags": [
+        "Bambu Lab",
+        "PLA",
+        "1kg"
+      ],
       "image": "https://creaxis.com.ar/wp-content/uploads/2026/10/Bobina-Bambu-Lab-y-Objeto-Verde.webp",
       "url": "https://creaxis.com.ar/producto/bambu-lab-pla-basic-verde-1kg/",
+      "scrapedFrom": "https://creaxis.com.ar/wp-json/wc/store/v1/products",
+      "variants": []
+    },
+    {
+      "id": "creaxis-3246",
+      "sourceProductId": "3246",
+      "store": "Creaxis 3D",
+      "domain": "creaxis.com.ar",
+      "name": "Bambu Lab PLA Lite Amarillo Girasol 1kg",
+      "category": "Filamentos",
+      "price": 31188,
+      "currency": "ARS",
+      "previousPrice": null,
+      "transferPrice": 25990,
+      "purchaseModes": [],
+      "stock": null,
+      "stockLabel": "Consultar",
+      "available": false,
+      "brand": "Bambu Lab",
+      "tags": [
+        "Bambu Lab",
+        "PLA",
+        "1kg"
+      ],
+      "image": "https://creaxis.com.ar/wp-content/uploads/2026/12/bambu-lab-pla-liteamarillo-girasol.webp",
+      "url": "https://creaxis.com.ar/producto/bambu-lab-pla-lite-amarillo-girasol-1kg/",
+      "scrapedFrom": "https://creaxis.com.ar/wp-json/wc/store/v1/products",
+      "variants": []
+    },
+    {
+      "id": "creaxis-3247",
+      "sourceProductId": "3247",
+      "store": "Creaxis 3D",
+      "domain": "creaxis.com.ar",
+      "name": "Bambu Lab PLA Lite Beige Mate 1kg",
+      "category": "Filamentos",
+      "price": 31188,
+      "currency": "ARS",
+      "previousPrice": null,
+      "transferPrice": 25990,
+      "purchaseModes": [],
+      "stock": null,
+      "stockLabel": "Consultar",
+      "available": false,
+      "brand": "Bambu Lab",
+      "tags": [
+        "Bambu Lab",
+        "PLA",
+        "1kg",
+        "Mate"
+      ],
+      "image": "https://creaxis.com.ar/wp-content/uploads/2026/12/bambu-lab-pla-lite-beige-mate.webp",
+      "url": "https://creaxis.com.ar/producto/bambu-lab-pla-lite-beige-mate-1kg/",
+      "scrapedFrom": "https://creaxis.com.ar/wp-json/wc/store/v1/products",
+      "variants": []
+    },
+    {
+      "id": "creaxis-3248",
+      "sourceProductId": "3248",
+      "store": "Creaxis 3D",
+      "domain": "creaxis.com.ar",
+      "name": "Bambu Lab PLA Lite Blanco 1kg",
+      "category": "Filamentos",
+      "price": 31188,
+      "currency": "ARS",
+      "previousPrice": null,
+      "transferPrice": 25990,
+      "purchaseModes": [],
+      "stock": null,
+      "stockLabel": "Consultar",
+      "available": false,
+      "brand": "Bambu Lab",
+      "tags": [
+        "Bambu Lab",
+        "PLA",
+        "1kg"
+      ],
+      "image": "https://creaxis.com.ar/wp-content/uploads/2026/12/bambu-lab-pla-lite-blanco1.webp",
+      "url": "https://creaxis.com.ar/producto/bambu-lab-pla-lite-blanco-1kg/",
+      "scrapedFrom": "https://creaxis.com.ar/wp-json/wc/store/v1/products",
+      "variants": []
+    },
+    {
+      "id": "creaxis-3249",
+      "sourceProductId": "3249",
+      "store": "Creaxis 3D",
+      "domain": "creaxis.com.ar",
+      "name": "Bambu Lab PLA Lite Gris 1kg",
+      "category": "Filamentos",
+      "price": 31188,
+      "currency": "ARS",
+      "previousPrice": null,
+      "transferPrice": 25990,
+      "purchaseModes": [
+        "Entrega inmediata"
+      ],
+      "stock": 16,
+      "stockLabel": "En stock",
+      "available": true,
+      "brand": "Bambu Lab",
+      "tags": [
+        "Bambu Lab",
+        "PLA",
+        "1kg"
+      ],
+      "image": "https://creaxis.com.ar/wp-content/uploads/2026/12/bambu-lab-pla-lite-gris.webp",
+      "url": "https://creaxis.com.ar/producto/bambu-lab-pla-lite-gris-1kg/",
+      "scrapedFrom": "https://creaxis.com.ar/wp-json/wc/store/v1/products",
+      "variants": []
+    },
+    {
+      "id": "creaxis-3245",
+      "sourceProductId": "3245",
+      "store": "Creaxis 3D",
+      "domain": "creaxis.com.ar",
+      "name": "Bambu Lab PLA Lite Marrón Cacao 1kg",
+      "category": "Filamentos",
+      "price": 31188,
+      "currency": "ARS",
+      "previousPrice": null,
+      "transferPrice": 25990,
+      "purchaseModes": [],
+      "stock": null,
+      "stockLabel": "Consultar",
+      "available": false,
+      "brand": "Bambu Lab",
+      "tags": [
+        "Bambu Lab",
+        "PLA Mate",
+        "PLA",
+        "1kg",
+        "Mate"
+      ],
+      "image": "https://creaxis.com.ar/wp-content/uploads/2026/12/bambu-lab-pla-basic-marron-cacao.webp",
+      "url": "https://creaxis.com.ar/producto/bambu-lab-pla-lite-marron-cacao-1kg/",
+      "scrapedFrom": "https://creaxis.com.ar/wp-json/wc/store/v1/products",
+      "variants": []
+    },
+    {
+      "id": "creaxis-3250",
+      "sourceProductId": "3250",
+      "store": "Creaxis 3D",
+      "domain": "creaxis.com.ar",
+      "name": "Bambu Lab PLA Lite Negro 1kg",
+      "category": "Filamentos",
+      "price": 31188,
+      "currency": "ARS",
+      "previousPrice": null,
+      "transferPrice": 25990,
+      "purchaseModes": [
+        "Entrega inmediata"
+      ],
+      "stock": 12,
+      "stockLabel": "En stock",
+      "available": true,
+      "brand": "Bambu Lab",
+      "tags": [
+        "Bambu Lab",
+        "PLA",
+        "1kg"
+      ],
+      "image": "https://creaxis.com.ar/wp-content/uploads/2026/12/bambu-lab-pla-lite-negro.webp",
+      "url": "https://creaxis.com.ar/producto/bambu-lab-pla-lite-negro-1kg/",
       "scrapedFrom": "https://creaxis.com.ar/wp-json/wc/store/v1/products",
       "variants": []
     },
@@ -615,7 +1044,7 @@
       "purchaseModes": [
         "Entrega inmediata"
       ],
-      "stock": 10,
+      "stock": 7,
       "stockLabel": "En stock",
       "available": true,
       "brand": "Creality",
@@ -692,12 +1121,10 @@
       "currency": "ARS",
       "previousPrice": null,
       "transferPrice": 45500,
-      "purchaseModes": [
-        "Entrega inmediata"
-      ],
-      "stock": 1,
-      "stockLabel": "Pocas unidades",
-      "available": true,
+      "purchaseModes": [],
+      "stock": null,
+      "stockLabel": "Consultar",
+      "available": false,
       "brand": "Creality",
       "tags": [
         "Creality",
@@ -769,16 +1196,14 @@
       "domain": "creaxis.com.ar",
       "name": "Creality Ender 3 V3 SE",
       "category": "Impresoras",
-      "price": 513700,
+      "price": 459900,
       "currency": "ARS",
       "previousPrice": null,
-      "transferPrice": 399900,
-      "purchaseModes": [
-        "Entrega inmediata"
-      ],
-      "stock": 9,
-      "stockLabel": "En stock",
-      "available": true,
+      "transferPrice": 379900,
+      "purchaseModes": [],
+      "stock": null,
+      "stockLabel": "Consultar",
+      "available": false,
       "brand": "Creality",
       "tags": [
         "Creality"
@@ -795,10 +1220,10 @@
       "domain": "creaxis.com.ar",
       "name": "Creality Ender PLA Azul 1kg",
       "category": "Filamentos",
-      "price": 23988,
+      "price": 26388,
       "currency": "ARS",
       "previousPrice": null,
-      "transferPrice": 19990,
+      "transferPrice": 21990,
       "purchaseModes": [],
       "stock": null,
       "stockLabel": "Consultar",
@@ -821,14 +1246,14 @@
       "domain": "creaxis.com.ar",
       "name": "Creality Ender PLA Gris 1kg",
       "category": "Filamentos",
-      "price": 23988,
+      "price": 26388,
       "currency": "ARS",
       "previousPrice": null,
-      "transferPrice": 19990,
+      "transferPrice": 21990,
       "purchaseModes": [
         "Entrega inmediata"
       ],
-      "stock": 12,
+      "stock": 11,
       "stockLabel": "En stock",
       "available": true,
       "brand": "Creality",
@@ -849,10 +1274,10 @@
       "domain": "creaxis.com.ar",
       "name": "Creality Ender PLA Negro 1kg",
       "category": "Filamentos",
-      "price": 23988,
+      "price": 26388,
       "currency": "ARS",
       "previousPrice": null,
-      "transferPrice": 19990,
+      "transferPrice": 21990,
       "purchaseModes": [],
       "stock": null,
       "stockLabel": "Consultar",
@@ -1005,8 +1430,8 @@
       "purchaseModes": [
         "Entrega inmediata"
       ],
-      "stock": 8,
-      "stockLabel": "En stock",
+      "stock": 2,
+      "stockLabel": "Pocas unidades",
       "available": true,
       "brand": "Creality",
       "tags": [
@@ -1051,14 +1476,14 @@
       "domain": "creaxis.com.ar",
       "name": "Creality SPARKX i7 Color Combo",
       "category": "Impresoras",
-      "price": 1508999,
+      "price": 1256999,
       "currency": "ARS",
       "previousPrice": null,
       "transferPrice": 1083999,
       "purchaseModes": [
         "Entrega inmediata"
       ],
-      "stock": 3,
+      "stock": 1,
       "stockLabel": "Pocas unidades",
       "available": true,
       "brand": "Creality",
@@ -1081,12 +1506,10 @@
       "currency": "ARS",
       "previousPrice": null,
       "transferPrice": 28900,
-      "purchaseModes": [
-        "Entrega inmediata"
-      ],
-      "stock": 2,
-      "stockLabel": "Pocas unidades",
-      "available": true,
+      "purchaseModes": [],
+      "stock": null,
+      "stockLabel": "Consultar",
+      "available": false,
       "brand": "Anycubic",
       "tags": [
         "Anycubic",
@@ -1108,12 +1531,10 @@
       "currency": "ARS",
       "previousPrice": null,
       "transferPrice": 28900,
-      "purchaseModes": [
-        "Entrega inmediata"
-      ],
-      "stock": 2,
-      "stockLabel": "Pocas unidades",
-      "available": true,
+      "purchaseModes": [],
+      "stock": null,
+      "stockLabel": "Consultar",
+      "available": false,
       "brand": "Anycubic",
       "tags": [
         "Anycubic",
@@ -1135,12 +1556,10 @@
       "currency": "ARS",
       "previousPrice": null,
       "transferPrice": 23990,
-      "purchaseModes": [
-        "Entrega inmediata"
-      ],
-      "stock": 2,
-      "stockLabel": "Pocas unidades",
-      "available": true,
+      "purchaseModes": [],
+      "stock": null,
+      "stockLabel": "Consultar",
+      "available": false,
       "brand": "Filar",
       "tags": [
         "Filar",
@@ -1165,12 +1584,10 @@
       "currency": "ARS",
       "previousPrice": null,
       "transferPrice": 23990,
-      "purchaseModes": [
-        "Entrega inmediata"
-      ],
-      "stock": 5,
-      "stockLabel": "En stock",
-      "available": true,
+      "purchaseModes": [],
+      "stock": null,
+      "stockLabel": "Consultar",
+      "available": false,
       "brand": "Filar",
       "tags": [
         "Filar",
@@ -1224,8 +1641,8 @@
       "purchaseModes": [
         "Entrega inmediata"
       ],
-      "stock": 16,
-      "stockLabel": "En stock",
+      "stock": 2,
+      "stockLabel": "Pocas unidades",
       "available": true,
       "brand": "Filar",
       "tags": [
@@ -1303,12 +1720,10 @@
       "currency": "ARS",
       "previousPrice": null,
       "transferPrice": 23990,
-      "purchaseModes": [
-        "Entrega inmediata"
-      ],
-      "stock": 1,
-      "stockLabel": "Pocas unidades",
-      "available": true,
+      "purchaseModes": [],
+      "stock": null,
+      "stockLabel": "Consultar",
+      "available": false,
       "brand": "Filar",
       "tags": [
         "Filar",
@@ -1334,7 +1749,7 @@
       "purchaseModes": [
         "Entrega inmediata"
       ],
-      "stock": 9,
+      "stock": 8,
       "stockLabel": "En stock",
       "available": true,
       "brand": "Filar",
@@ -1359,12 +1774,10 @@
       "currency": "ARS",
       "previousPrice": null,
       "transferPrice": 23990,
-      "purchaseModes": [
-        "Entrega inmediata"
-      ],
-      "stock": 9,
-      "stockLabel": "En stock",
-      "available": true,
+      "purchaseModes": [],
+      "stock": null,
+      "stockLabel": "Consultar",
+      "available": false,
       "brand": "Filar",
       "tags": [
         "Filar",
@@ -1387,12 +1800,10 @@
       "currency": "ARS",
       "previousPrice": null,
       "transferPrice": 23990,
-      "purchaseModes": [
-        "Entrega inmediata"
-      ],
-      "stock": 3,
-      "stockLabel": "Pocas unidades",
-      "available": true,
+      "purchaseModes": [],
+      "stock": null,
+      "stockLabel": "Consultar",
+      "available": false,
       "brand": "Filar",
       "tags": [
         "Filar",
@@ -1415,12 +1826,10 @@
       "currency": "ARS",
       "previousPrice": null,
       "transferPrice": 23990,
-      "purchaseModes": [
-        "Entrega inmediata"
-      ],
-      "stock": 8,
-      "stockLabel": "En stock",
-      "available": true,
+      "purchaseModes": [],
+      "stock": null,
+      "stockLabel": "Consultar",
+      "available": false,
       "brand": "Filar",
       "tags": [
         "Filar",
@@ -1474,7 +1883,7 @@
       "purchaseModes": [
         "Entrega inmediata"
       ],
-      "stock": 19,
+      "stock": 11,
       "stockLabel": "En stock",
       "available": true,
       "brand": "Filar",
@@ -1527,10 +1936,12 @@
       "currency": "ARS",
       "previousPrice": null,
       "transferPrice": 23990,
-      "purchaseModes": [],
-      "stock": null,
-      "stockLabel": "Consultar",
-      "available": false,
+      "purchaseModes": [
+        "Entrega inmediata"
+      ],
+      "stock": 1,
+      "stockLabel": "Pocas unidades",
+      "available": true,
       "brand": "Filar",
       "tags": [
         "Filar",
@@ -1558,7 +1969,7 @@
       "purchaseModes": [
         "Entrega inmediata"
       ],
-      "stock": 13,
+      "stock": 15,
       "stockLabel": "En stock",
       "available": true,
       "brand": "Filar",
@@ -1612,7 +2023,7 @@
       "purchaseModes": [
         "Entrega inmediata"
       ],
-      "stock": 10,
+      "stock": 11,
       "stockLabel": "En stock",
       "available": true,
       "brand": "Filar",
@@ -1668,7 +2079,7 @@
       "purchaseModes": [
         "Entrega inmediata"
       ],
-      "stock": 10,
+      "stock": 7,
       "stockLabel": "En stock",
       "available": true,
       "brand": "Filar",
@@ -1698,7 +2109,7 @@
       "purchaseModes": [
         "Entrega inmediata"
       ],
-      "stock": 10,
+      "stock": 5,
       "stockLabel": "En stock",
       "available": true,
       "brand": "Filar",
@@ -1723,12 +2134,10 @@
       "currency": "ARS",
       "previousPrice": null,
       "transferPrice": 23990,
-      "purchaseModes": [
-        "Entrega inmediata"
-      ],
-      "stock": 3,
-      "stockLabel": "Pocas unidades",
-      "available": true,
+      "purchaseModes": [],
+      "stock": null,
+      "stockLabel": "Consultar",
+      "available": false,
       "brand": "Filar",
       "tags": [
         "Filar",
@@ -1751,12 +2160,10 @@
       "currency": "ARS",
       "previousPrice": null,
       "transferPrice": 23990,
-      "purchaseModes": [
-        "Entrega inmediata"
-      ],
-      "stock": 11,
-      "stockLabel": "En stock",
-      "available": true,
+      "purchaseModes": [],
+      "stock": null,
+      "stockLabel": "Consultar",
+      "available": false,
       "brand": "Filar",
       "tags": [
         "Filar",
@@ -1781,12 +2188,10 @@
       "currency": "ARS",
       "previousPrice": null,
       "transferPrice": 23990,
-      "purchaseModes": [
-        "Entrega inmediata"
-      ],
-      "stock": 1,
-      "stockLabel": "Pocas unidades",
-      "available": true,
+      "purchaseModes": [],
+      "stock": null,
+      "stockLabel": "Consultar",
+      "available": false,
       "brand": "Filar",
       "tags": [
         "Filar",
@@ -1809,12 +2214,10 @@
       "currency": "ARS",
       "previousPrice": null,
       "transferPrice": 23990,
-      "purchaseModes": [
-        "Entrega inmediata"
-      ],
-      "stock": 5,
-      "stockLabel": "En stock",
-      "available": true,
+      "purchaseModes": [],
+      "stock": null,
+      "stockLabel": "Consultar",
+      "available": false,
       "brand": "Filar",
       "tags": [
         "Filar",
@@ -1837,12 +2240,10 @@
       "currency": "ARS",
       "previousPrice": null,
       "transferPrice": 23990,
-      "purchaseModes": [
-        "Entrega inmediata"
-      ],
-      "stock": 9,
-      "stockLabel": "En stock",
-      "available": true,
+      "purchaseModes": [],
+      "stock": null,
+      "stockLabel": "Consultar",
+      "available": false,
       "brand": "Filar",
       "tags": [
         "Filar",
@@ -1883,6 +2284,32 @@
       "variants": []
     },
     {
+      "id": "creaxis-3236",
+      "sourceProductId": "3236",
+      "store": "Creaxis 3D",
+      "domain": "creaxis.com.ar",
+      "name": "Filar PLA Rosa Amaranto 1kg",
+      "category": "Filamentos",
+      "price": 28788,
+      "currency": "ARS",
+      "previousPrice": null,
+      "transferPrice": 23990,
+      "purchaseModes": [],
+      "stock": null,
+      "stockLabel": "Consultar",
+      "available": false,
+      "brand": "Filar",
+      "tags": [
+        "Filar",
+        "PLA",
+        "1kg"
+      ],
+      "image": "https://creaxis.com.ar/wp-content/uploads/2026/12/filar-rosa-amaranto.webp",
+      "url": "https://creaxis.com.ar/producto/filar-pla-rosa-amaranto-1kg/",
+      "scrapedFrom": "https://creaxis.com.ar/wp-json/wc/store/v1/products",
+      "variants": []
+    },
+    {
       "id": "creaxis-804",
       "sourceProductId": "804",
       "store": "Creaxis 3D",
@@ -1893,12 +2320,10 @@
       "currency": "ARS",
       "previousPrice": null,
       "transferPrice": 23990,
-      "purchaseModes": [
-        "Entrega inmediata"
-      ],
-      "stock": 4,
-      "stockLabel": "En stock",
-      "available": true,
+      "purchaseModes": [],
+      "stock": null,
+      "stockLabel": "Consultar",
+      "available": false,
       "brand": "Filar",
       "tags": [
         "Filar",
@@ -1913,6 +2338,62 @@
       "variants": []
     },
     {
+      "id": "creaxis-3237",
+      "sourceProductId": "3237",
+      "store": "Creaxis 3D",
+      "domain": "creaxis.com.ar",
+      "name": "Filar PLA Tabaco 1kg",
+      "category": "Filamentos",
+      "price": 28788,
+      "currency": "ARS",
+      "previousPrice": null,
+      "transferPrice": 23990,
+      "purchaseModes": [
+        "Entrega inmediata"
+      ],
+      "stock": 3,
+      "stockLabel": "Pocas unidades",
+      "available": true,
+      "brand": "Filar",
+      "tags": [
+        "Filar",
+        "PLA",
+        "1kg"
+      ],
+      "image": "https://creaxis.com.ar/wp-content/uploads/2026/12/filar-pla-tabaco.webp",
+      "url": "https://creaxis.com.ar/producto/filar-pla-tabaco-1kg/",
+      "scrapedFrom": "https://creaxis.com.ar/wp-json/wc/store/v1/products",
+      "variants": []
+    },
+    {
+      "id": "creaxis-3238",
+      "sourceProductId": "3238",
+      "store": "Creaxis 3D",
+      "domain": "creaxis.com.ar",
+      "name": "Filar PLA Titanio 1kg",
+      "category": "Filamentos",
+      "price": 28788,
+      "currency": "ARS",
+      "previousPrice": null,
+      "transferPrice": 23990,
+      "purchaseModes": [
+        "Entrega inmediata"
+      ],
+      "stock": 4,
+      "stockLabel": "En stock",
+      "available": true,
+      "brand": "Filar",
+      "tags": [
+        "Filar",
+        "PLA",
+        "1kg"
+      ],
+      "image": "https://creaxis.com.ar/wp-content/uploads/2026/12/filar-pla-titanio.webp",
+      "url": "https://creaxis.com.ar/producto/filar-pla-titanio-1kg/",
+      "scrapedFrom": "https://creaxis.com.ar/wp-json/wc/store/v1/products",
+      "variants": []
+    },
+    {
       "id": "creaxis-1501",
       "sourceProductId": "1501",
       "store": "Creaxis 3D",
@@ -1923,12 +2404,10 @@
       "currency": "ARS",
       "previousPrice": null,
       "transferPrice": 23990,
-      "purchaseModes": [
-        "Entrega inmediata"
-      ],
-      "stock": 10,
-      "stockLabel": "En stock",
-      "available": true,
+      "purchaseModes": [],
+      "stock": null,
+      "stockLabel": "Consultar",
+      "available": false,
       "brand": "Filar",
       "tags": [
         "Filar",
@@ -1956,7 +2435,7 @@
       "purchaseModes": [
         "Entrega inmediata"
       ],
-      "stock": 15,
+      "stock": 9,
       "stockLabel": "En stock",
       "available": true,
       "brand": "Filar",
@@ -1971,6 +2450,34 @@
       "variants": []
     },
     {
+      "id": "creaxis-3239",
+      "sourceProductId": "3239",
+      "store": "Creaxis 3D",
+      "domain": "creaxis.com.ar",
+      "name": "Filar PLA Verde Manzana 1kg",
+      "category": "Filamentos",
+      "price": 28788,
+      "currency": "ARS",
+      "previousPrice": null,
+      "transferPrice": 23990,
+      "purchaseModes": [
+        "Entrega inmediata"
+      ],
+      "stock": 16,
+      "stockLabel": "En stock",
+      "available": true,
+      "brand": "Filar",
+      "tags": [
+        "Filar",
+        "PLA",
+        "1kg"
+      ],
+      "image": "https://creaxis.com.ar/wp-content/uploads/2026/12/filar-verde-manzana1.webp",
+      "url": "https://creaxis.com.ar/producto/filar-pla-verde-manzana-1kg/",
+      "scrapedFrom": "https://creaxis.com.ar/wp-json/wc/store/v1/products",
+      "variants": []
+    },
+    {
       "id": "creaxis-1502",
       "sourceProductId": "1502",
       "store": "Creaxis 3D",
@@ -1981,12 +2488,10 @@
       "currency": "ARS",
       "previousPrice": null,
       "transferPrice": 23990,
-      "purchaseModes": [
-        "Entrega inmediata"
-      ],
-      "stock": 11,
-      "stockLabel": "En stock",
-      "available": true,
+      "purchaseModes": [],
+      "stock": null,
+      "stockLabel": "Consultar",
+      "available": false,
       "brand": "Filar",
       "tags": [
         "Filar",
@@ -2011,12 +2516,10 @@
       "currency": "ARS",
       "previousPrice": null,
       "transferPrice": 23990,
-      "purchaseModes": [
-        "Entrega inmediata"
-      ],
-      "stock": 8,
-      "stockLabel": "En stock",
-      "available": true,
+      "purchaseModes": [],
+      "stock": null,
+      "stockLabel": "Consultar",
+      "available": false,
       "brand": "Filar",
       "tags": [
         "Filar",
@@ -2042,8 +2545,8 @@
       "purchaseModes": [
         "Entrega inmediata"
       ],
-      "stock": 1,
-      "stockLabel": "Pocas unidades",
+      "stock": 4,
+      "stockLabel": "En stock",
       "available": true,
       "brand": "Filar",
       "tags": [
@@ -2067,12 +2570,10 @@
       "currency": "ARS",
       "previousPrice": null,
       "transferPrice": 23990,
-      "purchaseModes": [
-        "Entrega inmediata"
-      ],
-      "stock": 7,
-      "stockLabel": "En stock",
-      "available": true,
+      "purchaseModes": [],
+      "stock": null,
+      "stockLabel": "Consultar",
+      "available": false,
       "brand": "Filar",
       "tags": [
         "Filar",
@@ -2119,14 +2620,16 @@
       "domain": "creaxis.com.ar",
       "name": "Hellbot Ecofila PETG Blanco 1kg",
       "category": "Impresoras",
-      "price": 29988,
+      "price": 31188,
       "currency": "ARS",
       "previousPrice": null,
-      "transferPrice": 24990,
-      "purchaseModes": [],
-      "stock": null,
-      "stockLabel": "Consultar",
-      "available": false,
+      "transferPrice": 25990,
+      "purchaseModes": [
+        "Entrega inmediata"
+      ],
+      "stock": 15,
+      "stockLabel": "En stock",
+      "available": true,
       "brand": "Hellbot",
       "tags": [
         "Hellbot",
@@ -2145,10 +2648,10 @@
       "domain": "creaxis.com.ar",
       "name": "Hellbot Ecofila PETG Gris 1kg",
       "category": "Impresoras",
-      "price": 29988,
+      "price": 31188,
       "currency": "ARS",
       "previousPrice": null,
-      "transferPrice": 24990,
+      "transferPrice": 25990,
       "purchaseModes": [],
       "stock": null,
       "stockLabel": "Consultar",
@@ -2171,14 +2674,16 @@
       "domain": "creaxis.com.ar",
       "name": "Hellbot Ecofila PETG Negro 1kg",
       "category": "Impresoras",
-      "price": 29988,
+      "price": 31188,
       "currency": "ARS",
       "previousPrice": null,
-      "transferPrice": 24990,
-      "purchaseModes": [],
-      "stock": null,
-      "stockLabel": "Consultar",
-      "available": false,
+      "transferPrice": 25990,
+      "purchaseModes": [
+        "Entrega inmediata"
+      ],
+      "stock": 14,
+      "stockLabel": "En stock",
+      "available": true,
       "brand": "Hellbot",
       "tags": [
         "Hellbot",
@@ -2197,16 +2702,14 @@
       "domain": "creaxis.com.ar",
       "name": "Hellbot Ecofila PLA Amarillo 1kg",
       "category": "Filamentos",
-      "price": 25188,
+      "price": 26490,
       "currency": "ARS",
       "previousPrice": null,
-      "transferPrice": 20990,
-      "purchaseModes": [
-        "Entrega inmediata"
-      ],
-      "stock": 9,
-      "stockLabel": "En stock",
-      "available": true,
+      "transferPrice": 22990,
+      "purchaseModes": [],
+      "stock": null,
+      "stockLabel": "Consultar",
+      "available": false,
       "brand": "Hellbot",
       "tags": [
         "Hellbot",
@@ -2225,14 +2728,14 @@
       "domain": "creaxis.com.ar",
       "name": "Hellbot Ecofila PLA Amarillo Fluo 1kg",
       "category": "Filamentos",
-      "price": 25188,
+      "price": 26490,
       "currency": "ARS",
       "previousPrice": null,
-      "transferPrice": 20990,
+      "transferPrice": 22990,
       "purchaseModes": [
         "Entrega inmediata"
       ],
-      "stock": 10,
+      "stock": 5,
       "stockLabel": "En stock",
       "available": true,
       "brand": "Hellbot",
@@ -2253,15 +2756,15 @@
       "domain": "creaxis.com.ar",
       "name": "Hellbot Ecofila PLA Aqua Pastel 1kg",
       "category": "Filamentos",
-      "price": 25188,
+      "price": 26490,
       "currency": "ARS",
       "previousPrice": null,
-      "transferPrice": 20990,
+      "transferPrice": 22990,
       "purchaseModes": [
         "Entrega inmediata"
       ],
-      "stock": 6,
-      "stockLabel": "En stock",
+      "stock": 2,
+      "stockLabel": "Pocas unidades",
       "available": true,
       "brand": "Anycubic",
       "tags": [
@@ -2281,14 +2784,14 @@
       "domain": "creaxis.com.ar",
       "name": "Hellbot Ecofila PLA Arena Pastel 1kg",
       "category": "Filamentos",
-      "price": 25188,
+      "price": 26490,
       "currency": "ARS",
       "previousPrice": null,
-      "transferPrice": 20990,
+      "transferPrice": 22990,
       "purchaseModes": [
         "Entrega inmediata"
       ],
-      "stock": 16,
+      "stock": 4,
       "stockLabel": "En stock",
       "available": true,
       "brand": "Hellbot",
@@ -2309,14 +2812,14 @@
       "domain": "creaxis.com.ar",
       "name": "Hellbot Ecofila PLA Azul 1kg",
       "category": "Filamentos",
-      "price": 25188,
+      "price": 26490,
       "currency": "ARS",
       "previousPrice": null,
-      "transferPrice": 20990,
+      "transferPrice": 22990,
       "purchaseModes": [
         "Entrega inmediata"
       ],
-      "stock": 19,
+      "stock": 6,
       "stockLabel": "En stock",
       "available": true,
       "brand": "Hellbot",
@@ -2337,14 +2840,14 @@
       "domain": "creaxis.com.ar",
       "name": "Hellbot Ecofila PLA Blanco 1kg",
       "category": "Filamentos",
-      "price": 25188,
+      "price": 26490,
       "currency": "ARS",
       "previousPrice": null,
-      "transferPrice": 20990,
+      "transferPrice": 22990,
       "purchaseModes": [
         "Entrega inmediata"
       ],
-      "stock": 17,
+      "stock": 82,
       "stockLabel": "En stock",
       "available": true,
       "brand": "Hellbot",
@@ -2359,20 +2862,48 @@
       "variants": []
     },
     {
+      "id": "creaxis-3442",
+      "sourceProductId": "3442",
+      "store": "Creaxis 3D",
+      "domain": "creaxis.com.ar",
+      "name": "Hellbot Ecofila PLA Blanco Intenso 1kg",
+      "category": "Filamentos",
+      "price": 27588,
+      "currency": "ARS",
+      "previousPrice": null,
+      "transferPrice": 22990,
+      "purchaseModes": [
+        "Entrega inmediata"
+      ],
+      "stock": 29,
+      "stockLabel": "En stock",
+      "available": true,
+      "brand": "Anycubic",
+      "tags": [
+        "Anycubic",
+        "PLA",
+        "1kg"
+      ],
+      "image": "https://creaxis.com.ar/wp-content/uploads/2026/12/filamento-hellbot-ecofila-pla-blanco-intensp-1kg.webp",
+      "url": "https://creaxis.com.ar/producto/hellbot-ecofila-pla-blanco-intenso-1kg/",
+      "scrapedFrom": "https://creaxis.com.ar/wp-json/wc/store/v1/products",
+      "variants": []
+    },
+    {
       "id": "creaxis-935",
       "sourceProductId": "935",
       "store": "Creaxis 3D",
       "domain": "creaxis.com.ar",
       "name": "Hellbot Ecofila PLA Bronce 1kg",
       "category": "Filamentos",
-      "price": 25188,
+      "price": 26490,
       "currency": "ARS",
       "previousPrice": null,
-      "transferPrice": 20990,
+      "transferPrice": 22990,
       "purchaseModes": [
         "Entrega inmediata"
       ],
-      "stock": 10,
+      "stock": 9,
       "stockLabel": "En stock",
       "available": true,
       "brand": "Hellbot",
@@ -2393,14 +2924,14 @@
       "domain": "creaxis.com.ar",
       "name": "Hellbot Ecofila PLA Celeste 1kg",
       "category": "Filamentos",
-      "price": 25188,
+      "price": 26490,
       "currency": "ARS",
       "previousPrice": null,
-      "transferPrice": 20990,
+      "transferPrice": 22990,
       "purchaseModes": [
         "Entrega inmediata"
       ],
-      "stock": 7,
+      "stock": 10,
       "stockLabel": "En stock",
       "available": true,
       "brand": "Hellbot",
@@ -2421,14 +2952,14 @@
       "domain": "creaxis.com.ar",
       "name": "Hellbot Ecofila PLA Celeste Pastel 1kg",
       "category": "Filamentos",
-      "price": 25188,
+      "price": 26490,
       "currency": "ARS",
       "previousPrice": null,
-      "transferPrice": 20990,
+      "transferPrice": 22990,
       "purchaseModes": [
         "Entrega inmediata"
       ],
-      "stock": 14,
+      "stock": 30,
       "stockLabel": "En stock",
       "available": true,
       "brand": "Hellbot",
@@ -2449,10 +2980,10 @@
       "domain": "creaxis.com.ar",
       "name": "Hellbot Ecofila PLA Cobalto 1kg",
       "category": "Filamentos",
-      "price": 25188,
+      "price": 26490,
       "currency": "ARS",
       "previousPrice": null,
-      "transferPrice": 20990,
+      "transferPrice": 22990,
       "purchaseModes": [],
       "stock": null,
       "stockLabel": "Consultar",
@@ -2475,14 +3006,14 @@
       "domain": "creaxis.com.ar",
       "name": "Hellbot Ecofila PLA Diamante Translúcido 1kg",
       "category": "Filamentos",
-      "price": 25188,
+      "price": 26490,
       "currency": "ARS",
       "previousPrice": null,
-      "transferPrice": 20990,
+      "transferPrice": 22990,
       "purchaseModes": [
         "Entrega inmediata"
       ],
-      "stock": 22,
+      "stock": 14,
       "stockLabel": "En stock",
       "available": true,
       "brand": "Hellbot",
@@ -2503,14 +3034,16 @@
       "domain": "creaxis.com.ar",
       "name": "Hellbot Ecofila PLA Dorado 1kg",
       "category": "Filamentos",
-      "price": 25188,
+      "price": 26490,
       "currency": "ARS",
       "previousPrice": null,
-      "transferPrice": 20990,
-      "purchaseModes": [],
-      "stock": null,
-      "stockLabel": "Consultar",
-      "available": false,
+      "transferPrice": 22990,
+      "purchaseModes": [
+        "Entrega inmediata"
+      ],
+      "stock": 8,
+      "stockLabel": "En stock",
+      "available": true,
       "brand": "Hellbot",
       "tags": [
         "Hellbot",
@@ -2529,10 +3062,10 @@
       "domain": "creaxis.com.ar",
       "name": "Hellbot Ecofila PLA Fucsia 1kg",
       "category": "Filamentos",
-      "price": 25188,
+      "price": 26490,
       "currency": "ARS",
       "previousPrice": null,
-      "transferPrice": 20990,
+      "transferPrice": 22990,
       "purchaseModes": [],
       "stock": null,
       "stockLabel": "Consultar",
@@ -2555,16 +3088,14 @@
       "domain": "creaxis.com.ar",
       "name": "Hellbot Ecofila PLA Gris 1kg",
       "category": "Filamentos",
-      "price": 25188,
+      "price": 26490,
       "currency": "ARS",
       "previousPrice": null,
-      "transferPrice": 20990,
-      "purchaseModes": [
-        "Entrega inmediata"
-      ],
-      "stock": 8,
-      "stockLabel": "En stock",
-      "available": true,
+      "transferPrice": 22990,
+      "purchaseModes": [],
+      "stock": null,
+      "stockLabel": "Consultar",
+      "available": false,
       "brand": "Hellbot",
       "tags": [
         "Hellbot",
@@ -2583,14 +3114,14 @@
       "domain": "creaxis.com.ar",
       "name": "Hellbot Ecofila PLA Gris Grafito 1kg",
       "category": "Filamentos",
-      "price": 25188,
+      "price": 26490,
       "currency": "ARS",
       "previousPrice": null,
-      "transferPrice": 20990,
+      "transferPrice": 22990,
       "purchaseModes": [
         "Entrega inmediata"
       ],
-      "stock": 12,
+      "stock": 28,
       "stockLabel": "En stock",
       "available": true,
       "brand": "Hellbot",
@@ -2611,14 +3142,14 @@
       "domain": "creaxis.com.ar",
       "name": "Hellbot Ecofila PLA Kiwi Pastel 1kg",
       "category": "Filamentos",
-      "price": 25188,
+      "price": 26490,
       "currency": "ARS",
       "previousPrice": null,
-      "transferPrice": 20990,
+      "transferPrice": 22990,
       "purchaseModes": [
         "Entrega inmediata"
       ],
-      "stock": 9,
+      "stock": 7,
       "stockLabel": "En stock",
       "available": true,
       "brand": "Hellbot",
@@ -2639,14 +3170,14 @@
       "domain": "creaxis.com.ar",
       "name": "Hellbot Ecofila PLA Mármol 1kg",
       "category": "Filamentos",
-      "price": 25188,
+      "price": 26490,
       "currency": "ARS",
       "previousPrice": null,
-      "transferPrice": 20990,
+      "transferPrice": 22990,
       "purchaseModes": [
         "Entrega inmediata"
       ],
-      "stock": 8,
+      "stock": 22,
       "stockLabel": "En stock",
       "available": true,
       "brand": "Hellbot",
@@ -2667,15 +3198,15 @@
       "domain": "creaxis.com.ar",
       "name": "Hellbot Ecofila PLA Marrón 1kg",
       "category": "Filamentos",
-      "price": 25188,
+      "price": 26490,
       "currency": "ARS",
       "previousPrice": null,
-      "transferPrice": 20990,
+      "transferPrice": 22990,
       "purchaseModes": [
         "Entrega inmediata"
       ],
-      "stock": 11,
-      "stockLabel": "En stock",
+      "stock": 3,
+      "stockLabel": "Pocas unidades",
       "available": true,
       "brand": "Hellbot",
       "tags": [
@@ -2695,14 +3226,14 @@
       "domain": "creaxis.com.ar",
       "name": "Hellbot Ecofila PLA Marrón Claro (Capibara) 1kg",
       "category": "Filamentos",
-      "price": 25188,
+      "price": 26490,
       "currency": "ARS",
       "previousPrice": null,
-      "transferPrice": 20990,
+      "transferPrice": 22990,
       "purchaseModes": [
         "Entrega inmediata"
       ],
-      "stock": 4,
+      "stock": 44,
       "stockLabel": "En stock",
       "available": true,
       "brand": "Hellbot",
@@ -2723,14 +3254,14 @@
       "domain": "creaxis.com.ar",
       "name": "Hellbot Ecofila PLA Naranja 1kg",
       "category": "Filamentos",
-      "price": 25188,
+      "price": 26490,
       "currency": "ARS",
       "previousPrice": null,
-      "transferPrice": 20990,
+      "transferPrice": 22990,
       "purchaseModes": [
         "Entrega inmediata"
       ],
-      "stock": 17,
+      "stock": 20,
       "stockLabel": "En stock",
       "available": true,
       "brand": "Hellbot",
@@ -2751,14 +3282,16 @@
       "domain": "creaxis.com.ar",
       "name": "Hellbot Ecofila PLA Natural Cristal 1kg",
       "category": "Filamentos",
-      "price": 25188,
+      "price": 26490,
       "currency": "ARS",
       "previousPrice": null,
-      "transferPrice": 20990,
-      "purchaseModes": [],
-      "stock": null,
-      "stockLabel": "Consultar",
-      "available": false,
+      "transferPrice": 22990,
+      "purchaseModes": [
+        "Entrega inmediata"
+      ],
+      "stock": 10,
+      "stockLabel": "En stock",
+      "available": true,
       "brand": "Hellbot",
       "tags": [
         "Hellbot",
@@ -2777,14 +3310,14 @@
       "domain": "creaxis.com.ar",
       "name": "Hellbot Ecofila PLA Negro 1kg",
       "category": "Filamentos",
-      "price": 25188,
+      "price": 26490,
       "currency": "ARS",
       "previousPrice": null,
-      "transferPrice": 20990,
+      "transferPrice": 22990,
       "purchaseModes": [
         "Entrega inmediata"
       ],
-      "stock": 45,
+      "stock": 32,
       "stockLabel": "En stock",
       "available": true,
       "brand": "Hellbot",
@@ -2805,14 +3338,14 @@
       "domain": "creaxis.com.ar",
       "name": "Hellbot Ecofila PLA Piel/Marfil 1kg",
       "category": "Filamentos",
-      "price": 25188,
+      "price": 26490,
       "currency": "ARS",
       "previousPrice": null,
-      "transferPrice": 20990,
+      "transferPrice": 22990,
       "purchaseModes": [
         "Entrega inmediata"
       ],
-      "stock": 26,
+      "stock": 45,
       "stockLabel": "En stock",
       "available": true,
       "brand": "Hellbot",
@@ -2833,10 +3366,10 @@
       "domain": "creaxis.com.ar",
       "name": "Hellbot Ecofila PLA Plateado 1kg",
       "category": "Filamentos",
-      "price": 25188,
+      "price": 26490,
       "currency": "ARS",
       "previousPrice": null,
-      "transferPrice": 20990,
+      "transferPrice": 22990,
       "purchaseModes": [],
       "stock": null,
       "stockLabel": "Consultar",
@@ -2853,11 +3386,11 @@
       "variants": []
     },
     {
-      "id": "creaxis-1131",
-      "sourceProductId": "1131",
+      "id": "creaxis-3251",
+      "sourceProductId": "3251",
       "store": "Creaxis 3D",
       "domain": "creaxis.com.ar",
-      "name": "Hellbot Ecofila PLA Rojo 1kg",
+      "name": "Hellbot Ecofila PLA Recarga Blanco 1kg",
       "category": "Filamentos",
       "price": 25188,
       "currency": "ARS",
@@ -2866,7 +3399,35 @@
       "purchaseModes": [
         "Entrega inmediata"
       ],
-      "stock": 17,
+      "stock": 6,
+      "stockLabel": "En stock",
+      "available": true,
+      "brand": "Anycubic",
+      "tags": [
+        "Anycubic",
+        "PLA",
+        "1kg"
+      ],
+      "image": "https://creaxis.com.ar/wp-content/uploads/2026/12/hellbot-ecofila-pla-blanco-recarga.webp",
+      "url": "https://creaxis.com.ar/producto/hellbot-ecofila-pla-recarga-blanco-1kg/",
+      "scrapedFrom": "https://creaxis.com.ar/wp-json/wc/store/v1/products",
+      "variants": []
+    },
+    {
+      "id": "creaxis-1131",
+      "sourceProductId": "1131",
+      "store": "Creaxis 3D",
+      "domain": "creaxis.com.ar",
+      "name": "Hellbot Ecofila PLA Rojo 1kg",
+      "category": "Filamentos",
+      "price": 26490,
+      "currency": "ARS",
+      "previousPrice": null,
+      "transferPrice": 22990,
+      "purchaseModes": [
+        "Entrega inmediata"
+      ],
+      "stock": 12,
       "stockLabel": "En stock",
       "available": true,
       "brand": "Hellbot",
@@ -2887,14 +3448,14 @@
       "domain": "creaxis.com.ar",
       "name": "Hellbot Ecofila PLA Rosa 1kg",
       "category": "Filamentos",
-      "price": 25188,
+      "price": 26490,
       "currency": "ARS",
       "previousPrice": null,
-      "transferPrice": 20990,
+      "transferPrice": 22990,
       "purchaseModes": [
         "Entrega inmediata"
       ],
-      "stock": 17,
+      "stock": 23,
       "stockLabel": "En stock",
       "available": true,
       "brand": "Hellbot",
@@ -2915,10 +3476,10 @@
       "domain": "creaxis.com.ar",
       "name": "Hellbot Ecofila PLA Rosa Pastel 1kg",
       "category": "Filamentos",
-      "price": 25188,
+      "price": 26490,
       "currency": "ARS",
       "previousPrice": null,
-      "transferPrice": 20990,
+      "transferPrice": 22990,
       "purchaseModes": [],
       "stock": null,
       "stockLabel": "Consultar",
@@ -2945,12 +3506,10 @@
       "currency": "ARS",
       "previousPrice": null,
       "transferPrice": 24999,
-      "purchaseModes": [
-        "Entrega inmediata"
-      ],
-      "stock": 1,
-      "stockLabel": "Pocas unidades",
-      "available": true,
+      "purchaseModes": [],
+      "stock": null,
+      "stockLabel": "Consultar",
+      "available": false,
       "brand": "Hellbot",
       "tags": [
         "Hellbot",
@@ -2971,10 +3530,10 @@
       "domain": "creaxis.com.ar",
       "name": "Hellbot Ecofila PLA Silk Oro 1kg",
       "category": "Filamentos",
-      "price": 29999,
+      "price": 27588,
       "currency": "ARS",
       "previousPrice": null,
-      "transferPrice": 24999,
+      "transferPrice": 22990,
       "purchaseModes": [],
       "stock": null,
       "stockLabel": "Consultar",
@@ -2999,14 +3558,14 @@
       "domain": "creaxis.com.ar",
       "name": "Hellbot Ecofila PLA Vainilla Pastel 1kg",
       "category": "Filamentos",
-      "price": 25188,
+      "price": 26490,
       "currency": "ARS",
       "previousPrice": null,
-      "transferPrice": 20990,
+      "transferPrice": 22990,
       "purchaseModes": [
         "Entrega inmediata"
       ],
-      "stock": 4,
+      "stock": 11,
       "stockLabel": "En stock",
       "available": true,
       "brand": "Hellbot",
@@ -3027,16 +3586,14 @@
       "domain": "creaxis.com.ar",
       "name": "Hellbot Ecofila PLA Verde 1kg",
       "category": "Filamentos",
-      "price": 25188,
+      "price": 26490,
       "currency": "ARS",
       "previousPrice": null,
-      "transferPrice": 20990,
-      "purchaseModes": [
-        "Entrega inmediata"
-      ],
-      "stock": 14,
-      "stockLabel": "En stock",
-      "available": true,
+      "transferPrice": 22990,
+      "purchaseModes": [],
+      "stock": null,
+      "stockLabel": "Consultar",
+      "available": false,
       "brand": "Hellbot",
       "tags": [
         "Hellbot",
@@ -3055,10 +3612,10 @@
       "domain": "creaxis.com.ar",
       "name": "Hellbot Ecofila PLA Verde Claro 1kg",
       "category": "Filamentos",
-      "price": 25188,
+      "price": 26490,
       "currency": "ARS",
       "previousPrice": null,
-      "transferPrice": 20990,
+      "transferPrice": 22990,
       "purchaseModes": [],
       "stock": null,
       "stockLabel": "Consultar",
@@ -3081,14 +3638,14 @@
       "domain": "creaxis.com.ar",
       "name": "Hellbot Ecofila PLA Violeta 1kg",
       "category": "Filamentos",
-      "price": 25188,
+      "price": 26490,
       "currency": "ARS",
       "previousPrice": null,
-      "transferPrice": 20990,
+      "transferPrice": 22990,
       "purchaseModes": [
         "Entrega inmediata"
       ],
-      "stock": 7,
+      "stock": 5,
       "stockLabel": "En stock",
       "available": true,
       "brand": "Hellbot",
@@ -3113,12 +3670,10 @@
       "currency": "ARS",
       "previousPrice": null,
       "transferPrice": 138800,
-      "purchaseModes": [
-        "Entrega inmediata"
-      ],
-      "stock": 30,
-      "stockLabel": "En stock",
-      "available": true,
+      "purchaseModes": [],
+      "stock": null,
+      "stockLabel": "Consultar",
+      "available": false,
       "brand": "Kasseld",
       "tags": [
         "Kasseld",
@@ -3126,6 +3681,136 @@
       ],
       "image": "https://creaxis.com.ar/wp-content/uploads/2026/02/Kasseld-High-temp.webp",
       "url": "https://creaxis.com.ar/producto/resina-3d-alta-temperatura-industrial/",
+      "scrapedFrom": "https://creaxis.com.ar/wp-json/wc/store/v1/products",
+      "variants": []
+    },
+    {
+      "id": "creaxis-2787",
+      "sourceProductId": "2787",
+      "store": "Creaxis 3D",
+      "domain": "creaxis.com.ar",
+      "name": "Pago Parcial - Bambu Lab A1 Mini + 4 filamentos",
+      "category": "Impresoras",
+      "price": 380000,
+      "currency": "ARS",
+      "previousPrice": null,
+      "transferPrice": null,
+      "purchaseModes": [],
+      "stock": null,
+      "stockLabel": "Consultar",
+      "available": false,
+      "brand": "Bambu Lab",
+      "tags": [
+        "Bambu Lab"
+      ],
+      "image": null,
+      "url": "https://creaxis.com.ar/producto/pago-parcial-bambu-lab-a1-mini/",
+      "scrapedFrom": "https://creaxis.com.ar/wp-json/wc/store/v1/products",
+      "variants": []
+    },
+    {
+      "id": "creaxis-1572",
+      "sourceProductId": "1572",
+      "store": "Creaxis 3D",
+      "domain": "creaxis.com.ar",
+      "name": "Pago Parcial - SparkX i7 Color Combo",
+      "category": "Accesorios",
+      "price": 560982,
+      "currency": "ARS",
+      "previousPrice": null,
+      "transferPrice": null,
+      "purchaseModes": [],
+      "stock": null,
+      "stockLabel": "Consultar",
+      "available": false,
+      "brand": null,
+      "tags": [],
+      "image": null,
+      "url": "https://creaxis.com.ar/producto/saldo-bambu-lab-a1-combo/",
+      "scrapedFrom": "https://creaxis.com.ar/wp-json/wc/store/v1/products",
+      "variants": []
+    },
+    {
+      "id": "creaxis-2887",
+      "sourceProductId": "2887",
+      "store": "Creaxis 3D",
+      "domain": "creaxis.com.ar",
+      "name": "Resina Impresión 3D - Harz Labs Industrial ABS v2 1kg",
+      "category": "Resina",
+      "price": 527880,
+      "currency": "ARS",
+      "previousPrice": null,
+      "transferPrice": 439900,
+      "purchaseModes": [
+        "Entrega inmediata"
+      ],
+      "stock": 2,
+      "stockLabel": "Pocas unidades",
+      "available": true,
+      "brand": "Harz Labs",
+      "tags": [
+        "Harz Labs",
+        "ABS",
+        "1kg"
+      ],
+      "image": "https://creaxis.com.ar/wp-content/uploads/2026/11/Resina-impresion-3d-Harz-Labs-Industrial-ABS-v2-2.webp",
+      "url": "https://creaxis.com.ar/producto/resina-impresion-3d-harz-labs-industrial-abs-v2-1kg/",
+      "scrapedFrom": "https://creaxis.com.ar/wp-json/wc/store/v1/products",
+      "variants": []
+    },
+    {
+      "id": "creaxis-2888",
+      "sourceProductId": "2888",
+      "store": "Creaxis 3D",
+      "domain": "creaxis.com.ar",
+      "name": "Resina Impresión 3D - Harz Labs Resina Industrial Low Friction 1kg",
+      "category": "Resina",
+      "price": 551880,
+      "currency": "ARS",
+      "previousPrice": null,
+      "transferPrice": 459900,
+      "purchaseModes": [
+        "Entrega inmediata"
+      ],
+      "stock": 2,
+      "stockLabel": "Pocas unidades",
+      "available": true,
+      "brand": "Harz Labs",
+      "tags": [
+        "Harz Labs",
+        "ABS",
+        "1kg"
+      ],
+      "image": "https://creaxis.com.ar/wp-content/uploads/2026/11/Resina-impresion-3d-Harz-Labs-Industrial-Low-Friction1.webp",
+      "url": "https://creaxis.com.ar/producto/harz-labs-resina-industrial-low-friction-gris-oscuro-1kg/",
+      "scrapedFrom": "https://creaxis.com.ar/wp-json/wc/store/v1/products",
+      "variants": []
+    },
+    {
+      "id": "creaxis-2889",
+      "sourceProductId": "2889",
+      "store": "Creaxis 3D",
+      "domain": "creaxis.com.ar",
+      "name": "Resina Impresión 3D - Harz Labs Silicone Compatible Model 1kg",
+      "category": "Resina",
+      "price": 431880,
+      "currency": "ARS",
+      "previousPrice": null,
+      "transferPrice": 359900,
+      "purchaseModes": [
+        "Entrega inmediata"
+      ],
+      "stock": 2,
+      "stockLabel": "Pocas unidades",
+      "available": true,
+      "brand": "Harz Labs",
+      "tags": [
+        "Harz Labs",
+        "ABS",
+        "1kg"
+      ],
+      "image": "https://creaxis.com.ar/wp-content/uploads/2026/11/Resina-impresion-3d-Harz-Labs-Silicone-Compatible-Model-Violeta1.webp",
+      "url": "https://creaxis.com.ar/producto/resina-impresion-3d-harz-labs-silicone-compatible-model-1kg/",
       "scrapedFrom": "https://creaxis.com.ar/wp-json/wc/store/v1/products",
       "variants": []
     },
@@ -3150,6 +3835,28 @@
       ],
       "image": "https://creaxis.com.ar/wp-content/uploads/2026/04/snapmaker-u1-2.webp",
       "url": "https://creaxis.com.ar/producto/snapmaker-u1-multicolor/",
+      "scrapedFrom": "https://creaxis.com.ar/wp-json/wc/store/v1/products",
+      "variants": []
+    },
+    {
+      "id": "creaxis-663",
+      "sourceProductId": "663",
+      "store": "Creaxis 3D",
+      "domain": "creaxis.com.ar",
+      "name": "Test",
+      "category": "Accesorios",
+      "price": 1200,
+      "currency": "ARS",
+      "previousPrice": null,
+      "transferPrice": null,
+      "purchaseModes": [],
+      "stock": null,
+      "stockLabel": "Consultar",
+      "available": false,
+      "brand": null,
+      "tags": [],
+      "image": null,
+      "url": "https://creaxis.com.ar/producto/test/",
       "scrapedFrom": "https://creaxis.com.ar/wp-json/wc/store/v1/products",
       "variants": []
     }

@@ -5,14 +5,14 @@
     "baseUrl": "https://filacolor.com.ar",
     "apiPath": "/wp-json/wc/store/v1/products"
   },
-  "scrapedAt": "2026-10-29T15:03:52.138Z",
+  "scrapedAt": "2026-12-27T15:11:29.504Z",
   "source": "https://filacolor.com.ar/wp-json/wc/store/v1/products",
   "pages": [
     {
       "page": 1,
       "url": "https://filacolor.com.ar/wp-json/wc/store/v1/products?per_page=100&page=1",
-      "found": 72,
-      "added": 49
+      "found": 82,
+      "added": 64
     }
   ],
   "products": [
@@ -23,7 +23,7 @@
       "domain": "filacolor.com.ar",
       "name": "3N3 - PLA",
       "category": "Filamentos",
-      "price": 20000,
+      "price": 23500,
       "currency": "ARS",
       "previousPrice": null,
       "transferPrice": null,
@@ -218,6 +218,80 @@
       ]
     },
     {
+      "id": "filacolor-5780",
+      "sourceProductId": "5780",
+      "store": "Filacolor",
+      "domain": "filacolor.com.ar",
+      "name": "3N3 PETG",
+      "category": "Filamentos",
+      "price": 17000,
+      "currency": "ARS",
+      "previousPrice": 17500,
+      "transferPrice": null,
+      "stock": null,
+      "stockLabel": "En stock",
+      "available": true,
+      "brand": "3N3",
+      "tags": [
+        "3N3",
+        "PETG",
+        "1kg"
+      ],
+      "image": "https://filacolor.com.ar/wp-content/uploads/2025/03/Proyecto-nuevo-11.webp",
+      "url": "https://filacolor.com.ar/producto/3n3-petg/",
+      "scrapedFrom": "https://filacolor.com.ar/wp-json/wc/store/v1/products",
+      "variants": [
+        {
+          "id": "filacolor-5798",
+          "sku": "5798",
+          "available": true,
+          "options": [
+            "Colores: rojo"
+          ]
+        },
+        {
+          "id": "filacolor-5781",
+          "sku": "5781",
+          "available": true,
+          "options": [
+            "Colores: azul"
+          ]
+        },
+        {
+          "id": "filacolor-5782",
+          "sku": "5782",
+          "available": true,
+          "options": [
+            "Colores: blanco"
+          ]
+        },
+        {
+          "id": "filacolor-5783",
+          "sku": "5783",
+          "available": true,
+          "options": [
+            "Colores: bronce"
+          ]
+        },
+        {
+          "id": "filacolor-5785",
+          "sku": "5785",
+          "available": true,
+          "options": [
+            "Colores: gris-espacial"
+          ]
+        },
+        {
+          "id": "filacolor-5786",
+          "sku": "5786",
+          "available": true,
+          "options": [
+            "Colores: negro"
+          ]
+        }
+      ]
+    },
+    {
       "id": "filacolor-11222",
       "sourceProductId": "11222",
       "store": "Filacolor",
@@ -300,7 +374,7 @@
       "domain": "filacolor.com.ar",
       "name": "3nmax Pla+",
       "category": "Filamentos",
-      "price": 16000,
+      "price": 19000,
       "currency": "ARS",
       "previousPrice": null,
       "transferPrice": null,
@@ -318,6 +392,14 @@
       "url": "https://filacolor.com.ar/producto/3nmax-pla/",
       "scrapedFrom": "https://filacolor.com.ar/wp-json/wc/store/v1/products",
       "variants": [
+        {
+          "id": "filacolor-11780",
+          "sku": "11780",
+          "available": true,
+          "options": [
+            "Colores: rosa"
+          ]
+        },
         {
           "id": "filacolor-11511",
           "sku": "11511",
@@ -423,13 +505,13 @@
       "domain": "filacolor.com.ar",
       "name": "ADHESIVO INSTANTANEO CIANOCRILATO PEGALO 20 GR",
       "category": "Herramientas",
-      "price": 5500,
+      "price": 7500,
       "currency": "ARS",
       "previousPrice": null,
       "transferPrice": null,
-      "stock": null,
-      "stockLabel": "Consultar",
-      "available": false,
+      "stock": 4,
+      "stockLabel": "En stock",
+      "available": true,
       "brand": null,
       "tags": [],
       "image": "https://filacolor.com.ar/wp-content/uploads/2026/06/D_NQ_NP_2X_896635-MLA110415676234_052026-F.webp",
@@ -448,9 +530,9 @@
       "currency": "ARS",
       "previousPrice": null,
       "transferPrice": null,
-      "stock": 9,
-      "stockLabel": "En stock",
-      "available": true,
+      "stock": null,
+      "stockLabel": "Consultar",
+      "available": false,
       "brand": null,
       "tags": [
         "PLA"
@@ -472,8 +554,8 @@
       "previousPrice": null,
       "transferPrice": null,
       "stock": null,
-      "stockLabel": "En stock",
-      "available": true,
+      "stockLabel": "Consultar",
+      "available": false,
       "brand": "Bambu Lab",
       "tags": [
         "Bambu Lab",
@@ -487,7 +569,7 @@
         {
           "id": "filacolor-11378",
           "sku": "11378",
-          "available": true,
+          "available": false,
           "options": [
             "Colores: azul"
           ]
@@ -495,7 +577,7 @@
         {
           "id": "filacolor-11379",
           "sku": "11379",
-          "available": true,
+          "available": false,
           "options": [
             "Colores: blanco"
           ]
@@ -503,7 +585,7 @@
         {
           "id": "filacolor-11380",
           "sku": "11380",
-          "available": true,
+          "available": false,
           "options": [
             "Colores: gris"
           ]
@@ -511,7 +593,7 @@
         {
           "id": "filacolor-11381",
           "sku": "11381",
-          "available": true,
+          "available": false,
           "options": [
             "Colores: negro"
           ]
@@ -519,7 +601,7 @@
         {
           "id": "filacolor-11382",
           "sku": "11382",
-          "available": true,
+          "available": false,
           "options": [
             "Colores: rojo"
           ]
@@ -538,8 +620,8 @@
       "previousPrice": null,
       "transferPrice": null,
       "stock": null,
-      "stockLabel": "En stock",
-      "available": true,
+      "stockLabel": "Consultar",
+      "available": false,
       "brand": "Bambu Lab",
       "tags": [
         "Bambu Lab",
@@ -554,7 +636,7 @@
         {
           "id": "filacolor-11396",
           "sku": "11396",
-          "available": true,
+          "available": false,
           "options": [
             "Colores: blanco"
           ]
@@ -562,7 +644,7 @@
         {
           "id": "filacolor-11397",
           "sku": "11397",
-          "available": true,
+          "available": false,
           "options": [
             "Colores: negro"
           ]
@@ -581,8 +663,8 @@
       "previousPrice": null,
       "transferPrice": null,
       "stock": null,
-      "stockLabel": "En stock",
-      "available": true,
+      "stockLabel": "Consultar",
+      "available": false,
       "brand": "Bambu Lab",
       "tags": [
         "Bambu Lab",
@@ -596,7 +678,7 @@
         {
           "id": "filacolor-9742",
           "sku": "9742",
-          "available": true,
+          "available": false,
           "options": [
             "Colores: beige"
           ]
@@ -604,7 +686,7 @@
         {
           "id": "filacolor-9743",
           "sku": "9743",
-          "available": true,
+          "available": false,
           "options": [
             "Colores: cyan"
           ]
@@ -612,7 +694,7 @@
         {
           "id": "filacolor-8192",
           "sku": "8192",
-          "available": true,
+          "available": false,
           "options": [
             "Colores: amarillo"
           ]
@@ -620,7 +702,7 @@
         {
           "id": "filacolor-8193",
           "sku": "8193",
-          "available": true,
+          "available": false,
           "options": [
             "Colores: azul"
           ]
@@ -628,7 +710,7 @@
         {
           "id": "filacolor-8194",
           "sku": "8194",
-          "available": true,
+          "available": false,
           "options": [
             "Colores: blanco"
           ]
@@ -636,7 +718,7 @@
         {
           "id": "filacolor-8195",
           "sku": "8195",
-          "available": true,
+          "available": false,
           "options": [
             "Colores: gris"
           ]
@@ -644,7 +726,7 @@
         {
           "id": "filacolor-8196",
           "sku": "8196",
-          "available": true,
+          "available": false,
           "options": [
             "Colores: naranja"
           ]
@@ -652,7 +734,7 @@
         {
           "id": "filacolor-8197",
           "sku": "8197",
-          "available": true,
+          "available": false,
           "options": [
             "Colores: negro"
           ]
@@ -660,7 +742,7 @@
         {
           "id": "filacolor-8198",
           "sku": "8198",
-          "available": true,
+          "available": false,
           "options": [
             "Colores: rojo"
           ]
@@ -668,7 +750,7 @@
         {
           "id": "filacolor-8199",
           "sku": "8199",
-          "available": true,
+          "available": false,
           "options": [
             "Colores: verde"
           ]
@@ -687,8 +769,8 @@
       "previousPrice": null,
       "transferPrice": null,
       "stock": null,
-      "stockLabel": "En stock",
-      "available": true,
+      "stockLabel": "Consultar",
+      "available": false,
       "brand": "Bambu Lab",
       "tags": [
         "Bambu Lab",
@@ -703,7 +785,7 @@
         {
           "id": "filacolor-11408",
           "sku": "11408",
-          "available": true,
+          "available": false,
           "options": [
             "Colores: naranja"
           ]
@@ -711,7 +793,7 @@
         {
           "id": "filacolor-11409",
           "sku": "11409",
-          "available": true,
+          "available": false,
           "options": [
             "Colores: verde"
           ]
@@ -719,7 +801,7 @@
         {
           "id": "filacolor-8235",
           "sku": "8235",
-          "available": true,
+          "available": false,
           "options": [
             "Colores: amarillo"
           ]
@@ -727,7 +809,7 @@
         {
           "id": "filacolor-8236",
           "sku": "8236",
-          "available": true,
+          "available": false,
           "options": [
             "Colores: azul"
           ]
@@ -735,7 +817,7 @@
         {
           "id": "filacolor-8237",
           "sku": "8237",
-          "available": true,
+          "available": false,
           "options": [
             "Colores: blanco"
           ]
@@ -743,7 +825,7 @@
         {
           "id": "filacolor-8238",
           "sku": "8238",
-          "available": true,
+          "available": false,
           "options": [
             "Colores: gris"
           ]
@@ -751,7 +833,7 @@
         {
           "id": "filacolor-8239",
           "sku": "8239",
-          "available": true,
+          "available": false,
           "options": [
             "Colores: negro"
           ]
@@ -759,12 +841,35 @@
         {
           "id": "filacolor-8240",
           "sku": "8240",
-          "available": true,
+          "available": false,
           "options": [
             "Colores: rojo"
           ]
         }
       ]
+    },
+    {
+      "id": "filacolor-12103",
+      "sourceProductId": "12103",
+      "store": "Filacolor",
+      "domain": "filacolor.com.ar",
+      "name": "BIQU PopCap para Snapmaker U1 - Tapa superior cerrada",
+      "category": "Impresoras",
+      "price": 219000,
+      "currency": "ARS",
+      "previousPrice": null,
+      "transferPrice": null,
+      "stock": 1,
+      "stockLabel": "Pocas unidades",
+      "available": true,
+      "brand": "Snapmaker",
+      "tags": [
+        "Snapmaker"
+      ],
+      "image": "https://filacolor.com.ar/wp-content/uploads/2026/12/biqu-popcap-1.jpg",
+      "url": "https://filacolor.com.ar/producto/biqu-popcap-snapmaker-u1/",
+      "scrapedFrom": "https://filacolor.com.ar/wp-json/wc/store/v1/products",
+      "variants": []
     },
     {
       "id": "filacolor-7839",
@@ -778,8 +883,8 @@
       "previousPrice": null,
       "transferPrice": null,
       "stock": null,
-      "stockLabel": "En stock",
-      "available": true,
+      "stockLabel": "Consultar",
+      "available": false,
       "brand": "Creality",
       "tags": [
         "Creality",
@@ -793,7 +898,7 @@
         {
           "id": "filacolor-7848",
           "sku": "7848",
-          "available": true,
+          "available": false,
           "options": [
             "Colores: celeste"
           ]
@@ -801,7 +906,7 @@
         {
           "id": "filacolor-7849",
           "sku": "7849",
-          "available": true,
+          "available": false,
           "options": [
             "Colores: plateado"
           ]
@@ -809,7 +914,7 @@
         {
           "id": "filacolor-7850",
           "sku": "7850",
-          "available": true,
+          "available": false,
           "options": [
             "Colores: purpura"
           ]
@@ -817,7 +922,7 @@
         {
           "id": "filacolor-7851",
           "sku": "7851",
-          "available": true,
+          "available": false,
           "options": [
             "Colores: rojo-fuego"
           ]
@@ -825,7 +930,7 @@
         {
           "id": "filacolor-7852",
           "sku": "7852",
-          "available": true,
+          "available": false,
           "options": [
             "Colores: rosa"
           ]
@@ -843,9 +948,9 @@
       "currency": "ARS",
       "previousPrice": null,
       "transferPrice": null,
-      "stock": 1,
-      "stockLabel": "Pocas unidades",
-      "available": true,
+      "stock": null,
+      "stockLabel": "Consultar",
+      "available": false,
       "brand": "Creality",
       "tags": [
         "Creality"
@@ -877,6 +982,92 @@
       "url": "https://filacolor.com.ar/producto/creality-space-pi-filament-dryer/",
       "scrapedFrom": "https://filacolor.com.ar/wp-json/wc/store/v1/products",
       "variants": []
+    },
+    {
+      "id": "filacolor-11964",
+      "sourceProductId": "11964",
+      "store": "Filacolor",
+      "domain": "filacolor.com.ar",
+      "name": "El Lubricoso - Lubricante para ejes lineales 10 ml",
+      "category": "Accesorios",
+      "price": 12000,
+      "currency": "ARS",
+      "previousPrice": null,
+      "transferPrice": null,
+      "stock": 2,
+      "stockLabel": "Pocas unidades",
+      "available": true,
+      "brand": null,
+      "tags": [],
+      "image": "https://filacolor.com.ar/wp-content/uploads/2026/12/el-lubricoso-tapa-naranja.jpg",
+      "url": "https://filacolor.com.ar/producto/el-lubricoso/",
+      "scrapedFrom": "https://filacolor.com.ar/wp-json/wc/store/v1/products",
+      "variants": []
+    },
+    {
+      "id": "filacolor-12204",
+      "sourceProductId": "12204",
+      "store": "Filacolor",
+      "domain": "filacolor.com.ar",
+      "name": "El Lubricoso Grasa - Litio y PTFE para husillos 5 g",
+      "category": "Filamentos",
+      "price": 12000,
+      "currency": "ARS",
+      "previousPrice": null,
+      "transferPrice": null,
+      "stock": 10,
+      "stockLabel": "En stock",
+      "available": true,
+      "brand": null,
+      "tags": [
+        "ASA"
+      ],
+      "image": "https://filacolor.com.ar/wp-content/uploads/2026/12/lubricoso-grasa-01-grasa-el-lubricoso.jpg",
+      "url": "https://filacolor.com.ar/producto/el-lubricoso-grasa-husillos/",
+      "scrapedFrom": "https://filacolor.com.ar/wp-json/wc/store/v1/products",
+      "variants": []
+    },
+    {
+      "id": "filacolor-8724",
+      "sourceProductId": "8724",
+      "store": "Filacolor",
+      "domain": "filacolor.com.ar",
+      "name": "ELEGOO PETG PRO",
+      "category": "Filamentos",
+      "price": 27300,
+      "currency": "ARS",
+      "previousPrice": null,
+      "transferPrice": null,
+      "stock": null,
+      "stockLabel": "En stock",
+      "available": true,
+      "brand": "Elegoo",
+      "tags": [
+        "Elegoo",
+        "PETG",
+        "1kg"
+      ],
+      "image": "https://filacolor.com.ar/wp-content/uploads/2025/11/PETG_PRO-1KG-Olive_Green-600x600-1.webp",
+      "url": "https://filacolor.com.ar/producto/elegoo-petg-pro/",
+      "scrapedFrom": "https://filacolor.com.ar/wp-json/wc/store/v1/products",
+      "variants": [
+        {
+          "id": "filacolor-11893",
+          "sku": "11893",
+          "available": true,
+          "options": [
+            "Colores: rojo-borgona"
+          ]
+        },
+        {
+          "id": "filacolor-8729",
+          "sku": "8729",
+          "available": true,
+          "options": [
+            "Colores: verde-oliva"
+          ]
+        }
+      ]
     },
     {
       "id": "filacolor-8558",
@@ -1336,6 +1527,40 @@
       ]
     },
     {
+      "id": "filacolor-8730",
+      "sourceProductId": "8730",
+      "store": "Filacolor",
+      "domain": "filacolor.com.ar",
+      "name": "ELEGOO RAPID TPU A95",
+      "category": "Filamentos",
+      "price": 40800,
+      "currency": "ARS",
+      "previousPrice": null,
+      "transferPrice": null,
+      "stock": null,
+      "stockLabel": "Consultar",
+      "available": false,
+      "brand": "Elegoo",
+      "tags": [
+        "Elegoo",
+        "TPU",
+        "1kg"
+      ],
+      "image": "https://filacolor.com.ar/wp-content/uploads/2025/11/RAPID-NEGRO.webp",
+      "url": "https://filacolor.com.ar/producto/elegoo-rapid-tpu-a95/",
+      "scrapedFrom": "https://filacolor.com.ar/wp-json/wc/store/v1/products",
+      "variants": [
+        {
+          "id": "filacolor-8734",
+          "sku": "8734",
+          "available": false,
+          "options": [
+            "Colores: negro"
+          ]
+        }
+      ]
+    },
+    {
       "id": "filacolor-10928",
       "sourceProductId": "10928",
       "store": "Filacolor",
@@ -1621,6 +1846,22 @@
           "options": [
             "Colores: negro"
           ]
+        },
+        {
+          "id": "filacolor-9503",
+          "sku": "9503",
+          "available": true,
+          "options": [
+            "Colores: blanco"
+          ]
+        },
+        {
+          "id": "filacolor-10006",
+          "sku": "10006",
+          "available": true,
+          "options": [
+            "Colores: translucido"
+          ]
         }
       ]
     },
@@ -1710,8 +1951,8 @@
       "previousPrice": null,
       "transferPrice": null,
       "stock": null,
-      "stockLabel": "En stock",
-      "available": true,
+      "stockLabel": "Consultar",
+      "available": false,
       "brand": "Creality",
       "tags": [
         "Creality",
@@ -1726,7 +1967,7 @@
         {
           "id": "filacolor-8009",
           "sku": "8009",
-          "available": true,
+          "available": false,
           "options": [
             "Colores: blanco"
           ]
@@ -1734,7 +1975,7 @@
         {
           "id": "filacolor-7867",
           "sku": "7867",
-          "available": true,
+          "available": false,
           "options": [
             "Colores: beige"
           ]
@@ -1742,7 +1983,7 @@
         {
           "id": "filacolor-7868",
           "sku": "7868",
-          "available": true,
+          "available": false,
           "options": [
             "Colores: naranja"
           ]
@@ -1750,7 +1991,7 @@
         {
           "id": "filacolor-7869",
           "sku": "7869",
-          "available": true,
+          "available": false,
           "options": [
             "Colores: verde-jade"
           ]
@@ -1758,7 +1999,7 @@
         {
           "id": "filacolor-7870",
           "sku": "7870",
-          "available": true,
+          "available": false,
           "options": [
             "Colores: verde-manzana"
           ]
@@ -2131,15 +2372,38 @@
       ]
     },
     {
+      "id": "filacolor-12127",
+      "sourceProductId": "12127",
+      "store": "Filacolor",
+      "domain": "filacolor.com.ar",
+      "name": "Funda de silicona para hotend – Bambu Lab A1",
+      "category": "Impresoras",
+      "price": 15000,
+      "currency": "ARS",
+      "previousPrice": null,
+      "transferPrice": null,
+      "stock": 1,
+      "stockLabel": "Pocas unidades",
+      "available": true,
+      "brand": "Bambu Lab",
+      "tags": [
+        "Bambu Lab"
+      ],
+      "image": "https://filacolor.com.ar/wp-content/uploads/2026/12/bambu-a1-funda-1.jpg",
+      "url": "https://filacolor.com.ar/producto/funda-silicona-hotend-bambu-lab-a1/",
+      "scrapedFrom": "https://filacolor.com.ar/wp-json/wc/store/v1/products",
+      "variants": []
+    },
+    {
       "id": "filacolor-5187",
       "sourceProductId": "5187",
       "store": "Filacolor",
       "domain": "filacolor.com.ar",
       "name": "GRILON3 ABS",
       "category": "Filamentos",
-      "price": 21500,
+      "price": 26000,
       "currency": "ARS",
-      "previousPrice": 22000,
+      "previousPrice": null,
       "transferPrice": null,
       "stock": null,
       "stockLabel": "En stock",
@@ -2244,9 +2508,9 @@
       "domain": "filacolor.com.ar",
       "name": "Grilon3 ASTRA",
       "category": "Filamentos",
-      "price": 28800,
+      "price": 34000,
       "currency": "ARS",
-      "previousPrice": 29000,
+      "previousPrice": null,
       "transferPrice": null,
       "stock": null,
       "stockLabel": "En stock",
@@ -2318,9 +2582,9 @@
       "domain": "filacolor.com.ar",
       "name": "Grilon3 BOUTIQUE",
       "category": "Filamentos",
-      "price": 25000,
+      "price": 26000,
       "currency": "ARS",
-      "previousPrice": null,
+      "previousPrice": 30000,
       "transferPrice": null,
       "stock": null,
       "stockLabel": "En stock",
@@ -2498,9 +2762,9 @@
       "domain": "filacolor.com.ar",
       "name": "GRILON3 PETG",
       "category": "Filamentos",
-      "price": 20000,
+      "price": 22000,
       "currency": "ARS",
-      "previousPrice": 23000,
+      "previousPrice": null,
       "transferPrice": null,
       "stock": null,
       "stockLabel": "En stock",
@@ -2629,9 +2893,9 @@
       "domain": "filacolor.com.ar",
       "name": "GRILON3 PLA",
       "category": "Filamentos",
-      "price": 24000,
+      "price": 26000,
       "currency": "ARS",
-      "previousPrice": null,
+      "previousPrice": 29000,
       "transferPrice": null,
       "stock": null,
       "stockLabel": "En stock",
@@ -2925,7 +3189,7 @@
       "category": "Accesorios",
       "price": 29000,
       "currency": "ARS",
-      "previousPrice": null,
+      "previousPrice": 33000,
       "transferPrice": null,
       "stock": null,
       "stockLabel": "En stock",
@@ -3009,6 +3273,234 @@
       ]
     },
     {
+      "id": "filacolor-11790",
+      "sourceProductId": "11790",
+      "store": "Filacolor",
+      "domain": "filacolor.com.ar",
+      "name": "Grilon3 SIMPLIFLEX",
+      "category": "Herramientas",
+      "price": 38000,
+      "currency": "ARS",
+      "previousPrice": null,
+      "transferPrice": null,
+      "stock": null,
+      "stockLabel": "En stock",
+      "available": true,
+      "brand": "Grilon3",
+      "tags": [
+        "Grilon3",
+        "TPU",
+        "FLEX",
+        "1kg"
+      ],
+      "image": "https://filacolor.com.ar/wp-content/uploads/2026/11/simpliflex_negro.webp",
+      "url": "https://filacolor.com.ar/producto/grilon3-simpliflex/",
+      "scrapedFrom": "https://filacolor.com.ar/wp-json/wc/store/v1/products",
+      "variants": [
+        {
+          "id": "filacolor-11791",
+          "sku": "11791",
+          "available": true,
+          "options": [
+            "Colores: negro"
+          ]
+        },
+        {
+          "id": "filacolor-11792",
+          "sku": "11792",
+          "available": true,
+          "options": [
+            "Colores: blanco"
+          ]
+        },
+        {
+          "id": "filacolor-11793",
+          "sku": "11793",
+          "available": true,
+          "options": [
+            "Colores: natural"
+          ]
+        },
+        {
+          "id": "filacolor-11794",
+          "sku": "11794",
+          "available": true,
+          "options": [
+            "Colores: verde"
+          ]
+        },
+        {
+          "id": "filacolor-11795",
+          "sku": "11795",
+          "available": true,
+          "options": [
+            "Colores: naranja"
+          ]
+        },
+        {
+          "id": "filacolor-11796",
+          "sku": "11796",
+          "available": true,
+          "options": [
+            "Colores: celeste"
+          ]
+        },
+        {
+          "id": "filacolor-11797",
+          "sku": "11797",
+          "available": true,
+          "options": [
+            "Colores: nova"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "filacolor-6054",
+      "sourceProductId": "6054",
+      "store": "Filacolor",
+      "domain": "filacolor.com.ar",
+      "name": "Grilon3 WOOD",
+      "category": "Repuestos",
+      "price": 38000,
+      "currency": "ARS",
+      "previousPrice": null,
+      "transferPrice": null,
+      "stock": null,
+      "stockLabel": "En stock",
+      "available": true,
+      "brand": "Grilon3",
+      "tags": [
+        "Grilon3",
+        "PLA",
+        "1kg"
+      ],
+      "image": "https://filacolor.com.ar/wp-content/uploads/2025/03/WOOD-Pino-1.webp",
+      "url": "https://filacolor.com.ar/producto/filamento-wood/",
+      "scrapedFrom": "https://filacolor.com.ar/wp-json/wc/store/v1/products",
+      "variants": [
+        {
+          "id": "filacolor-6063",
+          "sku": "6063",
+          "available": true,
+          "options": [
+            "Colores: caoba"
+          ]
+        },
+        {
+          "id": "filacolor-6064",
+          "sku": "6064",
+          "available": true,
+          "options": [
+            "Colores: cerezo"
+          ]
+        },
+        {
+          "id": "filacolor-6065",
+          "sku": "6065",
+          "available": true,
+          "options": [
+            "Colores: nogal"
+          ]
+        },
+        {
+          "id": "filacolor-6066",
+          "sku": "6066",
+          "available": true,
+          "options": [
+            "Colores: pino"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "filacolor-7059",
+      "sourceProductId": "7059",
+      "store": "Filacolor",
+      "domain": "filacolor.com.ar",
+      "name": "Hotend original – Bambu Lab A1",
+      "category": "Impresoras",
+      "price": 47000,
+      "currency": "ARS",
+      "previousPrice": null,
+      "transferPrice": null,
+      "stock": null,
+      "stockLabel": "En stock",
+      "available": true,
+      "brand": "Bambu Lab",
+      "tags": [
+        "Bambu Lab"
+      ],
+      "image": "https://filacolor.com.ar/wp-content/uploads/2025/07/bambu-a1-hotend-04-sin-texto.jpg",
+      "url": "https://filacolor.com.ar/producto/hotend-original-bambu-lab-a1/",
+      "scrapedFrom": "https://filacolor.com.ar/wp-json/wc/store/v1/products",
+      "variants": [
+        {
+          "id": "filacolor-7061",
+          "sku": "7061",
+          "available": true,
+          "options": [
+            "Nozzle: 0.2 mm – Acero inoxidable"
+          ]
+        },
+        {
+          "id": "filacolor-7062",
+          "sku": "7062",
+          "available": true,
+          "options": [
+            "Nozzle: 0.4 mm – Acero endurecido"
+          ]
+        },
+        {
+          "id": "filacolor-12150",
+          "sku": "12150",
+          "available": true,
+          "options": [
+            "Nozzle: 0.4 mm – Acero inoxidable"
+          ]
+        },
+        {
+          "id": "filacolor-7063",
+          "sku": "7063",
+          "available": true,
+          "options": [
+            "Nozzle: 0.6 mm – Acero endurecido"
+          ]
+        },
+        {
+          "id": "filacolor-7064",
+          "sku": "7064",
+          "available": true,
+          "options": [
+            "Nozzle: 0.8 mm – Acero endurecido"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "filacolor-12121",
+      "sourceProductId": "12121",
+      "store": "Filacolor",
+      "domain": "filacolor.com.ar",
+      "name": "Hub de filamento – Bambu Lab AMS lite",
+      "category": "Filamentos",
+      "price": 30000,
+      "currency": "ARS",
+      "previousPrice": null,
+      "transferPrice": null,
+      "stock": 4,
+      "stockLabel": "En stock",
+      "available": true,
+      "brand": "Bambu Lab",
+      "tags": [
+        "Bambu Lab"
+      ],
+      "image": "https://filacolor.com.ar/wp-content/uploads/2026/12/bambu-a1-hub-1.jpg",
+      "url": "https://filacolor.com.ar/producto/hub-filamento-bambu-lab-ams-lite/",
+      "scrapedFrom": "https://filacolor.com.ar/wp-json/wc/store/v1/products",
+      "variants": []
+    },
+    {
       "id": "filacolor-5946",
       "sourceProductId": "5946",
       "store": "Filacolor",
@@ -3032,17 +3524,40 @@
       "variants": []
     },
     {
+      "id": "filacolor-12118",
+      "sourceProductId": "12118",
+      "store": "Filacolor",
+      "domain": "filacolor.com.ar",
+      "name": "Kit calentador del hotend (Heating Assembly) – Bambu Lab A1",
+      "category": "Impresoras",
+      "price": 65000,
+      "currency": "ARS",
+      "previousPrice": null,
+      "transferPrice": null,
+      "stock": 5,
+      "stockLabel": "En stock",
+      "available": true,
+      "brand": "Bambu Lab",
+      "tags": [
+        "Bambu Lab"
+      ],
+      "image": "https://filacolor.com.ar/wp-content/uploads/2026/12/bambu-a1-calentador-viejo-1.jpg",
+      "url": "https://filacolor.com.ar/producto/kit-calentador-hotend-bambu-lab-a1/",
+      "scrapedFrom": "https://filacolor.com.ar/wp-json/wc/store/v1/products",
+      "variants": []
+    },
+    {
       "id": "filacolor-6995",
       "sourceProductId": "6995",
       "store": "Filacolor",
       "domain": "filacolor.com.ar",
-      "name": "Kit Lápiz 3D",
-      "category": "Filamentos",
+      "name": "Kit Lápiz 3D Grilon3 - 10 colores x 10 m",
+      "category": "Accesorios",
       "price": 17000,
       "currency": "ARS",
       "previousPrice": null,
       "transferPrice": null,
-      "stock": 3,
+      "stock": 1,
       "stockLabel": "Pocas unidades",
       "available": true,
       "brand": "Grilon3",
@@ -3050,8 +3565,32 @@
         "Grilon3",
         "PLA"
       ],
-      "image": "https://filacolor.com.ar/wp-content/uploads/2025/07/kit_lapiz3d1.webp",
+      "image": "https://filacolor.com.ar/wp-content/uploads/2026/12/kit-lapiz3d-grilon3-1.jpg",
       "url": "https://filacolor.com.ar/producto/kit-lapiz-3d-grilon3/",
+      "scrapedFrom": "https://filacolor.com.ar/wp-json/wc/store/v1/products",
+      "variants": []
+    },
+    {
+      "id": "filacolor-11993",
+      "sourceProductId": "11993",
+      "store": "Filacolor",
+      "domain": "filacolor.com.ar",
+      "name": "Kit Lápiz 3D Grilon3 - 20 colores x 10 m",
+      "category": "Accesorios",
+      "price": 25000,
+      "currency": "ARS",
+      "previousPrice": null,
+      "transferPrice": null,
+      "stock": null,
+      "stockLabel": "Consultar",
+      "available": false,
+      "brand": "Grilon3",
+      "tags": [
+        "Grilon3",
+        "PLA"
+      ],
+      "image": "https://filacolor.com.ar/wp-content/uploads/2026/12/kit-lapiz3d-grilon3-1.jpg",
+      "url": "https://filacolor.com.ar/producto/kit-lapiz-3d-grilon3-20-colores/",
       "scrapedFrom": "https://filacolor.com.ar/wp-json/wc/store/v1/products",
       "variants": []
     },
@@ -3062,13 +3601,13 @@
       "domain": "filacolor.com.ar",
       "name": "Lapiz 3D",
       "category": "Accesorios",
-      "price": 22000,
+      "price": 24000,
       "currency": "ARS",
       "previousPrice": null,
       "transferPrice": null,
-      "stock": 9,
-      "stockLabel": "En stock",
-      "available": true,
+      "stock": null,
+      "stockLabel": "Consultar",
+      "available": false,
       "brand": null,
       "tags": [],
       "image": "https://filacolor.com.ar/wp-content/uploads/2025/10/lapiz.webp",
@@ -3076,9 +3615,33 @@
       "scrapedFrom": "https://filacolor.com.ar/wp-json/wc/store/v1/products",
       "variants": [
         {
+          "id": "filacolor-12075",
+          "sku": "12075",
+          "available": false,
+          "options": [
+            "Colores: amarillo"
+          ]
+        },
+        {
+          "id": "filacolor-12076",
+          "sku": "12076",
+          "available": false,
+          "options": [
+            "Colores: rosa"
+          ]
+        },
+        {
+          "id": "filacolor-12077",
+          "sku": "12077",
+          "available": false,
+          "options": [
+            "Colores: azul"
+          ]
+        },
+        {
           "id": "filacolor-10855",
           "sku": "10855",
-          "available": true,
+          "available": false,
           "options": [
             "Colores: camo"
           ]
@@ -3086,7 +3649,7 @@
         {
           "id": "filacolor-10856",
           "sku": "10856",
-          "available": true,
+          "available": false,
           "options": [
             "Colores: lavanda"
           ]
@@ -3105,8 +3668,8 @@
       "previousPrice": null,
       "transferPrice": null,
       "stock": null,
-      "stockLabel": "Consultar",
-      "available": false,
+      "stockLabel": "En stock",
+      "available": true,
       "brand": "Flashforge",
       "tags": [
         "Flashforge",
@@ -3121,7 +3684,7 @@
         {
           "id": "filacolor-11207",
           "sku": "11207",
-          "available": false,
+          "available": true,
           "options": [
             "Colores: amarillo"
           ]
@@ -3129,7 +3692,7 @@
         {
           "id": "filacolor-10994",
           "sku": "10994",
-          "available": false,
+          "available": true,
           "options": [
             "Colores: azul"
           ]
@@ -3137,12 +3700,35 @@
         {
           "id": "filacolor-10995",
           "sku": "10995",
-          "available": false,
+          "available": true,
           "options": [
             "Colores: verde"
           ]
         }
       ]
+    },
+    {
+      "id": "filacolor-12125",
+      "sourceProductId": "12125",
+      "store": "Filacolor",
+      "domain": "filacolor.com.ar",
+      "name": "Purge Wiper (limpiador de purga) – Bambu Lab A1",
+      "category": "Impresoras",
+      "price": 25000,
+      "currency": "ARS",
+      "previousPrice": null,
+      "transferPrice": null,
+      "stock": 3,
+      "stockLabel": "Pocas unidades",
+      "available": true,
+      "brand": "Bambu Lab",
+      "tags": [
+        "Bambu Lab"
+      ],
+      "image": "https://filacolor.com.ar/wp-content/uploads/2026/12/bambu-a1-wiper-1.jpg",
+      "url": "https://filacolor.com.ar/producto/purge-wiper-bambu-lab-a1/",
+      "scrapedFrom": "https://filacolor.com.ar/wp-json/wc/store/v1/products",
+      "variants": []
     },
     {
       "id": "filacolor-9598",
@@ -3322,27 +3908,6 @@
       ]
     },
     {
-      "id": "filacolor-11507",
-      "sourceProductId": "11507",
-      "store": "Filacolor",
-      "domain": "filacolor.com.ar",
-      "name": "test 1",
-      "category": "Repuestos",
-      "price": 11,
-      "currency": "ARS",
-      "previousPrice": null,
-      "transferPrice": null,
-      "stock": null,
-      "stockLabel": "Consultar",
-      "available": false,
-      "brand": null,
-      "tags": [],
-      "image": "https://filacolor.com.ar/wp-content/uploads/2026/10/blancosc2.webp",
-      "url": "https://filacolor.com.ar/producto/test-1/",
-      "scrapedFrom": "https://filacolor.com.ar/wp-json/wc/store/v1/products",
-      "variants": []
-    },
-    {
       "id": "filacolor-6201",
       "sourceProductId": "6201",
       "store": "Filacolor",
@@ -3395,13 +3960,59 @@
       "currency": "ARS",
       "previousPrice": null,
       "transferPrice": null,
-      "stock": null,
+      "stock": 1,
       "stockLabel": "Consultar",
       "available": false,
       "brand": null,
       "tags": [],
       "image": "https://filacolor.com.ar/wp-content/uploads/2026/06/medida-ok-e4d4202e01c0fabe1e17759220756376-1024-1024.webp",
       "url": "https://filacolor.com.ar/producto/vaso-600-ml-aluminio/",
+      "scrapedFrom": "https://filacolor.com.ar/wp-json/wc/store/v1/products",
+      "variants": []
+    },
+    {
+      "id": "filacolor-12152",
+      "sourceProductId": "12152",
+      "store": "Filacolor",
+      "domain": "filacolor.com.ar",
+      "name": "Ventilador de capa (Part Cooling Fan) – Bambu Lab A1",
+      "category": "Impresoras",
+      "price": 38000,
+      "currency": "ARS",
+      "previousPrice": null,
+      "transferPrice": null,
+      "stock": 2,
+      "stockLabel": "Pocas unidades",
+      "available": true,
+      "brand": "Bambu Lab",
+      "tags": [
+        "Bambu Lab"
+      ],
+      "image": "https://filacolor.com.ar/wp-content/uploads/2026/12/bambu-a1-ventilador-capa-1.jpg",
+      "url": "https://filacolor.com.ar/producto/ventilador-capa-bambu-lab-a1/",
+      "scrapedFrom": "https://filacolor.com.ar/wp-json/wc/store/v1/products",
+      "variants": []
+    },
+    {
+      "id": "filacolor-12129",
+      "sourceProductId": "12129",
+      "store": "Filacolor",
+      "domain": "filacolor.com.ar",
+      "name": "Ventilador del hotend – Bambu Lab A1",
+      "category": "Impresoras",
+      "price": 45000,
+      "currency": "ARS",
+      "previousPrice": null,
+      "transferPrice": null,
+      "stock": 2,
+      "stockLabel": "Pocas unidades",
+      "available": true,
+      "brand": "Bambu Lab",
+      "tags": [
+        "Bambu Lab"
+      ],
+      "image": "https://filacolor.com.ar/wp-content/uploads/2026/12/bambu-a1-ventilador-1.jpg",
+      "url": "https://filacolor.com.ar/producto/ventilador-hotend-bambu-lab-a1/",
       "scrapedFrom": "https://filacolor.com.ar/wp-json/wc/store/v1/products",
       "variants": []
     },
@@ -3598,8 +4209,8 @@
       "previousPrice": null,
       "transferPrice": null,
       "stock": null,
-      "stockLabel": "En stock",
-      "available": true,
+      "stockLabel": "Consultar",
+      "available": false,
       "brand": "Bambu Lab",
       "tags": [
         "Bambu Lab",
@@ -3614,7 +4225,7 @@
         {
           "id": "filacolor-11586",
           "sku": "11586",
-          "available": true,
+          "available": false,
           "options": [
             "Colores: glow-blue"
           ]

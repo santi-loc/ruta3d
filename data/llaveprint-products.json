@@ -5,20 +5,27 @@
     "baseUrl": "https://www.llaveprint.com.ar",
     "listingPath": "/impresion-3d/"
   },
-  "scrapedAt": "2026-11-09T18:32:59.843Z",
-  "count": 11,
+  "scrapedAt": "2026-12-27T15:11:58.433Z",
+  "count": 18,
   "pages": [
     {
       "page": 1,
       "path": "/impresion-3d/",
       "url": "https://www.llaveprint.com.ar/impresion-3d/",
-      "found": 11,
-      "added": 11
+      "found": 12,
+      "added": 12
     },
     {
       "page": 2,
       "path": "/impresion-3d/",
       "url": "https://www.llaveprint.com.ar/impresion-3d/?page=2",
+      "found": 6,
+      "added": 6
+    },
+    {
+      "page": 3,
+      "path": "/impresion-3d/",
+      "url": "https://www.llaveprint.com.ar/impresion-3d/?page=3",
       "found": 0,
       "added": 0
     }
@@ -31,30 +38,30 @@
       "domain": "llaveprint.com.ar",
       "name": "Impresora 3D Bambu Lab A1 Combo con AMS Lite",
       "category": "Impresoras",
-      "price": 1419900,
+      "price": 1370900,
       "currency": "ARS",
       "previousPrice": null,
-      "transferPrice": 1277910,
+      "transferPrice": 1233810,
       "purchaseModes": [],
-      "stock": 7,
-      "stockLabel": "En stock",
+      "stock": 3,
+      "stockLabel": "Pocas unidades",
       "available": true,
       "brand": "Bambu Lab",
       "tags": [
         "Bambu Lab"
       ],
-      "image": "https://dcdn-us.mitiendanube.com/stores/004/428/775/products/1-ba6503eebba340a14217918102255555-1024-1024.webp",
-      "url": "https://www.llaveprint.com.ar/productos/impresora-3d-bambu-lab-a1-combo-ams-lite/",
+      "image": "https://acdn-us.mitiendanube.com/stores/004/428/775/products/1-ba6503eebba340a14217918102255555-1024-1024.webp",
+      "url": "https://www.llaveprint.com.ar/productos/impresora-3d-bambu-lab-a1-combo-ams-lite/?entry_path=category&amp;entry_category_id=39973615",
       "scrapedFrom": "https://www.llaveprint.com.ar/impresion-3d/",
       "variants": [
         {
           "id": 1617003172,
           "sku": null,
-          "price": 1419900,
-          "stock": 7,
+          "price": 1370900,
+          "stock": 3,
           "available": true,
           "options": [],
-          "image": "https://dcdn-us.mitiendanube.com/stores/004/428/775/products/1-ba6503eebba340a14217918102255555-1024-1024.webp"
+          "image": "https://acdn-us.mitiendanube.com/stores/004/428/775/products/1-ba6503eebba340a14217918102255555-1024-1024.webp"
         }
       ]
     },
@@ -65,30 +72,316 @@
       "domain": "llaveprint.com.ar",
       "name": "Impresora 3D Creality SPARKX i7 Combo con CFS Lite",
       "category": "Impresoras",
-      "price": 1039900,
+      "price": 1069900,
       "currency": "ARS",
       "previousPrice": null,
-      "transferPrice": 935910,
+      "transferPrice": 962910,
       "purchaseModes": [],
-      "stock": 4,
-      "stockLabel": "En stock",
+      "stock": 2,
+      "stockLabel": "Pocas unidades",
       "available": true,
       "brand": "Creality",
       "tags": [
         "Creality"
       ],
-      "image": "https://dcdn-us.mitiendanube.com/stores/004/428/775/products/3-e164d7b42cc487a2f517921828502995-1024-1024.webp",
-      "url": "https://www.llaveprint.com.ar/productos/impresora-3d-creality-sparkx-i7-combo-cfs-lite/",
+      "image": "https://acdn-us.mitiendanube.com/stores/004/428/775/products/3-e164d7b42cc487a2f517921828502995-1024-1024.webp",
+      "url": "https://www.llaveprint.com.ar/productos/impresora-3d-creality-sparkx-i7-combo-cfs-lite/?entry_path=category&amp;entry_category_id=39973615",
       "scrapedFrom": "https://www.llaveprint.com.ar/impresion-3d/",
       "variants": [
         {
           "id": 1620683118,
           "sku": null,
-          "price": 1039900,
+          "price": 1069900,
+          "stock": 2,
+          "available": true,
+          "options": [],
+          "image": "https://acdn-us.mitiendanube.com/stores/004/428/775/products/3-e164d7b42cc487a2f517921828502995-1024-1024.webp"
+        }
+      ]
+    },
+    {
+      "id": "llaveprint-375045463",
+      "sourceProductId": "375045463",
+      "store": "Llaveprint",
+      "domain": "llaveprint.com.ar",
+      "name": "Impresora 3D Flashforge Creator 5 Pro con 4 cabezales",
+      "category": "Impresoras",
+      "price": 2310900,
+      "currency": "ARS",
+      "previousPrice": null,
+      "transferPrice": 2079810,
+      "purchaseModes": [],
+      "stock": 4,
+      "stockLabel": "En stock",
+      "available": true,
+      "brand": "Flashforge",
+      "tags": [
+        "Flashforge"
+      ],
+      "image": "https://acdn-us.mitiendanube.com/stores/004/428/775/products/1-b1ae31f688ca08b33417923734244894-1024-1024.webp",
+      "url": "https://www.llaveprint.com.ar/productos/impresora-3d-flashforge-creator-5-pro/?entry_path=category&amp;entry_category_id=39973615",
+      "scrapedFrom": "https://www.llaveprint.com.ar/impresion-3d/",
+      "variants": [
+        {
+          "id": 1621636962,
+          "sku": null,
+          "price": 2310900,
           "stock": 4,
           "available": true,
           "options": [],
-          "image": "https://dcdn-us.mitiendanube.com/stores/004/428/775/products/3-e164d7b42cc487a2f517921828502995-1024-1024.webp"
+          "image": "https://acdn-us.mitiendanube.com/stores/004/428/775/products/1-b1ae31f688ca08b33417923734244894-1024-1024.webp"
+        }
+      ]
+    },
+    {
+      "id": "llaveprint-375045810",
+      "sourceProductId": "375045810",
+      "store": "Llaveprint",
+      "domain": "llaveprint.com.ar",
+      "name": "Impresora 3D Flashforge Creator 5 con 4 cabezales",
+      "category": "Impresoras",
+      "price": 2060900,
+      "currency": "ARS",
+      "previousPrice": null,
+      "transferPrice": 1854810,
+      "purchaseModes": [],
+      "stock": 4,
+      "stockLabel": "En stock",
+      "available": true,
+      "brand": "Flashforge",
+      "tags": [
+        "Flashforge"
+      ],
+      "image": "https://acdn-us.mitiendanube.com/stores/004/428/775/products/1-a51558ea6d1067090f17923736383234-1024-1024.webp",
+      "url": "https://www.llaveprint.com.ar/productos/impresora-3d-flashforge-creator-5/?entry_path=category&amp;entry_category_id=39973615",
+      "scrapedFrom": "https://www.llaveprint.com.ar/impresion-3d/",
+      "variants": [
+        {
+          "id": 1621637679,
+          "sku": "",
+          "price": 2060900,
+          "stock": 4,
+          "available": true,
+          "options": [],
+          "image": "https://acdn-us.mitiendanube.com/stores/004/428/775/products/1-a51558ea6d1067090f17923736383234-1024-1024.webp"
+        }
+      ]
+    },
+    {
+      "id": "llaveprint-382476137",
+      "sourceProductId": "382476137",
+      "store": "Llaveprint",
+      "domain": "llaveprint.com.ar",
+      "name": "Impresora 3D Bambu Lab P1S",
+      "category": "Impresoras",
+      "price": 1376900,
+      "currency": "ARS",
+      "previousPrice": null,
+      "transferPrice": 1239210,
+      "purchaseModes": [],
+      "stock": 4,
+      "stockLabel": "En stock",
+      "available": true,
+      "brand": "Bambu Lab",
+      "tags": [
+        "Bambu Lab"
+      ],
+      "image": "https://acdn-us.mitiendanube.com/stores/004/428/775/products/01-foto-principal-2a8b1e6d0ce5bddb7117951996706364-1024-1024.webp",
+      "url": "https://www.llaveprint.com.ar/productos/impresora-3d-bambu-lab-p1s/?entry_path=category&amp;entry_category_id=39973615",
+      "scrapedFrom": "https://www.llaveprint.com.ar/impresion-3d/",
+      "variants": [
+        {
+          "id": 1643499926,
+          "sku": null,
+          "price": 1376900,
+          "stock": 4,
+          "available": true,
+          "options": [],
+          "image": "https://acdn-us.mitiendanube.com/stores/004/428/775/products/01-foto-principal-2a8b1e6d0ce5bddb7117951996706364-1024-1024.webp"
+        }
+      ]
+    },
+    {
+      "id": "llaveprint-382476204",
+      "sourceProductId": "382476204",
+      "store": "Llaveprint",
+      "domain": "llaveprint.com.ar",
+      "name": "Impresora 3D Bambu Lab X2D Combo con AMS 2 Pro",
+      "category": "Impresoras",
+      "price": 3456900,
+      "currency": "ARS",
+      "previousPrice": null,
+      "transferPrice": 3111210,
+      "purchaseModes": [],
+      "stock": 4,
+      "stockLabel": "En stock",
+      "available": true,
+      "brand": "Bambu Lab",
+      "tags": [
+        "Bambu Lab"
+      ],
+      "image": "https://acdn-us.mitiendanube.com/stores/004/428/775/products/01-foto-principal-3c966bb3adc58e2fc017951996915947-1024-1024.webp",
+      "url": "https://www.llaveprint.com.ar/productos/impresora-3d-bambu-lab-x2d-combo-ams-2-pro/?entry_path=category&amp;entry_category_id=39973615",
+      "scrapedFrom": "https://www.llaveprint.com.ar/impresion-3d/",
+      "variants": [
+        {
+          "id": 1643500165,
+          "sku": null,
+          "price": 3456900,
+          "stock": 4,
+          "available": true,
+          "options": [],
+          "image": "https://acdn-us.mitiendanube.com/stores/004/428/775/products/01-foto-principal-3c966bb3adc58e2fc017951996915947-1024-1024.webp"
+        }
+      ]
+    },
+    {
+      "id": "llaveprint-382476245",
+      "sourceProductId": "382476245",
+      "store": "Llaveprint",
+      "domain": "llaveprint.com.ar",
+      "name": "Impresora 3D Bambu Lab H2S Combo con AMS 2 Pro",
+      "category": "Impresoras",
+      "price": 4371900,
+      "currency": "ARS",
+      "previousPrice": null,
+      "transferPrice": 3934710,
+      "purchaseModes": [],
+      "stock": 4,
+      "stockLabel": "En stock",
+      "available": true,
+      "brand": "Bambu Lab",
+      "tags": [
+        "Bambu Lab"
+      ],
+      "image": "https://acdn-us.mitiendanube.com/stores/004/428/775/products/01-foto-principal-dcaa35f62824c30de017951997023098-1024-1024.webp",
+      "url": "https://www.llaveprint.com.ar/productos/impresora-3d-bambu-lab-h2s-combo-ams-2-pro/?entry_path=category&amp;entry_category_id=39973615",
+      "scrapedFrom": "https://www.llaveprint.com.ar/impresion-3d/",
+      "variants": [
+        {
+          "id": 1643500281,
+          "sku": null,
+          "price": 4371900,
+          "stock": 4,
+          "available": true,
+          "options": [],
+          "image": "https://acdn-us.mitiendanube.com/stores/004/428/775/products/01-foto-principal-dcaa35f62824c30de017951997023098-1024-1024.webp"
+        }
+      ]
+    },
+    {
+      "id": "llaveprint-382476273",
+      "sourceProductId": "382476273",
+      "store": "Llaveprint",
+      "domain": "llaveprint.com.ar",
+      "name": "Impresora 3D Bambu Lab H2S Full Combo con láser de 10 W y AMS 2 Pro",
+      "category": "Impresoras",
+      "price": 6391900,
+      "currency": "ARS",
+      "previousPrice": null,
+      "transferPrice": 5752710,
+      "purchaseModes": [],
+      "stock": 4,
+      "stockLabel": "En stock",
+      "available": true,
+      "brand": "Bambu Lab",
+      "tags": [
+        "Bambu Lab"
+      ],
+      "image": "https://acdn-us.mitiendanube.com/stores/004/428/775/products/01-foto-principal-6aedc9fe4c5a0e5c9817951997115107-1024-1024.webp",
+      "url": "https://www.llaveprint.com.ar/productos/impresora-3d-bambu-lab-h2s-full-combo-laser-10w/?entry_path=category&amp;entry_category_id=39973615",
+      "scrapedFrom": "https://www.llaveprint.com.ar/impresion-3d/",
+      "variants": [
+        {
+          "id": 1643500382,
+          "sku": null,
+          "price": 6391900,
+          "stock": 4,
+          "available": true,
+          "options": [],
+          "image": "https://acdn-us.mitiendanube.com/stores/004/428/775/products/01-foto-principal-6aedc9fe4c5a0e5c9817951997115107-1024-1024.webp"
+        }
+      ]
+    },
+    {
+      "id": "llaveprint-382476303",
+      "sourceProductId": "382476303",
+      "store": "Llaveprint",
+      "domain": "llaveprint.com.ar",
+      "name": "Impresora 3D Bambu Lab H2C Combo con AMS 2 Pro",
+      "category": "Impresoras",
+      "price": 7328900,
+      "currency": "ARS",
+      "previousPrice": null,
+      "transferPrice": 6596010,
+      "purchaseModes": [],
+      "stock": 4,
+      "stockLabel": "En stock",
+      "available": true,
+      "brand": "Bambu Lab",
+      "tags": [
+        "Bambu Lab"
+      ],
+      "image": "https://acdn-us.mitiendanube.com/stores/004/428/775/products/01-foto-principal-54a08978ca34aee5ff17951997213185-1024-1024.webp",
+      "url": "https://www.llaveprint.com.ar/productos/impresora-3d-bambu-lab-h2c-combo-ams-2-pro/?entry_path=category&amp;entry_category_id=39973615",
+      "scrapedFrom": "https://www.llaveprint.com.ar/impresion-3d/",
+      "variants": [
+        {
+          "id": 1643500454,
+          "sku": null,
+          "price": 7328900,
+          "stock": 4,
+          "available": true,
+          "options": [],
+          "image": "https://acdn-us.mitiendanube.com/stores/004/428/775/products/01-foto-principal-54a08978ca34aee5ff17951997213185-1024-1024.webp"
+        }
+      ]
+    },
+    {
+      "id": "llaveprint-382476328",
+      "sourceProductId": "382476328",
+      "store": "Llaveprint",
+      "domain": "llaveprint.com.ar",
+      "name": "Pack Impresora 3D Bambu Lab A1 Combo + filamento PLA",
+      "category": "Impresoras",
+      "price": 1458900,
+      "currency": "ARS",
+      "previousPrice": null,
+      "transferPrice": 1313010,
+      "purchaseModes": [],
+      "stock": 8,
+      "stockLabel": "En stock",
+      "available": true,
+      "brand": "Bambu Lab",
+      "tags": [
+        "Bambu Lab",
+        "PLA"
+      ],
+      "image": "https://acdn-us.mitiendanube.com/stores/004/428/775/products/01-principal-4kg-796a93075bca4aa66a17951997316282-1024-1024.webp",
+      "url": "https://www.llaveprint.com.ar/productos/pack-impresora-3d-bambu-lab-a1-combo-filamento-pla/?entry_path=category&amp;entry_category_id=39973615",
+      "scrapedFrom": "https://www.llaveprint.com.ar/impresion-3d/",
+      "variants": [
+        {
+          "id": 1643500530,
+          "sku": null,
+          "price": 1458900,
+          "stock": 4,
+          "available": true,
+          "options": [
+            "4 kg"
+          ],
+          "image": "https://acdn-us.mitiendanube.com/stores/004/428/775/products/01-principal-4kg-796a93075bca4aa66a17951997316282-1024-1024.webp"
+        },
+        {
+          "id": 1643500533,
+          "sku": null,
+          "price": 1546900,
+          "stock": 4,
+          "available": true,
+          "options": [
+            "8 kg"
+          ],
+          "image": "https://acdn-us.mitiendanube.com/stores/004/428/775/products/01-principal-8kg-f0ac526c820d6634ec17951997334892-1024-1024.webp"
         }
       ]
     },
@@ -99,30 +392,30 @@
       "domain": "llaveprint.com.ar",
       "name": "Impresora 3D Bambu Lab A2L Combo con AMS Lite",
       "category": "Impresoras",
-      "price": 1729900,
+      "price": 1690900,
       "currency": "ARS",
       "previousPrice": null,
-      "transferPrice": 1556910,
+      "transferPrice": 1521810,
       "purchaseModes": [],
-      "stock": 10,
-      "stockLabel": "En stock",
-      "available": true,
+      "stock": 0,
+      "stockLabel": "Consultar",
+      "available": false,
       "brand": "Bambu Lab",
       "tags": [
         "Bambu Lab"
       ],
-      "image": "https://dcdn-us.mitiendanube.com/stores/004/428/775/products/1-f59f6b5b47dfea90f417921817875386-1024-1024.webp",
-      "url": "https://www.llaveprint.com.ar/productos/impresora-3d-bambu-lab-a2l-combo-ams-lite/",
+      "image": "https://acdn-us.mitiendanube.com/stores/004/428/775/products/1-f59f6b5b47dfea90f417921817875386-1024-1024.webp",
+      "url": "https://www.llaveprint.com.ar/productos/impresora-3d-bambu-lab-a2l-combo-ams-lite/?entry_path=category&amp;entry_category_id=39973615",
       "scrapedFrom": "https://www.llaveprint.com.ar/impresion-3d/",
       "variants": [
         {
           "id": 1620656184,
           "sku": "",
-          "price": 1729900,
-          "stock": 10,
-          "available": true,
+          "price": 1690900,
+          "stock": 0,
+          "available": false,
           "options": [],
-          "image": "https://dcdn-us.mitiendanube.com/stores/004/428/775/products/1-f59f6b5b47dfea90f417921817875386-1024-1024.webp"
+          "image": "https://acdn-us.mitiendanube.com/stores/004/428/775/products/1-f59f6b5b47dfea90f417921817875386-1024-1024.webp"
         }
       ]
     },
@@ -133,30 +426,30 @@
       "domain": "llaveprint.com.ar",
       "name": "Impresora 3D Bambu Lab A1",
       "category": "Impresoras",
-      "price": 929900,
+      "price": 900900,
       "currency": "ARS",
       "previousPrice": null,
-      "transferPrice": 836910,
+      "transferPrice": 810810,
       "purchaseModes": [],
-      "stock": 9,
-      "stockLabel": "En stock",
-      "available": true,
+      "stock": 0,
+      "stockLabel": "Consultar",
+      "available": false,
       "brand": "Bambu Lab",
       "tags": [
         "Bambu Lab"
       ],
-      "image": "https://dcdn-us.mitiendanube.com/stores/004/428/775/products/1-602cebce0f30dc336717918101602408-1024-1024.webp",
-      "url": "https://www.llaveprint.com.ar/productos/impresora-3d-bambu-lab-a1-sin-ams-lite/",
+      "image": "https://acdn-us.mitiendanube.com/stores/004/428/775/products/1-602cebce0f30dc336717918101602408-1024-1024.webp",
+      "url": "https://www.llaveprint.com.ar/productos/impresora-3d-bambu-lab-a1-sin-ams-lite/?entry_path=category&amp;entry_category_id=39973615",
       "scrapedFrom": "https://www.llaveprint.com.ar/impresion-3d/",
       "variants": [
         {
           "id": 1564007249,
           "sku": null,
-          "price": 929900,
-          "stock": 9,
-          "available": true,
+          "price": 900900,
+          "stock": 0,
+          "available": false,
           "options": [],
-          "image": "https://dcdn-us.mitiendanube.com/stores/004/428/775/products/1-602cebce0f30dc336717918101602408-1024-1024.webp"
+          "image": "https://acdn-us.mitiendanube.com/stores/004/428/775/products/1-602cebce0f30dc336717918101602408-1024-1024.webp"
         }
       ]
     },
@@ -167,30 +460,30 @@
       "domain": "llaveprint.com.ar",
       "name": "Impresora 3D Bambu Lab A2L",
       "category": "Impresoras",
-      "price": 1349900,
+      "price": 1276900,
       "currency": "ARS",
       "previousPrice": null,
-      "transferPrice": 1214910,
+      "transferPrice": 1149210,
       "purchaseModes": [],
-      "stock": 10,
-      "stockLabel": "En stock",
-      "available": true,
+      "stock": 0,
+      "stockLabel": "Consultar",
+      "available": false,
       "brand": "Bambu Lab",
       "tags": [
         "Bambu Lab"
       ],
-      "image": "https://dcdn-us.mitiendanube.com/stores/004/428/775/products/1-325330ab6d715c45dc17918100964475-1024-1024.webp",
-      "url": "https://www.llaveprint.com.ar/productos/impresora-3d-bambu-lab-a2l/",
-      "scrapedFrom": "https://www.llaveprint.com.ar/impresion-3d/",
+      "image": "https://acdn-us.mitiendanube.com/stores/004/428/775/products/1-325330ab6d715c45dc17918100964475-1024-1024.webp",
+      "url": "https://www.llaveprint.com.ar/productos/impresora-3d-bambu-lab-a2l/?entry_path=category&amp;entry_category_id=39973615",
+      "scrapedFrom": "https://www.llaveprint.com.ar/impresion-3d/?page=2",
       "variants": [
         {
           "id": 1616982519,
           "sku": null,
-          "price": 1349900,
-          "stock": 10,
-          "available": true,
+          "price": 1276900,
+          "stock": 0,
+          "available": false,
           "options": [],
-          "image": "https://dcdn-us.mitiendanube.com/stores/004/428/775/products/1-325330ab6d715c45dc17918100964475-1024-1024.webp"
+          "image": "https://acdn-us.mitiendanube.com/stores/004/428/775/products/1-325330ab6d715c45dc17918100964475-1024-1024.webp"
         }
       ]
     },
@@ -201,30 +494,30 @@
       "domain": "llaveprint.com.ar",
       "name": "Impresora 3D Bambu Lab A1 mini Combo con AMS Lite",
       "category": "Impresoras",
-      "price": 1019900,
+      "price": 990900,
       "currency": "ARS",
       "previousPrice": null,
-      "transferPrice": 917910,
+      "transferPrice": 891810,
       "purchaseModes": [],
-      "stock": 10,
-      "stockLabel": "En stock",
-      "available": true,
+      "stock": 0,
+      "stockLabel": "Consultar",
+      "available": false,
       "brand": "Bambu Lab",
       "tags": [
         "Bambu Lab"
       ],
-      "image": "https://dcdn-us.mitiendanube.com/stores/004/428/775/products/1-2db7d2a76e05e3a38a17918101250868-1024-1024.webp",
-      "url": "https://www.llaveprint.com.ar/productos/impresora-3d-bambu-lab-a1-mini-combo-ams-lite/",
-      "scrapedFrom": "https://www.llaveprint.com.ar/impresion-3d/",
+      "image": "https://acdn-us.mitiendanube.com/stores/004/428/775/products/1-2db7d2a76e05e3a38a17918101250868-1024-1024.webp",
+      "url": "https://www.llaveprint.com.ar/productos/impresora-3d-bambu-lab-a1-mini-combo-ams-lite/?entry_path=category&amp;entry_category_id=39973615",
+      "scrapedFrom": "https://www.llaveprint.com.ar/impresion-3d/?page=2",
       "variants": [
         {
           "id": 1616982516,
           "sku": null,
-          "price": 1019900,
-          "stock": 10,
-          "available": true,
+          "price": 990900,
+          "stock": 0,
+          "available": false,
           "options": [],
-          "image": "https://dcdn-us.mitiendanube.com/stores/004/428/775/products/1-2db7d2a76e05e3a38a17918101250868-1024-1024.webp"
+          "image": "https://acdn-us.mitiendanube.com/stores/004/428/775/products/1-2db7d2a76e05e3a38a17918101250868-1024-1024.webp"
         }
       ]
     },
@@ -240,94 +533,26 @@
       "previousPrice": null,
       "transferPrice": 782910,
       "purchaseModes": [],
-      "stock": 10,
-      "stockLabel": "En stock",
-      "available": true,
+      "stock": 0,
+      "stockLabel": "Consultar",
+      "available": false,
       "brand": "Flashforge",
       "tags": [
         "Flashforge",
         "Multicolor"
       ],
-      "image": "https://dcdn-us.mitiendanube.com/stores/004/428/775/products/1-eb95bfda0af80acd7717918102007902-1024-1024.webp",
-      "url": "https://www.llaveprint.com.ar/productos/impresora-3d-flashforge-ad5x-multicolor/",
-      "scrapedFrom": "https://www.llaveprint.com.ar/impresion-3d/",
+      "image": "https://acdn-us.mitiendanube.com/stores/004/428/775/products/1-eb95bfda0af80acd7717918102007902-1024-1024.webp",
+      "url": "https://www.llaveprint.com.ar/productos/impresora-3d-flashforge-ad5x-multicolor/?entry_path=category&amp;entry_category_id=39973615",
+      "scrapedFrom": "https://www.llaveprint.com.ar/impresion-3d/?page=2",
       "variants": [
         {
           "id": 1563994908,
           "sku": null,
           "price": 869900,
-          "stock": 10,
-          "available": true,
+          "stock": 0,
+          "available": false,
           "options": [],
-          "image": "https://dcdn-us.mitiendanube.com/stores/004/428/775/products/1-eb95bfda0af80acd7717918102007902-1024-1024.webp"
-        }
-      ]
-    },
-    {
-      "id": "llaveprint-375045463",
-      "sourceProductId": "375045463",
-      "store": "Llaveprint",
-      "domain": "llaveprint.com.ar",
-      "name": "Impresora 3D Flashforge Creator 5 Pro con 4 cabezales",
-      "category": "Impresoras",
-      "price": 2389900,
-      "currency": "ARS",
-      "previousPrice": null,
-      "transferPrice": 2150910,
-      "purchaseModes": [],
-      "stock": 5,
-      "stockLabel": "En stock",
-      "available": true,
-      "brand": "Flashforge",
-      "tags": [
-        "Flashforge"
-      ],
-      "image": "https://dcdn-us.mitiendanube.com/stores/004/428/775/products/1-b1ae31f688ca08b33417923734244894-1024-1024.webp",
-      "url": "https://www.llaveprint.com.ar/productos/impresora-3d-flashforge-creator-5-pro/",
-      "scrapedFrom": "https://www.llaveprint.com.ar/impresion-3d/",
-      "variants": [
-        {
-          "id": 1621636962,
-          "sku": null,
-          "price": 2389900,
-          "stock": 5,
-          "available": true,
-          "options": [],
-          "image": "https://dcdn-us.mitiendanube.com/stores/004/428/775/products/1-b1ae31f688ca08b33417923734244894-1024-1024.webp"
-        }
-      ]
-    },
-    {
-      "id": "llaveprint-375045810",
-      "sourceProductId": "375045810",
-      "store": "Llaveprint",
-      "domain": "llaveprint.com.ar",
-      "name": "Impresora 3D Flashforge Creator 5 con 4 cabezales",
-      "category": "Impresoras",
-      "price": 2129900,
-      "currency": "ARS",
-      "previousPrice": null,
-      "transferPrice": 1916910,
-      "purchaseModes": [],
-      "stock": 5,
-      "stockLabel": "En stock",
-      "available": true,
-      "brand": "Flashforge",
-      "tags": [
-        "Flashforge"
-      ],
-      "image": "https://dcdn-us.mitiendanube.com/stores/004/428/775/products/1-a51558ea6d1067090f17923736383234-1024-1024.webp",
-      "url": "https://www.llaveprint.com.ar/productos/impresora-3d-flashforge-creator-5/",
-      "scrapedFrom": "https://www.llaveprint.com.ar/impresion-3d/",
-      "variants": [
-        {
-          "id": 1621637679,
-          "sku": "",
-          "price": 2129900,
-          "stock": 5,
-          "available": true,
-          "options": [],
-          "image": "https://dcdn-us.mitiendanube.com/stores/004/428/775/products/1-a51558ea6d1067090f17923736383234-1024-1024.webp"
+          "image": "https://acdn-us.mitiendanube.com/stores/004/428/775/products/1-eb95bfda0af80acd7717918102007902-1024-1024.webp"
         }
       ]
     },
@@ -338,10 +563,10 @@
       "domain": "llaveprint.com.ar",
       "name": "Impresora 3D Bambu Lab P2S Combo con AMS 2 Pro",
       "category": "Impresoras",
-      "price": 2909900,
+      "price": 2810900,
       "currency": "ARS",
       "previousPrice": null,
-      "transferPrice": 2618910,
+      "transferPrice": 2529810,
       "purchaseModes": [],
       "stock": 0,
       "stockLabel": "Consultar",
@@ -350,18 +575,18 @@
       "tags": [
         "Bambu Lab"
       ],
-      "image": "https://dcdn-us.mitiendanube.com/stores/004/428/775/products/1-a1bf6f9aab29682d6217918100202699-1024-1024.webp",
-      "url": "https://www.llaveprint.com.ar/productos/impresora-3d-bambu-lab-p2s-combo-ams-2-pro/",
-      "scrapedFrom": "https://www.llaveprint.com.ar/impresion-3d/",
+      "image": "https://acdn-us.mitiendanube.com/stores/004/428/775/products/1-a1bf6f9aab29682d6217918100202699-1024-1024.webp",
+      "url": "https://www.llaveprint.com.ar/productos/impresora-3d-bambu-lab-p2s-combo-ams-2-pro/?entry_path=category&amp;entry_category_id=39973615",
+      "scrapedFrom": "https://www.llaveprint.com.ar/impresion-3d/?page=2",
       "variants": [
         {
           "id": 1616982528,
           "sku": null,
-          "price": 2909900,
+          "price": 2810900,
           "stock": 0,
           "available": false,
           "options": [],
-          "image": "https://dcdn-us.mitiendanube.com/stores/004/428/775/products/1-a1bf6f9aab29682d6217918100202699-1024-1024.webp"
+          "image": "https://acdn-us.mitiendanube.com/stores/004/428/775/products/1-a1bf6f9aab29682d6217918100202699-1024-1024.webp"
         }
       ]
     },
@@ -384,9 +609,9 @@
       "tags": [
         "Bambu Lab"
       ],
-      "image": "https://dcdn-us.mitiendanube.com/stores/004/428/775/products/1-f6d66d553e17caf50617918108966995-1024-1024.webp",
-      "url": "https://www.llaveprint.com.ar/productos/impresora-3d-bambu-lab-p2s/",
-      "scrapedFrom": "https://www.llaveprint.com.ar/impresion-3d/",
+      "image": "https://acdn-us.mitiendanube.com/stores/004/428/775/products/1-f6d66d553e17caf50617918108966995-1024-1024.webp",
+      "url": "https://www.llaveprint.com.ar/productos/impresora-3d-bambu-lab-p2s/?entry_path=category&amp;entry_category_id=39973615",
+      "scrapedFrom": "https://www.llaveprint.com.ar/impresion-3d/?page=2",
       "variants": [
         {
           "id": 1616982524,
@@ -395,7 +620,41 @@
           "stock": 0,
           "available": false,
           "options": [],
-          "image": "https://dcdn-us.mitiendanube.com/stores/004/428/775/products/1-f6d66d553e17caf50617918108966995-1024-1024.webp"
+          "image": "https://acdn-us.mitiendanube.com/stores/004/428/775/products/1-f6d66d553e17caf50617918108966995-1024-1024.webp"
+        }
+      ]
+    },
+    {
+      "id": "llaveprint-382476169",
+      "sourceProductId": "382476169",
+      "store": "Llaveprint",
+      "domain": "llaveprint.com.ar",
+      "name": "Impresora 3D Bambu Lab P1S Combo con AMS",
+      "category": "Impresoras",
+      "price": 1877900,
+      "currency": "ARS",
+      "previousPrice": null,
+      "transferPrice": 1690110,
+      "purchaseModes": [],
+      "stock": 0,
+      "stockLabel": "Consultar",
+      "available": false,
+      "brand": "Bambu Lab",
+      "tags": [
+        "Bambu Lab"
+      ],
+      "image": "https://acdn-us.mitiendanube.com/stores/004/428/775/products/01-foto-principal-6892a49b04c84cdc3117951996810145-1024-1024.webp",
+      "url": "https://www.llaveprint.com.ar/productos/impresora-3d-bambu-lab-p1s-combo-ams/?entry_path=category&amp;entry_category_id=39973615",
+      "scrapedFrom": "https://www.llaveprint.com.ar/impresion-3d/?page=2",
+      "variants": [
+        {
+          "id": 1643500016,
+          "sku": null,
+          "price": 1877900,
+          "stock": 0,
+          "available": false,
+          "options": [],
+          "image": "https://acdn-us.mitiendanube.com/stores/004/428/775/products/01-foto-principal-6892a49b04c84cdc3117951996810145-1024-1024.webp"
         }
       ]
     }

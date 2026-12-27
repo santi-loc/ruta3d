@@ -1,68 +1,66 @@
 {
-  "startedAt": "2026-11-09T18:32:20.345Z",
-  "refreshedAt": "2026-11-09T18:35:44.655Z",
+  "startedAt": "2026-12-27T15:11:23.830Z",
+  "refreshedAt": "2026-12-27T15:14:28.518Z",
   "status": "partial",
   "lastSuccessfulFullRefreshAt": "2026-10-28T15:02:28.382Z",
-  "updatedStores": 15,
-  "staleStores": 6,
-  "oldestScrapedAt": "2026-10-29T15:03:48.443Z",
-  "newestScrapedAt": "2026-11-09T18:35:44.618Z",
+  "updatedStores": 17,
+  "staleStores": 4,
+  "oldestScrapedAt": "2026-10-29T15:04:10.449Z",
+  "newestScrapedAt": "2026-12-27T15:14:28.488Z",
   "stores": [
     {
       "store": "3DTisk",
       "status": "updated",
-      "count": 272,
-      "scrapedAt": "2026-11-09T18:32:28.618Z"
+      "count": 335,
+      "scrapedAt": "2026-12-27T15:11:30.749Z"
     },
     {
       "store": "3Dimension",
       "status": "updated",
       "count": 13,
-      "scrapedAt": "2026-11-09T18:32:24.109Z"
+      "scrapedAt": "2026-12-27T15:11:26.939Z"
     },
     {
       "store": "Creaxis 3D",
       "status": "updated",
-      "count": 115,
-      "scrapedAt": "2026-11-09T18:32:24.358Z"
+      "count": 143,
+      "scrapedAt": "2026-12-27T15:11:28.851Z"
     },
     {
       "store": "Dino 3D",
-      "status": "stale",
-      "reason": "exit 1",
-      "count": 502,
-      "scrapedAt": "2026-10-29T15:03:48.443Z"
+      "status": "updated",
+      "count": 552,
+      "scrapedAt": "2026-12-27T15:11:25.987Z"
     },
     {
       "store": "Erexit 3D",
       "status": "updated",
-      "count": 83,
-      "scrapedAt": "2026-11-09T18:32:26.367Z"
+      "count": 89,
+      "scrapedAt": "2026-12-27T15:11:30.473Z"
     },
     {
       "store": "Filacolor",
-      "status": "stale",
-      "reason": "exit 1",
-      "count": 49,
-      "scrapedAt": "2026-10-29T15:03:52.138Z"
+      "status": "updated",
+      "count": 64,
+      "scrapedAt": "2026-12-27T15:11:29.504Z"
     },
     {
       "store": "Laboratorio 3D",
       "status": "updated",
-      "count": 77,
-      "scrapedAt": "2026-11-09T18:32:27.106Z"
+      "count": 73,
+      "scrapedAt": "2026-12-27T15:11:31.119Z"
     },
     {
       "store": "i3D Tienda",
       "status": "updated",
       "count": 356,
-      "scrapedAt": "2026-11-09T18:32:45.349Z"
+      "scrapedAt": "2026-12-27T15:11:42.658Z"
     },
     {
       "store": "Gprint 3D",
       "status": "updated",
       "count": 210,
-      "scrapedAt": "2026-11-09T18:32:40.003Z"
+      "scrapedAt": "2026-12-27T15:11:38.565Z"
     },
     {
       "store": "Global Value",
@@ -74,32 +72,32 @@
     {
       "store": "Lefasoc",
       "status": "updated",
-      "count": 176,
-      "scrapedAt": "2026-11-09T18:32:33.427Z"
+      "count": 181,
+      "scrapedAt": "2026-12-27T15:11:33.977Z"
     },
     {
       "store": "TP3D",
       "status": "updated",
-      "count": 499,
-      "scrapedAt": "2026-11-09T18:32:54.939Z"
+      "count": 505,
+      "scrapedAt": "2026-12-27T15:11:54.178Z"
     },
     {
       "store": "Proyecto Color",
       "status": "updated",
-      "count": 1099,
-      "scrapedAt": "2026-11-09T18:35:44.618Z"
+      "count": 1086,
+      "scrapedAt": "2026-12-27T15:14:28.488Z"
     },
     {
       "store": "Kimera 3D",
       "status": "updated",
-      "count": 348,
-      "scrapedAt": "2026-11-09T18:32:56.036Z"
+      "count": 366,
+      "scrapedAt": "2026-12-27T15:12:00.720Z"
     },
     {
       "store": "Osiris 3D",
       "status": "updated",
       "count": 44,
-      "scrapedAt": "2026-11-09T18:33:17.493Z"
+      "scrapedAt": "2026-12-27T15:12:08.110Z"
     },
     {
       "store": "Todo 3D",
@@ -111,32 +109,32 @@
     {
       "store": "Trimetra 3D",
       "status": "updated",
-      "count": 50,
-      "scrapedAt": "2026-11-09T18:32:57.932Z"
+      "count": 54,
+      "scrapedAt": "2026-12-27T15:11:56.709Z"
     },
     {
       "store": "WeTech",
-      "status": "updated",
+      "status": "stale",
+      "reason": "exit 1",
       "count": 295,
       "scrapedAt": "2026-11-09T18:33:00.085Z"
     },
     {
       "store": "Llaveprint",
       "status": "updated",
-      "count": 11,
-      "scrapedAt": "2026-11-09T18:32:59.843Z"
+      "count": 18,
+      "scrapedAt": "2026-12-27T15:11:58.433Z"
     },
     {
       "store": "Star Impression 3D",
-      "status": "stale",
-      "reason": "exit 1",
-      "count": 403,
-      "scrapedAt": "2026-10-29T15:04:32.052Z"
+      "status": "updated",
+      "count": 408,
+      "scrapedAt": "2026-12-27T15:12:06.955Z"
     },
     {
       "store": "Tecknicam 3D",
       "status": "stale",
-      "reason": "exit 1",
+      "reason": "catalog has no products for Tecknicam 3D",
       "count": 219,
       "scrapedAt": "2026-10-29T15:04:36.856Z"
     }
