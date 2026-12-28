@@ -5,7 +5,7 @@
     "baseUrl": "https://laboratorio3d.com.ar",
     "listingPath": "/productos/"
   },
-  "scrapedAt": "2026-12-27T15:11:31.119Z",
+  "scrapedAt": "2026-12-28T18:46:08.889Z",
   "count": 73,
   "pages": [
     {
@@ -139,7 +139,7 @@
       "currency": "ARS",
       "transferPrice": 55492.8,
       "purchaseModes": [],
-      "stock": 43,
+      "stock": 42,
       "stockLabel": "En stock",
       "available": true,
       "brand": null,
@@ -153,7 +153,7 @@
           "sku": "30102000091",
           "price": 63060,
           "isDeposit": false,
-          "stock": 43,
+          "stock": 42,
           "available": true,
           "options": [],
           "image": "https://acdn-us.mitiendanube.com/stores/005/528/607/products/portada-374210153-4e47fcf1067c8be2df17966563572580-1024-1024.webp"
@@ -203,7 +203,7 @@
       "currency": "ARS",
       "transferPrice": 23899.04,
       "purchaseModes": [],
-      "stock": 121,
+      "stock": 120,
       "stockLabel": "En stock",
       "available": true,
       "brand": null,
@@ -255,7 +255,7 @@
           "sku": "3010200095",
           "price": 77614,
           "isDeposit": false,
-          "stock": 18,
+          "stock": 17,
           "available": true,
           "options": [
             "Compatible A2L/H2C"
@@ -514,7 +514,7 @@
       "purchaseModes": [
         "Entrega inmediata"
       ],
-      "stock": 30,
+      "stock": 29,
       "stockLabel": "En stock",
       "available": true,
       "brand": null,
@@ -530,7 +530,7 @@
           "sku": "BB-A2L-INM",
           "price": 1373900,
           "isDeposit": false,
-          "stock": 30,
+          "stock": 29,
           "available": true,
           "options": [
             "Entrega inmediata"
@@ -695,7 +695,7 @@
       "currency": "ARS",
       "transferPrice": 1443992,
       "purchaseModes": [],
-      "stock": 56,
+      "stock": 55,
       "stockLabel": "En stock",
       "available": true,
       "brand": null,
@@ -711,7 +711,7 @@
           "sku": "BBLAB-A1COMBO8F",
           "price": 1640900,
           "isDeposit": false,
-          "stock": 56,
+          "stock": 55,
           "available": true,
           "options": [],
           "image": "https://acdn-us.mitiendanube.com/stores/005/528/607/products/a1-combo-8-filamentos-53c2014c042905b05117920081586209-1024-1024.webp"
@@ -747,10 +747,22 @@
           "sku": "BBLAB-A2L8COMBOFILAS",
           "price": 2008900,
           "isDeposit": false,
+          "stock": 0,
+          "available": false,
+          "options": [
+            "Entrega Enero"
+          ],
+          "image": "https://acdn-us.mitiendanube.com/stores/005/528/607/products/a2l-combo-8-filamentos-20266fd5463a8ed03417920082053885-1024-1024.webp"
+        },
+        {
+          "id": 1667341880,
+          "sku": "BBLAB-A2L8COMBOFILAS",
+          "price": 2008900,
+          "isDeposit": false,
           "stock": null,
           "available": true,
           "options": [
-            "Entrega enero"
+            "Entrega Febrero"
           ],
           "image": "https://acdn-us.mitiendanube.com/stores/005/528/607/products/a2l-combo-8-filamentos-20266fd5463a8ed03417920082053885-1024-1024.webp"
         }
@@ -769,7 +781,7 @@
       "purchaseModes": [
         "Preventa"
       ],
-      "stock": 49,
+      "stock": 9999,
       "stockLabel": "En stock",
       "available": true,
       "brand": null,
@@ -785,10 +797,22 @@
           "sku": "BBLAB-A2LCOMBOFILAS",
           "price": 1952900,
           "isDeposit": false,
-          "stock": 49,
+          "stock": 0,
+          "available": false,
+          "options": [
+            "Entrega Enero"
+          ],
+          "image": "https://acdn-us.mitiendanube.com/stores/005/528/607/products/a2l-combo-5-filamentos-63b7d709771e80f4f117920082866910-1024-1024.webp"
+        },
+        {
+          "id": 1667343175,
+          "sku": "BBLAB-A2LCOMBOFILAS",
+          "price": 1952900,
+          "isDeposit": false,
+          "stock": 9999,
           "available": true,
           "options": [
-            "Entrega enero"
+            "Entrega Febrero"
           ],
           "image": "https://acdn-us.mitiendanube.com/stores/005/528/607/products/a2l-combo-5-filamentos-63b7d709771e80f4f117920082866910-1024-1024.webp"
         }
@@ -878,7 +902,7 @@
       "currency": "ARS",
       "transferPrice": 18263.52,
       "purchaseModes": [],
-      "stock": 3501,
+      "stock": 3428,
       "stockLabel": "En stock",
       "available": true,
       "brand": null,
@@ -895,7 +919,7 @@
           "sku": "FILASURAMA",
           "price": 20754,
           "isDeposit": false,
-          "stock": 178,
+          "stock": 174,
           "available": true,
           "options": [
             "Amarillo"
@@ -907,7 +931,7 @@
           "sku": "FILASURBE",
           "price": 20754,
           "isDeposit": false,
-          "stock": 116,
+          "stock": 114,
           "available": true,
           "options": [
             "Beige"
@@ -919,7 +943,7 @@
           "sku": "FILASURVERA",
           "price": 20754,
           "isDeposit": false,
-          "stock": 246,
+          "stock": 244,
           "available": true,
           "options": [
             "Verde Agua"
@@ -931,7 +955,7 @@
           "sku": "FILASURVIO",
           "price": 20754,
           "isDeposit": false,
-          "stock": 235,
+          "stock": 233,
           "available": true,
           "options": [
             "Violeta"
@@ -943,7 +967,7 @@
           "sku": "FILASURNEG",
           "price": 20754,
           "isDeposit": false,
-          "stock": 135,
+          "stock": 125,
           "available": true,
           "options": [
             "Negro"
@@ -955,7 +979,7 @@
           "sku": "FILASURBLA",
           "price": 20754,
           "isDeposit": false,
-          "stock": 149,
+          "stock": 139,
           "available": true,
           "options": [
             "Blanco"
@@ -967,7 +991,7 @@
           "sku": "FILASURGRIS",
           "price": 20754,
           "isDeposit": false,
-          "stock": 254,
+          "stock": 253,
           "available": true,
           "options": [
             "Gris"
@@ -979,7 +1003,7 @@
           "sku": "FILASURVM",
           "price": 20754,
           "isDeposit": false,
-          "stock": 315,
+          "stock": 313,
           "available": true,
           "options": [
             "Verde Manzana"
@@ -991,7 +1015,7 @@
           "sku": "FILASURVF",
           "price": 20754,
           "isDeposit": false,
-          "stock": 208,
+          "stock": 205,
           "available": true,
           "options": [
             "Verde Fuerte"
@@ -1003,7 +1027,7 @@
           "sku": "FILASURAZUL",
           "price": 20754,
           "isDeposit": false,
-          "stock": 173,
+          "stock": 169,
           "available": true,
           "options": [
             "Azul Policia"
@@ -1015,7 +1039,7 @@
           "sku": "FILASURROJO",
           "price": 20754,
           "isDeposit": false,
-          "stock": 62,
+          "stock": 49,
           "available": true,
           "options": [
             "Rojo"
@@ -1027,7 +1051,7 @@
           "sku": "FILASURNARPRA",
           "price": 20754,
           "isDeposit": false,
-          "stock": 260,
+          "stock": 258,
           "available": true,
           "options": [
             "Naranja Praga"
@@ -1051,7 +1075,7 @@
           "sku": "FILASURAZULL",
           "price": 20754,
           "isDeposit": false,
-          "stock": 127,
+          "stock": 123,
           "available": true,
           "options": [
             "Azul"
@@ -1063,7 +1087,7 @@
           "sku": "FILASURROSACHI",
           "price": 20754,
           "isDeposit": false,
-          "stock": 169,
+          "stock": 166,
           "available": true,
           "options": [
             "Rosa Chicle"
@@ -1075,7 +1099,7 @@
           "sku": "FILASURBOR",
           "price": 20754,
           "isDeposit": false,
-          "stock": 237,
+          "stock": 233,
           "available": true,
           "options": [
             "Bordó"
@@ -1087,7 +1111,7 @@
           "sku": "FILASURCELE",
           "price": 20754,
           "isDeposit": false,
-          "stock": 178,
+          "stock": 176,
           "available": true,
           "options": [
             "Celeste"
@@ -1099,7 +1123,7 @@
           "sku": "FILASURNARA",
           "price": 20754,
           "isDeposit": false,
-          "stock": 203,
+          "stock": 198,
           "available": true,
           "options": [
             "Naranja"
@@ -1276,7 +1300,7 @@
       "currency": "ARS",
       "transferPrice": 18382.32,
       "purchaseModes": [],
-      "stock": 76,
+      "stock": 59,
       "stockLabel": "En stock",
       "available": true,
       "brand": null,
@@ -1317,7 +1341,7 @@
           "sku": "FPET17510101",
           "price": 20889,
           "isDeposit": false,
-          "stock": 19,
+          "stock": 4,
           "available": true,
           "options": [
             "Blanco"
@@ -1329,7 +1353,7 @@
           "sku": "FPET17510120",
           "price": 20889,
           "isDeposit": false,
-          "stock": 14,
+          "stock": 13,
           "available": true,
           "options": [
             "Negro"
@@ -1341,7 +1365,7 @@
           "sku": "FPET17510119",
           "price": 20889,
           "isDeposit": false,
-          "stock": 23,
+          "stock": 22,
           "available": true,
           "options": [
             "Gris"
@@ -1361,7 +1385,7 @@
       "currency": "ARS",
       "transferPrice": 23086.8,
       "purchaseModes": [],
-      "stock": 408,
+      "stock": 393,
       "stockLabel": "En stock",
       "available": true,
       "brand": null,
@@ -1426,7 +1450,7 @@
           "sku": "FPLA17510108",
           "price": 26235,
           "isDeposit": false,
-          "stock": 10,
+          "stock": 9,
           "available": true,
           "options": [
             "Violeta"
@@ -1462,7 +1486,7 @@
           "sku": "FPLA17510116",
           "price": 26235,
           "isDeposit": false,
-          "stock": 20,
+          "stock": 8,
           "available": true,
           "options": [
             "Azul"
@@ -1474,7 +1498,7 @@
           "sku": "FPLA17510120",
           "price": 26235,
           "isDeposit": false,
-          "stock": 74,
+          "stock": 73,
           "available": true,
           "options": [
             "Negro"
@@ -1546,7 +1570,7 @@
           "sku": "FPLA17510105",
           "price": 26235,
           "isDeposit": false,
-          "stock": 2,
+          "stock": 1,
           "available": true,
           "options": [
             "Lila"
@@ -1658,14 +1682,14 @@
       "domain": "laboratorio3d.com.ar",
       "name": "Impresora 3D Bambu Lab A2L (Preventa)",
       "category": "Impresoras",
-      "price": 618250,
+      "price": 1236500,
       "currency": "ARS",
-      "transferPrice": 544060,
+      "transferPrice": 1088120,
       "purchaseModes": [
         "Preventa"
       ],
-      "stock": 78,
-      "stockLabel": "En stock",
+      "stock": 0,
+      "stockLabel": "Consultar",
       "available": true,
       "brand": null,
       "tags": [
@@ -1680,7 +1704,19 @@
           "sku": "BB-LAB-A2L",
           "price": 1236500,
           "isDeposit": false,
-          "stock": 39,
+          "stock": 0,
+          "available": false,
+          "options": [
+            "PREVENTA - ENTREGA ENERO"
+          ],
+          "image": "https://acdn-us.mitiendanube.com/stores/005/528/607/products/3-22fe8fe7cea04562d917803282557049-1024-1024.webp"
+        },
+        {
+          "id": 1667351892,
+          "sku": "BB-LAB-A2L",
+          "price": 1236500,
+          "isDeposit": false,
+          "stock": null,
           "available": true,
           "options": [
             "PREVENTA - ENTREGA FEBRERO"
@@ -1688,11 +1724,11 @@
           "image": "https://acdn-us.mitiendanube.com/stores/005/528/607/products/3-22fe8fe7cea04562d917803282557049-1024-1024.webp"
         },
         {
-          "id": 1536110535,
+          "id": 1667351893,
           "sku": "BB-LAB-A2L",
-          "price": 618250,
+          "price": 1236500,
           "isDeposit": true,
-          "stock": 39,
+          "stock": null,
           "available": true,
           "options": [
             "SEÑA PREVENTA FEBRERO"
@@ -1708,13 +1744,13 @@
       "domain": "laboratorio3d.com.ar",
       "name": "Impresora 3D Bambu Lab A2L Combo (Preventa)",
       "category": "Impresoras",
-      "price": 824800,
+      "price": 1649600,
       "currency": "ARS",
-      "transferPrice": 725824,
+      "transferPrice": 1451648,
       "purchaseModes": [
         "Preventa"
       ],
-      "stock": 26,
+      "stock": 20003,
       "stockLabel": "En stock",
       "available": true,
       "brand": null,
@@ -1730,7 +1766,19 @@
           "sku": "BB-LAB-A2LCOMBO",
           "price": 1649600,
           "isDeposit": false,
-          "stock": 13,
+          "stock": 5,
+          "available": true,
+          "options": [
+            "PAGO TOTAL - ENTREGA ENERO"
+          ],
+          "image": "https://acdn-us.mitiendanube.com/stores/005/528/607/products/2-0577211e901e4999ff17803279221853-1024-1024.webp"
+        },
+        {
+          "id": 1667344794,
+          "sku": "BB-LAB-A2LCOMBO",
+          "price": 1649600,
+          "isDeposit": false,
+          "stock": 9999,
           "available": true,
           "options": [
             "PAGO TOTAL - ENTREGA FEBRERO"
@@ -1738,11 +1786,11 @@
           "image": "https://acdn-us.mitiendanube.com/stores/005/528/607/products/2-0577211e901e4999ff17803279221853-1024-1024.webp"
         },
         {
-          "id": 1536110076,
+          "id": 1667344795,
           "sku": "BB-LAB-A2LCOMBO",
-          "price": 824800,
+          "price": 1649600,
           "isDeposit": true,
-          "stock": 13,
+          "stock": 9999,
           "available": true,
           "options": [
             "PAGO PARCIAL (Seña) - ENTREGA FEBRERO"
@@ -1796,7 +1844,7 @@
       "currency": "ARS",
       "transferPrice": 18716.72,
       "purchaseModes": [],
-      "stock": 20285,
+      "stock": 20098,
       "stockLabel": "En stock",
       "available": true,
       "brand": null,
@@ -1814,7 +1862,7 @@
           "sku": "FILALAB-PLA-BEIGE",
           "price": 21269,
           "isDeposit": false,
-          "stock": 87,
+          "stock": 84,
           "available": true,
           "options": [
             "Beige"
@@ -1826,7 +1874,7 @@
           "sku": "FILALAB-PLA-BLACK",
           "price": 21269,
           "isDeposit": false,
-          "stock": 8588,
+          "stock": 8558,
           "available": true,
           "options": [
             "Negro"
@@ -1838,7 +1886,7 @@
           "sku": "FILALAB-PLA-BROWN",
           "price": 21269,
           "isDeposit": false,
-          "stock": 104,
+          "stock": 95,
           "available": true,
           "options": [
             "Marrón"
@@ -1850,7 +1898,7 @@
           "sku": "FILALAB-PLA-GREY",
           "price": 21269,
           "isDeposit": false,
-          "stock": 320,
+          "stock": 316,
           "available": true,
           "options": [
             "Gris"
@@ -1862,7 +1910,7 @@
           "sku": "FILALAB-PLA-MARBLE",
           "price": 21269,
           "isDeposit": false,
-          "stock": 942,
+          "stock": 938,
           "available": true,
           "options": [
             "Marmol"
@@ -1874,7 +1922,7 @@
           "sku": "FILALAB-PLA-PINK",
           "price": 21269,
           "isDeposit": false,
-          "stock": 140,
+          "stock": 131,
           "available": true,
           "options": [
             "Rosa"
@@ -1886,7 +1934,7 @@
           "sku": "FILALAB-PLA-WHITE",
           "price": 21269,
           "isDeposit": false,
-          "stock": 4675,
+          "stock": 4642,
           "available": true,
           "options": [
             "Blanco"
@@ -1898,7 +1946,7 @@
           "sku": "FILALAB-PLA-WOODCOLOR",
           "price": 21269,
           "isDeposit": false,
-          "stock": 151,
+          "stock": 144,
           "available": true,
           "options": [
             "Madera"
@@ -1910,7 +1958,7 @@
           "sku": "FILALAB-PLA-YELLOW",
           "price": 21269,
           "isDeposit": false,
-          "stock": 358,
+          "stock": 345,
           "available": true,
           "options": [
             "Amarillo"
@@ -1922,7 +1970,7 @@
           "sku": "FILALAB-PLA-MARBLEBRICKGREY",
           "price": 21269,
           "isDeposit": false,
-          "stock": 479,
+          "stock": 476,
           "available": true,
           "options": [
             "Mármol Gris Ladrillo"
@@ -1934,7 +1982,7 @@
           "sku": "FILALAB-PLA-TRANSLUCENT",
           "price": 21269,
           "isDeposit": false,
-          "stock": 397,
+          "stock": 395,
           "available": true,
           "options": [
             "Translucido"
@@ -1946,7 +1994,7 @@
           "sku": "FILALAB-PLA-PURPLE",
           "price": 21269,
           "isDeposit": false,
-          "stock": 301,
+          "stock": 293,
           "available": true,
           "options": [
             "Purpura"
@@ -1958,7 +2006,7 @@
           "sku": "FILALAB-PLA-SEAGREEN",
           "price": 21269,
           "isDeposit": false,
-          "stock": 300,
+          "stock": 293,
           "available": true,
           "options": [
             "Verde"
@@ -1970,7 +2018,7 @@
           "sku": "FILALAB-PLA-REDORANG",
           "price": 21269,
           "isDeposit": false,
-          "stock": 873,
+          "stock": 869,
           "available": true,
           "options": [
             "Rojo Anaranjado"
@@ -1982,7 +2030,7 @@
           "sku": "FILALAB-PLA-GREYSILVER",
           "price": 21269,
           "isDeposit": false,
-          "stock": 551,
+          "stock": 546,
           "available": true,
           "options": [
             "Gris Plata"
@@ -1994,7 +2042,7 @@
           "sku": "FILALAB-PLA-BLUEVIOL",
           "price": 21269,
           "isDeposit": false,
-          "stock": 482,
+          "stock": 479,
           "available": true,
           "options": [
             "Azul Violaceo"
@@ -2006,7 +2054,7 @@
           "sku": "FILALAB-PLA-NAVYBLUE",
           "price": 21269,
           "isDeposit": false,
-          "stock": 378,
+          "stock": 364,
           "available": true,
           "options": [
             "Azul Navy"
@@ -2018,7 +2066,7 @@
           "sku": "FILALAB-PLA-CYAN",
           "price": 21269,
           "isDeposit": false,
-          "stock": 347,
+          "stock": 339,
           "available": true,
           "options": [
             "Cyan / Celeste"
@@ -2030,7 +2078,7 @@
           "sku": "FILALAB-PLA-ORANGPRAG",
           "price": 21269,
           "isDeposit": false,
-          "stock": 506,
+          "stock": 502,
           "available": true,
           "options": [
             "Naranja Praga"
@@ -2042,7 +2090,7 @@
           "sku": "FILALAB-PLA-ARMYGREEN",
           "price": 21269,
           "isDeposit": false,
-          "stock": 128,
+          "stock": 119,
           "available": true,
           "options": [
             "Verde Militar"
@@ -2054,7 +2102,7 @@
           "sku": "FILALAB-PLA-SKYN",
           "price": 21269,
           "isDeposit": false,
-          "stock": 178,
+          "stock": 170,
           "available": true,
           "options": [
             "Piel"
@@ -2074,7 +2122,7 @@
       "currency": "ARS",
       "transferPrice": 18204.56,
       "purchaseModes": [],
-      "stock": 3695,
+      "stock": 3659,
       "stockLabel": "En stock",
       "available": true,
       "brand": null,
@@ -2092,7 +2140,7 @@
           "sku": "FILALAB-PETG-BLACK",
           "price": 20687,
           "isDeposit": false,
-          "stock": 944,
+          "stock": 929,
           "available": true,
           "options": [
             "Negro"
@@ -2104,7 +2152,7 @@
           "sku": "FILALAB-PETG-BLUE",
           "price": 20687,
           "isDeposit": false,
-          "stock": 114,
+          "stock": 112,
           "available": true,
           "options": [
             "Azul"
@@ -2116,7 +2164,7 @@
           "sku": "FILALAB-PETG-RED",
           "price": 20687,
           "isDeposit": false,
-          "stock": 78,
+          "stock": 77,
           "available": true,
           "options": [
             "Rojo"
@@ -2128,7 +2176,7 @@
           "sku": "FILALAB-PETG-WHITE",
           "price": 20687,
           "isDeposit": false,
-          "stock": 155,
+          "stock": 147,
           "available": true,
           "options": [
             "Blanco"
@@ -2140,7 +2188,7 @@
           "sku": "FILALAB-PETG-YELLOW",
           "price": 20687,
           "isDeposit": false,
-          "stock": 165,
+          "stock": 164,
           "available": true,
           "options": [
             "Amarillo"
@@ -2176,7 +2224,7 @@
           "sku": "FILALAB-PETG-DARKGREEN",
           "price": 20687,
           "isDeposit": false,
-          "stock": 166,
+          "stock": 164,
           "available": true,
           "options": [
             "Verde Oscuro"
@@ -2188,7 +2236,7 @@
           "sku": "FILALAB-PETG-ORGPRAGA",
           "price": 20687,
           "isDeposit": false,
-          "stock": 202,
+          "stock": 201,
           "available": true,
           "options": [
             "Naranja Praga"
@@ -2200,7 +2248,7 @@
           "sku": "FILALAB-PETG-GREY",
           "price": 20687,
           "isDeposit": false,
-          "stock": 128,
+          "stock": 125,
           "available": true,
           "options": [
             "Gris"
@@ -2224,7 +2272,7 @@
           "sku": "FILALAB-PETG-YELLOWTRANSPARENT",
           "price": 20687,
           "isDeposit": false,
-          "stock": 234,
+          "stock": 233,
           "available": true,
           "options": [
             "Amarillo Transparente"
@@ -2284,7 +2332,7 @@
           "sku": "FILALAB-PETG-PURPLE",
           "price": 20687,
           "isDeposit": false,
-          "stock": 217,
+          "stock": 216,
           "available": true,
           "options": [
             "Púrpura"
@@ -2296,7 +2344,7 @@
           "sku": "FILALAB-PETG-PINKCH",
           "price": 20687,
           "isDeposit": false,
-          "stock": 169,
+          "stock": 168,
           "available": true,
           "options": [
             "Magenta"
@@ -2599,7 +2647,7 @@
       "currency": "ARS",
       "transferPrice": 2747272,
       "purchaseModes": [],
-      "stock": 14,
+      "stock": 13,
       "stockLabel": "En stock",
       "available": true,
       "brand": null,
@@ -2615,7 +2663,7 @@
           "sku": "BBLAB-P2SCOMBO",
           "price": 3121900,
           "isDeposit": false,
-          "stock": 14,
+          "stock": 13,
           "available": true,
           "options": [],
           "image": "https://acdn-us.mitiendanube.com/stores/005/528/607/products/p2s-combo-5-filamentos-2bb83a6299b9fff6ff17920090303210-1024-1024.webp"
@@ -2633,7 +2681,7 @@
       "currency": "ARS",
       "transferPrice": 1870792,
       "purchaseModes": [],
-      "stock": 18,
+      "stock": 17,
       "stockLabel": "En stock",
       "available": true,
       "brand": null,
@@ -2649,7 +2697,7 @@
           "sku": null,
           "price": 2125900,
           "isDeposit": false,
-          "stock": 18,
+          "stock": 17,
           "available": true,
           "options": [],
           "image": "https://acdn-us.mitiendanube.com/stores/005/528/607/products/p1s-combo-5-filamentos-a39d7ed4748560b27717920090591076-1024-1024.webp"
@@ -2667,7 +2715,7 @@
       "currency": "ARS",
       "transferPrice": 1394712,
       "purchaseModes": [],
-      "stock": 77,
+      "stock": 76,
       "stockLabel": "En stock",
       "available": true,
       "brand": null,
@@ -2683,7 +2731,7 @@
           "sku": "BBLAB-A1COMBOFILAS",
           "price": 1584900,
           "isDeposit": false,
-          "stock": 77,
+          "stock": 76,
           "available": true,
           "options": [],
           "image": "https://acdn-us.mitiendanube.com/stores/005/528/607/products/a1-combo-5-filamentos-bb03b994ec5d412a6a17920081282624-1024-1024.webp"
@@ -2945,7 +2993,7 @@
       "purchaseModes": [
         "Entrega inmediata"
       ],
-      "stock": 7,
+      "stock": 6,
       "stockLabel": "En stock",
       "available": true,
       "brand": null,
@@ -2961,7 +3009,7 @@
           "sku": "BBLAB-A1",
           "price": 968900,
           "isDeposit": false,
-          "stock": 7,
+          "stock": 6,
           "available": true,
           "options": [
             "ENTREGA INMEDIATA",
@@ -2984,7 +3032,7 @@
       "purchaseModes": [
         "Entrega inmediata"
       ],
-      "stock": 31,
+      "stock": 30,
       "stockLabel": "En stock",
       "available": true,
       "brand": null,
@@ -3000,7 +3048,7 @@
           "sku": "BBLAB-A1MINI",
           "price": 578900,
           "isDeposit": false,
-          "stock": 31,
+          "stock": 30,
           "available": true,
           "options": [
             "FDM",
@@ -3130,7 +3178,7 @@
       "purchaseModes": [
         "Entrega inmediata"
       ],
-      "stock": 40,
+      "stock": 38,
       "stockLabel": "En stock",
       "available": true,
       "brand": null,
@@ -3146,7 +3194,7 @@
           "sku": "BBLAB-P1SCOMBO",
           "price": 2019900,
           "isDeposit": false,
-          "stock": 40,
+          "stock": 38,
           "available": true,
           "options": [
             "ENTREGA INMEDIATA",
@@ -3392,7 +3440,7 @@
         "Preventa",
         "Entrega inmediata"
       ],
-      "stock": 24,
+      "stock": 23,
       "stockLabel": "En stock",
       "available": true,
       "brand": null,
@@ -3408,7 +3456,7 @@
           "sku": "BBLAB-P2SCOMBO",
           "price": 3001900,
           "isDeposit": false,
-          "stock": 24,
+          "stock": 23,
           "available": true,
           "options": [
             "ENTREGA INMEDIATA",
@@ -3445,7 +3493,7 @@
         "Preventa",
         "Entrega inmediata"
       ],
-      "stock": 55,
+      "stock": 53,
       "stockLabel": "En stock",
       "available": true,
       "brand": null,
@@ -3472,7 +3520,7 @@
           "sku": "SNAP-INMEDIATA",
           "price": 2490000,
           "isDeposit": false,
-          "stock": 55,
+          "stock": 53,
           "available": true,
           "options": [
             "ENTREGA INMEDIATA",
@@ -3529,7 +3577,7 @@
       "currency": "ARS",
       "transferPrice": 1932392,
       "purchaseModes": [],
-      "stock": 14,
+      "stock": 13,
       "stockLabel": "En stock",
       "available": true,
       "brand": null,
@@ -3545,7 +3593,7 @@
           "sku": "",
           "price": 2195900,
           "isDeposit": false,
-          "stock": 14,
+          "stock": 13,
           "available": true,
           "options": [],
           "image": "https://acdn-us.mitiendanube.com/stores/005/528/607/products/p1s-combo-8-filamentos-046faac50264afbdaf17920085521877-1024-1024.webp"
@@ -3853,7 +3901,7 @@
       "purchaseModes": [
         "Preventa"
       ],
-      "stock": 19962,
+      "stock": 19956,
       "stockLabel": "En stock",
       "available": true,
       "brand": null,
@@ -3869,7 +3917,7 @@
           "sku": "BB-LAB-P3C",
           "price": 3358000,
           "isDeposit": false,
-          "stock": 9970,
+          "stock": 9964,
           "available": true,
           "options": [
             "Pago Total - ENTREGA FEBRERO"

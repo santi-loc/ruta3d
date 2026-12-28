@@ -1,34 +1,35 @@
 {
-  "startedAt": "2026-12-27T15:11:23.830Z",
-  "refreshedAt": "2026-12-27T15:14:28.518Z",
+  "startedAt": "2026-12-28T18:46:02.669Z",
+  "refreshedAt": "2026-12-28T18:49:54.921Z",
   "status": "partial",
   "lastSuccessfulFullRefreshAt": "2026-10-28T15:02:28.382Z",
-  "updatedStores": 17,
-  "staleStores": 4,
+  "updatedStores": 14,
+  "staleStores": 7,
   "oldestScrapedAt": "2026-10-29T15:04:10.449Z",
-  "newestScrapedAt": "2026-12-27T15:14:28.488Z",
+  "newestScrapedAt": "2026-12-28T18:49:54.872Z",
   "stores": [
     {
       "store": "3DTisk",
       "status": "updated",
-      "count": 335,
-      "scrapedAt": "2026-12-27T15:11:30.749Z"
+      "count": 334,
+      "scrapedAt": "2026-12-28T18:46:11.310Z"
     },
     {
       "store": "3Dimension",
       "status": "updated",
       "count": 13,
-      "scrapedAt": "2026-12-27T15:11:26.939Z"
+      "scrapedAt": "2026-12-28T18:46:05.752Z"
     },
     {
       "store": "Creaxis 3D",
       "status": "updated",
       "count": 143,
-      "scrapedAt": "2026-12-27T15:11:28.851Z"
+      "scrapedAt": "2026-12-28T18:46:07.423Z"
     },
     {
       "store": "Dino 3D",
-      "status": "updated",
+      "status": "stale",
+      "reason": "exit 1",
       "count": 552,
       "scrapedAt": "2026-12-27T15:11:25.987Z"
     },
@@ -36,11 +37,12 @@
       "store": "Erexit 3D",
       "status": "updated",
       "count": 89,
-      "scrapedAt": "2026-12-27T15:11:30.473Z"
+      "scrapedAt": "2026-12-28T18:46:08.292Z"
     },
     {
       "store": "Filacolor",
-      "status": "updated",
+      "status": "stale",
+      "reason": "exit 1",
       "count": 64,
       "scrapedAt": "2026-12-27T15:11:29.504Z"
     },
@@ -48,19 +50,19 @@
       "store": "Laboratorio 3D",
       "status": "updated",
       "count": 73,
-      "scrapedAt": "2026-12-27T15:11:31.119Z"
+      "scrapedAt": "2026-12-28T18:46:08.889Z"
     },
     {
       "store": "i3D Tienda",
       "status": "updated",
       "count": 356,
-      "scrapedAt": "2026-12-27T15:11:42.658Z"
+      "scrapedAt": "2026-12-28T18:46:22.043Z"
     },
     {
       "store": "Gprint 3D",
       "status": "updated",
       "count": 210,
-      "scrapedAt": "2026-12-27T15:11:38.565Z"
+      "scrapedAt": "2026-12-28T18:46:19.588Z"
     },
     {
       "store": "Global Value",
@@ -73,31 +75,31 @@
       "store": "Lefasoc",
       "status": "updated",
       "count": 181,
-      "scrapedAt": "2026-12-27T15:11:33.977Z"
+      "scrapedAt": "2026-12-28T18:46:15.126Z"
     },
     {
       "store": "TP3D",
       "status": "updated",
-      "count": 505,
-      "scrapedAt": "2026-12-27T15:11:54.178Z"
+      "count": 504,
+      "scrapedAt": "2026-12-28T18:46:34.283Z"
     },
     {
       "store": "Proyecto Color",
       "status": "updated",
-      "count": 1086,
-      "scrapedAt": "2026-12-27T15:14:28.488Z"
+      "count": 1087,
+      "scrapedAt": "2026-12-28T18:49:54.872Z"
     },
     {
       "store": "Kimera 3D",
       "status": "updated",
       "count": 366,
-      "scrapedAt": "2026-12-27T15:12:00.720Z"
+      "scrapedAt": "2026-12-28T18:46:36.288Z"
     },
     {
       "store": "Osiris 3D",
       "status": "updated",
       "count": 44,
-      "scrapedAt": "2026-12-27T15:12:08.110Z"
+      "scrapedAt": "2026-12-28T18:46:46.371Z"
     },
     {
       "store": "Todo 3D",
@@ -110,7 +112,7 @@
       "store": "Trimetra 3D",
       "status": "updated",
       "count": 54,
-      "scrapedAt": "2026-12-27T15:11:56.709Z"
+      "scrapedAt": "2026-12-28T18:46:36.235Z"
     },
     {
       "store": "WeTech",
@@ -123,11 +125,12 @@
       "store": "Llaveprint",
       "status": "updated",
       "count": 18,
-      "scrapedAt": "2026-12-27T15:11:58.433Z"
+      "scrapedAt": "2026-12-28T18:46:37.617Z"
     },
     {
       "store": "Star Impression 3D",
-      "status": "updated",
+      "status": "stale",
+      "reason": "exit 1",
       "count": 408,
       "scrapedAt": "2026-12-27T15:12:06.955Z"
     },
