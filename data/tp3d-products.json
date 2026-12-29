@@ -4,8 +4,8 @@
     "domain": "tp3d.com.ar",
     "baseUrl": "https://tp3d.com.ar"
   },
-  "scrapedAt": "2026-12-28T18:46:34.283Z",
-  "count": 504,
+  "scrapedAt": "2026-12-29T16:19:54.152Z",
+  "count": 505,
   "pages": [
     {
       "listing": "Insumos",
@@ -32,8 +32,8 @@
       "listing": "Insumos",
       "page": 4,
       "url": "https://tp3d.com.ar/127-insumos?page=4",
-      "found": 14,
-      "added": 14
+      "found": 15,
+      "added": 15
     },
     {
       "listing": "Impresoras FDM",
@@ -642,6 +642,56 @@
       "variants": []
     },
     {
+      "id": "tp3d-2658",
+      "sourceProductId": "2658",
+      "store": "TP3D",
+      "domain": "tp3d.com.ar",
+      "name": "Combo Filamento Hellbot ECOFILA Pla Primarios 3kg 1,75mm",
+      "category": "Filamentos",
+      "price": 59373,
+      "currency": "ARS",
+      "transferPrice": 56404,
+      "stock": null,
+      "stockLabel": "En stock",
+      "available": true,
+      "brand": null,
+      "tags": [
+        "PLA",
+        "Hellbot",
+        "combo",
+        "Insumos"
+      ],
+      "image": "https://tp3d.com.ar/9662-large_default/combo-filamento-hellbot-ecofila-pla-primarios-3kg-175mm.jpg",
+      "url": "https://tp3d.com.ar/TP3D/2658-combo-filamento-hellbot-ecofila-pla-primarios-3kg-175mm.html",
+      "scrapedFrom": "https://tp3d.com.ar/127-insumos",
+      "variants": []
+    },
+    {
+      "id": "tp3d-2659",
+      "sourceProductId": "2659",
+      "store": "TP3D",
+      "domain": "tp3d.com.ar",
+      "name": "Combo Filamento Hellbot ECOFILA Pla Primarios Recarga 3kg 1,75mm",
+      "category": "Filamentos",
+      "price": 53973,
+      "currency": "ARS",
+      "transferPrice": 51274,
+      "stock": null,
+      "stockLabel": "En stock",
+      "available": true,
+      "brand": null,
+      "tags": [
+        "PLA",
+        "Hellbot",
+        "combo",
+        "Insumos"
+      ],
+      "image": "https://tp3d.com.ar/9669-large_default/combo-filamento-hellbot-ecofila-pla-primarios-recarga-3kg-175mm.jpg",
+      "url": "https://tp3d.com.ar/TP3D/2659-combo-filamento-hellbot-ecofila-pla-primarios-recarga-3kg-175mm.html",
+      "scrapedFrom": "https://tp3d.com.ar/127-insumos",
+      "variants": []
+    },
+    {
       "id": "tp3d-2662",
       "sourceProductId": "2662",
       "store": "TP3D",
@@ -738,7 +788,7 @@
       ],
       "image": "https://tp3d.com.ar/9684-large_default/mega-combo-filamento-hellbot-ecofila-pla-negro-mix-5kg-175mm.jpg",
       "url": "https://tp3d.com.ar/TP3D/2661-mega-combo-filamento-hellbot-ecofila-pla-negro-mix-5kg-175mm.html",
-      "scrapedFrom": "https://tp3d.com.ar/127-insumos",
+      "scrapedFrom": "https://tp3d.com.ar/127-insumos?page=2",
       "variants": []
     },
     {
@@ -763,7 +813,7 @@
       ],
       "image": "https://tp3d.com.ar/8864-large_default/filamento-hellbot-ecofila-pla-con-carrete-inyectado-combo-2kg-seleccion-argentina.jpg",
       "url": "https://tp3d.com.ar/filamentos-3d/2569-filamento-hellbot-ecofila-pla-con-carrete-inyectado-combo-2kg-seleccion-argentina.html",
-      "scrapedFrom": "https://tp3d.com.ar/127-insumos",
+      "scrapedFrom": "https://tp3d.com.ar/127-insumos?page=2",
       "variants": []
     },
     {
@@ -1315,7 +1365,7 @@
       ],
       "image": "https://tp3d.com.ar/10386-large_default/filamento-hellbot-ecofila-pla-satinado-175mm-1kg.jpg",
       "url": "https://tp3d.com.ar/filamentos-3d/2737-1683-filamento-hellbot-ecofila-pla-satinado-175mm-1kg.html#/4-color-negro",
-      "scrapedFrom": "https://tp3d.com.ar/127-insumos?page=2",
+      "scrapedFrom": "https://tp3d.com.ar/127-insumos?page=3",
       "variants": []
     },
     {
@@ -1340,7 +1390,7 @@
       ],
       "image": "https://tp3d.com.ar/11691-large_default/combo-filamento-hellbot-ecofila-pla-negro-10kg-175mm.jpg",
       "url": "https://tp3d.com.ar/TP3D/2840-combo-filamento-hellbot-ecofila-pla-negro-10kg-175mm.html",
-      "scrapedFrom": "https://tp3d.com.ar/127-insumos?page=2",
+      "scrapedFrom": "https://tp3d.com.ar/127-insumos?page=3",
       "variants": []
     },
     {
@@ -1766,31 +1816,6 @@
       "variants": []
     },
     {
-      "id": "tp3d-2658",
-      "sourceProductId": "2658",
-      "store": "TP3D",
-      "domain": "tp3d.com.ar",
-      "name": "Combo Filamento Hellbot ECOFILA Pla Primarios 3kg 1,75mm",
-      "category": "Filamentos",
-      "price": 59373,
-      "currency": "ARS",
-      "transferPrice": 56404,
-      "stock": null,
-      "stockLabel": "En stock",
-      "available": true,
-      "brand": null,
-      "tags": [
-        "PLA",
-        "Hellbot",
-        "combo",
-        "Insumos"
-      ],
-      "image": "https://tp3d.com.ar/9662-large_default/combo-filamento-hellbot-ecofila-pla-primarios-3kg-175mm.jpg",
-      "url": "https://tp3d.com.ar/TP3D/2658-combo-filamento-hellbot-ecofila-pla-primarios-3kg-175mm.html",
-      "scrapedFrom": "https://tp3d.com.ar/127-insumos?page=3",
-      "variants": []
-    },
-    {
       "id": "tp3d-1857",
       "sourceProductId": "1857",
       "store": "TP3D",
@@ -1936,7 +1961,7 @@
       ],
       "image": "https://tp3d.com.ar/5336-large_default/filamento-hellbot-ecofila-tpu-flex-175mm-1kg.jpg",
       "url": "https://tp3d.com.ar/filamentos-3d/1858-626-filamento-hellbot-ecofila-tpu-flex-175mm-1kg.html#/2-color-rojo",
-      "scrapedFrom": "https://tp3d.com.ar/127-insumos?page=3",
+      "scrapedFrom": "https://tp3d.com.ar/127-insumos?page=4",
       "variants": []
     },
     {
@@ -2419,6 +2444,29 @@
       "variants": []
     },
     {
+      "id": "tp3d-2084",
+      "sourceProductId": "2084",
+      "store": "TP3D",
+      "domain": "tp3d.com.ar",
+      "name": "Impresora 3D Creality Ender 3 V3 SE + Camara Mintion",
+      "category": "Impresoras",
+      "price": 468449,
+      "currency": "ARS",
+      "transferPrice": 445027,
+      "stock": null,
+      "stockLabel": "En stock",
+      "available": true,
+      "brand": null,
+      "tags": [
+        "Creality",
+        "Impresoras FDM"
+      ],
+      "image": "https://tp3d.com.ar/5939-large_default/impresora-creality-ender-3-v3-se.jpg",
+      "url": "https://tp3d.com.ar/combos/2084-impresora-creality-ender-3-v3-se.html",
+      "scrapedFrom": "https://tp3d.com.ar/203-all-fdm",
+      "variants": []
+    },
+    {
       "id": "tp3d-2281",
       "sourceProductId": "2281",
       "store": "TP3D",
@@ -2438,6 +2486,29 @@
       ],
       "image": "https://tp3d.com.ar/6572-large_default/preventa-mayo-impresora-anycubic-kobra-3-max-combo-fdm.jpg",
       "url": "https://tp3d.com.ar/impresoras-fdm/2281-preventa-mayo-impresora-anycubic-kobra-3-max-combo-fdm.html",
+      "scrapedFrom": "https://tp3d.com.ar/203-all-fdm",
+      "variants": []
+    },
+    {
+      "id": "tp3d-1175",
+      "sourceProductId": "1175",
+      "store": "TP3D",
+      "domain": "tp3d.com.ar",
+      "name": "Impresora 3D Creality Ender 3 V3 SE FDM",
+      "category": "Impresoras",
+      "price": 370999,
+      "currency": "ARS",
+      "transferPrice": 352449,
+      "stock": null,
+      "stockLabel": "En stock",
+      "available": true,
+      "brand": null,
+      "tags": [
+        "Creality",
+        "Impresoras FDM"
+      ],
+      "image": "https://tp3d.com.ar/1696-large_default/impresora-creality-ender-3-v3-se.jpg",
+      "url": "https://tp3d.com.ar/impresoras-fdm/1175-impresora-creality-ender-3-v3-se.html",
       "scrapedFrom": "https://tp3d.com.ar/203-all-fdm",
       "variants": []
     },
@@ -2632,6 +2703,31 @@
       "variants": []
     },
     {
+      "id": "tp3d-2592",
+      "sourceProductId": "2592",
+      "store": "TP3D",
+      "domain": "tp3d.com.ar",
+      "name": "Combo Impresora 3D Creality Ender 3 V3 SE FDM + 5kg Filamento PLA Soleyin",
+      "category": "Filamentos",
+      "price": 413259,
+      "currency": "ARS",
+      "transferPrice": 392596,
+      "stock": null,
+      "stockLabel": "En stock",
+      "available": true,
+      "brand": null,
+      "tags": [
+        "PLA",
+        "Creality",
+        "combo",
+        "Impresoras FDM"
+      ],
+      "image": "https://tp3d.com.ar/9017-large_default/combo-impresora-3d-creality-ender-3-v3-se-fdm-5kg-filamento-pla-soleyin.jpg",
+      "url": "https://tp3d.com.ar/combos/2592-combo-impresora-3d-creality-ender-3-v3-se-fdm-5kg-filamento-pla-soleyin.html",
+      "scrapedFrom": "https://tp3d.com.ar/203-all-fdm",
+      "variants": []
+    },
+    {
       "id": "tp3d-2595",
       "sourceProductId": "2595",
       "store": "TP3D",
@@ -2794,7 +2890,7 @@
       ],
       "image": "https://tp3d.com.ar/9833-large_default/impresora-3d-anycubic-kobra-s1-ace-2-pro-combo.jpg",
       "url": "https://tp3d.com.ar/impresoras-fdm/2680-impresora-3d-anycubic-kobra-s1-ace-2-pro-combo.html",
-      "scrapedFrom": "https://tp3d.com.ar/203-all-fdm",
+      "scrapedFrom": "https://tp3d.com.ar/203-all-fdm?page=2",
       "variants": []
     },
     {
@@ -2818,7 +2914,7 @@
       ],
       "image": "https://tp3d.com.ar/10013-large_default/impresora-3d-anycubic-kobra-s1-max-combo-fdm.jpg",
       "url": "https://tp3d.com.ar/impresoras-fdm/2686-impresora-3d-anycubic-kobra-s1-max-combo-fdm.html",
-      "scrapedFrom": "https://tp3d.com.ar/203-all-fdm",
+      "scrapedFrom": "https://tp3d.com.ar/203-all-fdm?page=2",
       "variants": []
     },
     {
@@ -2842,7 +2938,7 @@
       ],
       "image": "https://tp3d.com.ar/10353-large_default/refurbished-impresora-3d-creality-hi-combo-fdm.jpg",
       "url": "https://tp3d.com.ar/impresoras-fdm/2734-refurbished-impresora-3d-creality-hi-combo-fdm.html",
-      "scrapedFrom": "https://tp3d.com.ar/203-all-fdm",
+      "scrapedFrom": "https://tp3d.com.ar/203-all-fdm?page=2",
       "variants": []
     },
     {
@@ -3368,7 +3464,7 @@
       ],
       "image": "https://tp3d.com.ar/12042-large_default/refurbished-impresora-3d-bambu-lab-a1-combo-multicolor-ams-fdm-envio-en-el-dia-cabagba.jpg",
       "url": "https://tp3d.com.ar/envio-flash/2884-refurbished-impresora-3d-bambu-lab-a1-combo-multicolor-ams-fdm-envio-en-el-dia-cabagba.html",
-      "scrapedFrom": "https://tp3d.com.ar/203-all-fdm?page=2",
+      "scrapedFrom": "https://tp3d.com.ar/203-all-fdm?page=3",
       "variants": []
     },
     {
@@ -3392,7 +3488,7 @@
       ],
       "image": "https://tp3d.com.ar/12273-large_default/impresora-3d-bambu-lab-a1-combo-multicolor-ams-fdm-envio-en-el-dia-cabagba.jpg",
       "url": "https://tp3d.com.ar/envio-flash/2903-impresora-3d-bambu-lab-a1-combo-multicolor-ams-fdm-envio-en-el-dia-cabagba.html",
-      "scrapedFrom": "https://tp3d.com.ar/203-all-fdm?page=2",
+      "scrapedFrom": "https://tp3d.com.ar/203-all-fdm?page=3",
       "variants": []
     },
     {
@@ -3416,7 +3512,7 @@
       ],
       "image": "https://tp3d.com.ar/4986-large_default/impresora-3d-anycubic-kobra-s1-combo-fdm.jpg",
       "url": "https://tp3d.com.ar/impresoras-fdm/1871-impresora-3d-anycubic-kobra-s1-combo-fdm.html",
-      "scrapedFrom": "https://tp3d.com.ar/203-all-fdm?page=2",
+      "scrapedFrom": "https://tp3d.com.ar/203-all-fdm?page=3",
       "variants": []
     },
     {
@@ -3768,29 +3864,6 @@
       "variants": []
     },
     {
-      "id": "tp3d-2084",
-      "sourceProductId": "2084",
-      "store": "TP3D",
-      "domain": "tp3d.com.ar",
-      "name": "Impresora 3D Creality Ender 3 V3 SE + Camara Mintion",
-      "category": "Impresoras",
-      "price": 468449,
-      "currency": "ARS",
-      "transferPrice": 445027,
-      "stock": null,
-      "stockLabel": "En stock",
-      "available": true,
-      "brand": null,
-      "tags": [
-        "Creality",
-        "Impresoras FDM"
-      ],
-      "image": "https://tp3d.com.ar/5939-large_default/impresora-creality-ender-3-v3-se.jpg",
-      "url": "https://tp3d.com.ar/combos/2084-impresora-creality-ender-3-v3-se.html",
-      "scrapedFrom": "https://tp3d.com.ar/203-all-fdm?page=3",
-      "variants": []
-    },
-    {
       "id": "tp3d-1171",
       "sourceProductId": "1171",
       "store": "TP3D",
@@ -3810,29 +3883,6 @@
       ],
       "image": "https://tp3d.com.ar/1699-large_default/impresora-creality-k1-max-fdm.jpg",
       "url": "https://tp3d.com.ar/impresoras-fdm/1171-impresora-creality-k1-max-fdm.html",
-      "scrapedFrom": "https://tp3d.com.ar/203-all-fdm?page=3",
-      "variants": []
-    },
-    {
-      "id": "tp3d-1175",
-      "sourceProductId": "1175",
-      "store": "TP3D",
-      "domain": "tp3d.com.ar",
-      "name": "Impresora 3D Creality Ender 3 V3 SE FDM",
-      "category": "Impresoras",
-      "price": 370999,
-      "currency": "ARS",
-      "transferPrice": 352449,
-      "stock": null,
-      "stockLabel": "En stock",
-      "available": true,
-      "brand": null,
-      "tags": [
-        "Creality",
-        "Impresoras FDM"
-      ],
-      "image": "https://tp3d.com.ar/1696-large_default/impresora-creality-ender-3-v3-se.jpg",
-      "url": "https://tp3d.com.ar/impresoras-fdm/1175-impresora-creality-ender-3-v3-se.html",
       "scrapedFrom": "https://tp3d.com.ar/203-all-fdm?page=3",
       "variants": []
     },
@@ -3977,7 +4027,7 @@
       ],
       "image": "https://tp3d.com.ar/7663-large_default/impresora-3d-anycubic-kobra-3-v2-combo-fdm.jpg",
       "url": "https://tp3d.com.ar/impresoras-fdm/2437-impresora-3d-anycubic-kobra-3-v2-combo-fdm.html",
-      "scrapedFrom": "https://tp3d.com.ar/203-all-fdm?page=3",
+      "scrapedFrom": "https://tp3d.com.ar/203-all-fdm?page=4",
       "variants": []
     },
     {
@@ -4169,31 +4219,6 @@
       ],
       "image": "https://tp3d.com.ar/9015-large_default/combo-impresora-3d-creality-ender-3-v3-ke-fdm-5kg-filamento-soleyin.jpg",
       "url": "https://tp3d.com.ar/combos/2591-combo-impresora-3d-creality-ender-3-v3-ke-fdm-5kg-filamento-soleyin.html",
-      "scrapedFrom": "https://tp3d.com.ar/203-all-fdm?page=4",
-      "variants": []
-    },
-    {
-      "id": "tp3d-2592",
-      "sourceProductId": "2592",
-      "store": "TP3D",
-      "domain": "tp3d.com.ar",
-      "name": "Combo Impresora 3D Creality Ender 3 V3 SE FDM + 5kg Filamento PLA Soleyin",
-      "category": "Filamentos",
-      "price": 413259,
-      "currency": "ARS",
-      "transferPrice": 392596,
-      "stock": null,
-      "stockLabel": "En stock",
-      "available": true,
-      "brand": null,
-      "tags": [
-        "PLA",
-        "Creality",
-        "combo",
-        "Impresoras FDM"
-      ],
-      "image": "https://tp3d.com.ar/9017-large_default/combo-impresora-3d-creality-ender-3-v3-se-fdm-5kg-filamento-pla-soleyin.jpg",
-      "url": "https://tp3d.com.ar/combos/2592-combo-impresora-3d-creality-ender-3-v3-se-fdm-5kg-filamento-pla-soleyin.html",
       "scrapedFrom": "https://tp3d.com.ar/203-all-fdm?page=4",
       "variants": []
     },
@@ -8180,30 +8205,6 @@
       "variants": []
     },
     {
-      "id": "tp3d-552",
-      "sourceProductId": "552",
-      "store": "TP3D",
-      "domain": "tp3d.com.ar",
-      "name": "Placa madre Hellbot Magna 2 V1.3",
-      "category": "Filamentos",
-      "price": 131770,
-      "currency": "ARS",
-      "transferPrice": 125182,
-      "stock": null,
-      "stockLabel": "En stock",
-      "available": true,
-      "brand": null,
-      "tags": [
-        "PLA",
-        "Hellbot",
-        "Repuestos"
-      ],
-      "image": "https://tp3d.com.ar/644-large_default/placa-madre-hellbot-magna-2-v13.jpg",
-      "url": "https://tp3d.com.ar/partes-y-repuestos/552-placa-madre-hellbot-magna-2-v13.html",
-      "scrapedFrom": "https://tp3d.com.ar/10-partes-y-repuestos?page=6",
-      "variants": []
-    },
-    {
       "id": "tp3d-553",
       "sourceProductId": "553",
       "store": "TP3D",
@@ -8224,7 +8225,7 @@
       ],
       "image": "https://tp3d.com.ar/643-large_default/placa-madre-hellbot-v30.jpg",
       "url": "https://tp3d.com.ar/partes-y-repuestos/553-placa-madre-hellbot-v30.html",
-      "scrapedFrom": "https://tp3d.com.ar/10-partes-y-repuestos?page=7",
+      "scrapedFrom": "https://tp3d.com.ar/10-partes-y-repuestos?page=6",
       "variants": []
     },
     {
@@ -8781,7 +8782,7 @@
       ],
       "image": "https://tp3d.com.ar/350-large_default/sensor-de-corte-de-filamento-creality-ender-6.jpg",
       "url": "https://tp3d.com.ar/partes-y-repuestos/981-sensor-de-corte-de-filamento-creality-ender-6.html",
-      "scrapedFrom": "https://tp3d.com.ar/10-partes-y-repuestos?page=8",
+      "scrapedFrom": "https://tp3d.com.ar/10-partes-y-repuestos?page=7",
       "variants": []
     },
     {
@@ -9308,6 +9309,29 @@
       ],
       "image": "https://tp3d.com.ar/1051-large_default/cable-de-extrusor-creality-cr10s-pro-v2.jpg",
       "url": "https://tp3d.com.ar/partes-y-repuestos/180-cable-de-extrusor-creality-cr10s-pro-v2.html",
+      "scrapedFrom": "https://tp3d.com.ar/10-partes-y-repuestos?page=8",
+      "variants": []
+    },
+    {
+      "id": "tp3d-182",
+      "sourceProductId": "182",
+      "store": "TP3D",
+      "domain": "tp3d.com.ar",
+      "name": "Cable de extrusor Hellbot Magna 1 V2 Sensor nuevo",
+      "category": "Repuestos",
+      "price": 3520,
+      "currency": "ARS",
+      "transferPrice": 3344,
+      "stock": null,
+      "stockLabel": "En stock",
+      "available": true,
+      "brand": null,
+      "tags": [
+        "Hellbot",
+        "Repuestos"
+      ],
+      "image": "https://tp3d.com.ar/1049-large_default/cable-de-extrusor-hellbot-magna-1-v2-sensor-nuevo.jpg",
+      "url": "https://tp3d.com.ar/partes-y-repuestos/182-cable-de-extrusor-hellbot-magna-1-v2-sensor-nuevo.html",
       "scrapedFrom": "https://tp3d.com.ar/10-partes-y-repuestos?page=8",
       "variants": []
     },
@@ -11680,6 +11704,29 @@
       "variants": []
     },
     {
+      "id": "tp3d-2095",
+      "sourceProductId": "2095",
+      "store": "TP3D",
+      "domain": "tp3d.com.ar",
+      "name": "Escáner 3D Creality CR Scan Raptor X",
+      "category": "Impresoras",
+      "price": 7690000,
+      "currency": "ARS",
+      "transferPrice": 7305500,
+      "stock": null,
+      "stockLabel": "En stock",
+      "available": true,
+      "brand": null,
+      "tags": [
+        "Creality",
+        "Scanners"
+      ],
+      "image": "https://tp3d.com.ar/5992-large_default/preventa-mayo-escaner-3d-creality-cr-scan-raptor-x.jpg",
+      "url": "https://tp3d.com.ar/Scanners/2095-preventa-mayo-escaner-3d-creality-cr-scan-raptor-x.html",
+      "scrapedFrom": "https://tp3d.com.ar/13-scanners",
+      "variants": []
+    },
+    {
       "id": "tp3d-2331",
       "sourceProductId": "2331",
       "store": "TP3D",
@@ -11859,29 +11906,6 @@
       ],
       "image": "https://tp3d.com.ar/4859-large_default/scanner-3d-revopoint-inspire-kit-movil.jpg",
       "url": "https://tp3d.com.ar/Scanners/1852-scanner-3d-revopoint-inspire-kit-movil.html",
-      "scrapedFrom": "https://tp3d.com.ar/13-scanners",
-      "variants": []
-    },
-    {
-      "id": "tp3d-2095",
-      "sourceProductId": "2095",
-      "store": "TP3D",
-      "domain": "tp3d.com.ar",
-      "name": "Escáner 3D Creality CR Scan Raptor X",
-      "category": "Impresoras",
-      "price": 7690000,
-      "currency": "ARS",
-      "transferPrice": 7305500,
-      "stock": null,
-      "stockLabel": "En stock",
-      "available": true,
-      "brand": null,
-      "tags": [
-        "Creality",
-        "Scanners"
-      ],
-      "image": "https://tp3d.com.ar/5992-large_default/preventa-mayo-escaner-3d-creality-cr-scan-raptor-x.jpg",
-      "url": "https://tp3d.com.ar/Scanners/2095-preventa-mayo-escaner-3d-creality-cr-scan-raptor-x.html",
       "scrapedFrom": "https://tp3d.com.ar/13-scanners",
       "variants": []
     },

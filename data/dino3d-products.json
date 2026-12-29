@@ -5,15 +5,15 @@
     "baseUrl": "https://www.dino3d.com.ar",
     "listingPath": "/productos.php"
   },
-  "scrapedAt": "2026-12-27T15:11:25.987Z",
-  "count": 552,
+  "scrapedAt": "2026-12-29T16:19:25.812Z",
+  "count": 554,
   "pages": [
     {
       "page": 1,
       "path": "/productos.php",
       "url": "https://www.dino3d.com.ar/productos.php?por_pagina=Todos",
-      "found": 552,
-      "added": 552
+      "found": 554,
+      "added": 554
     }
   ],
   "products": [
@@ -53,6 +53,45 @@
             "A1"
           ],
           "image": "https://www.dino3d.com.ar/img/productos/BambuA1-20260401211617-e49a04.png"
+        }
+      ]
+    },
+    {
+      "id": "dino3d-BAM-A1-MIN-COM",
+      "sourceProductId": "BAM-A1-MIN-COM",
+      "store": "Dino 3D",
+      "domain": "dino3d.com.ar",
+      "name": "Bambu Lab A1 Mini Combo",
+      "category": "Impresoras",
+      "price": 1056900,
+      "currency": "ARS",
+      "previousPrice": null,
+      "transferPrice": null,
+      "purchaseModes": [
+        "Entrega inmediata"
+      ],
+      "stock": 1,
+      "stockLabel": "En stock",
+      "available": true,
+      "brand": "Bambu Lab",
+      "color": null,
+      "tags": [
+        "Bambu Lab"
+      ],
+      "image": "https://www.dino3d.com.ar/img/productos/BambuA1Mini-20260401234654-1de620.png",
+      "url": "https://www.dino3d.com.ar/productos.php?q=BAM-A1-MIN-COM",
+      "scrapedFrom": "https://www.dino3d.com.ar/productos.php?por_pagina=Todos",
+      "variants": [
+        {
+          "id": "BAM-A1-MIN-COM",
+          "sku": "BAM-A1-MIN-COM",
+          "price": 1056900,
+          "stock": 1,
+          "available": true,
+          "options": [
+            "A1"
+          ],
+          "image": "https://www.dino3d.com.ar/img/productos/BambuA1Mini-20260401234654-1de620.png"
         }
       ]
     },
@@ -297,6 +336,45 @@
       ]
     },
     {
+      "id": "dino3d-BAM-AMS-LIT",
+      "sourceProductId": "BAM-AMS-LIT",
+      "store": "Dino 3D",
+      "domain": "dino3d.com.ar",
+      "name": "Ams Lite Bambu Lab A1/ A1 Min",
+      "category": "Impresoras",
+      "price": 710000,
+      "currency": "ARS",
+      "previousPrice": null,
+      "transferPrice": null,
+      "purchaseModes": [
+        "Entrega inmediata"
+      ],
+      "stock": 1,
+      "stockLabel": "En stock",
+      "available": true,
+      "brand": "Bambu Lab",
+      "color": null,
+      "tags": [
+        "Bambu Lab"
+      ],
+      "image": "https://www.dino3d.com.ar/img/productos/WhatsAppImage2026-07-31at22206PM-20260731142226-bf4cf2.jpeg",
+      "url": "https://www.dino3d.com.ar/productos.php?q=BAM-AMS-LIT",
+      "scrapedFrom": "https://www.dino3d.com.ar/productos.php?por_pagina=Todos",
+      "variants": [
+        {
+          "id": "BAM-AMS-LIT",
+          "sku": "BAM-AMS-LIT",
+          "price": 710000,
+          "stock": 1,
+          "available": true,
+          "options": [
+            "A1"
+          ],
+          "image": "https://www.dino3d.com.ar/img/productos/WhatsAppImage2026-07-31at22206PM-20260731142226-bf4cf2.jpeg"
+        }
+      ]
+    },
+    {
       "id": "dino3d-FRE-TRI-SIL-VAR",
       "sourceProductId": "FRE-TRI-SIL-VAR",
       "store": "Dino 3D",
@@ -384,13 +462,13 @@
       ]
     },
     {
-      "id": "dino3d-BAM-A2L-COM",
-      "sourceProductId": "BAM-A2L-COM",
+      "id": "dino3d-MOD-COR-A2L",
+      "sourceProductId": "MOD-COR-A2L",
       "store": "Dino 3D",
       "domain": "dino3d.com.ar",
-      "name": "Bambu Lab A2L Combo Entrega Inmediata",
+      "name": "Kit Módulo de Corte Bambu Lab – A2L / H2 Series",
       "category": "Impresoras",
-      "price": 1832900,
+      "price": 325000,
       "currency": "ARS",
       "previousPrice": null,
       "transferPrice": null,
@@ -405,8 +483,8 @@
       "tags": [
         "Bambu Lab"
       ],
-      "image": "https://www.dino3d.com.ar/img/productos/A2l-20261020095425-be989d.jpeg",
-      "url": "https://www.dino3d.com.ar/productos.php?q=BAM-A2L-COM",
+      "image": "https://www.dino3d.com.ar/img/productos/modulocorte-20261228155253-e3ef98.png",
+      "url": "https://www.dino3d.com.ar/productos.php?q=MOD-COR-A2L",
       "scrapedFrom": "https://www.dino3d.com.ar/productos.php?por_pagina=Todos",
       "variants": []
     },
@@ -3415,48 +3493,6 @@
       ]
     },
     {
-      "id": "dino3d-MIX-PLA-GST-20X5",
-      "sourceProductId": "MIX-PLA-GST-20X5",
-      "store": "Dino 3D",
-      "domain": "dino3d.com.ar",
-      "name": "Filamento Pla Mix de 20 Colores para Lapiz 3D x 5 m",
-      "category": "Filamentos",
-      "price": 12000,
-      "currency": "ARS",
-      "previousPrice": null,
-      "transferPrice": null,
-      "purchaseModes": [
-        "Entrega inmediata"
-      ],
-      "stock": 1,
-      "stockLabel": "En stock",
-      "available": true,
-      "brand": "Gst",
-      "color": "Variedad",
-      "tags": [
-        "Gst",
-        "Variedad",
-        "PLA"
-      ],
-      "image": "https://www.dino3d.com.ar/img/productos/WhatsAppImage2026-10-07at111520-20261007111638-dec4b2.jpeg",
-      "url": "https://www.dino3d.com.ar/productos.php?q=MIX-PLA-GST-20X5",
-      "scrapedFrom": "https://www.dino3d.com.ar/productos.php?por_pagina=Todos",
-      "variants": [
-        {
-          "id": "MIX-PLA-GST-20X5",
-          "sku": "MIX-PLA-GST-20X5",
-          "price": 12000,
-          "stock": 1,
-          "available": true,
-          "options": [
-            "Variedad",
-            "Pla"
-          ],
-          "image": "https://www.dino3d.com.ar/img/productos/WhatsAppImage2026-10-07at111520-20261007111638-dec4b2.jpeg"
-        }
-      ]
-    },
-    {
       "id": "dino3d-FIL-CRO-MAT-VAR",
       "sourceProductId": "FIL-CRO-MAT-VAR",
       "store": "Dino 3D",
@@ -3628,49 +3664,6 @@
             "Pla"
           ],
           "image": "https://www.dino3d.com.ar/img/productos/BobinadeFilamentoMagentaFucsia-20261106204641-ba626b.png"
-        }
-      ]
-    },
-    {
-      "id": "dino3d-GST-FUC",
-      "sourceProductId": "GST-FUC",
-      "store": "Dino 3D",
-      "domain": "dino3d.com.ar",
-      "name": "Fucsia x 1 Kg",
-      "category": "Filamentos",
-      "price": 20500,
-      "currency": "ARS",
-      "previousPrice": null,
-      "transferPrice": null,
-      "purchaseModes": [
-        "Entrega inmediata"
-      ],
-      "stock": 1,
-      "stockLabel": "En stock",
-      "available": true,
-      "brand": "Gst Black Edition",
-      "color": "Fucsia",
-      "tags": [
-        "Gst Black Edition",
-        "Fucsia",
-        "PLA",
-        "1kg"
-      ],
-      "image": "https://www.dino3d.com.ar/img/productos/BobinadefilamentofucsiaGST3D-20261106193026-1c1a68.png",
-      "url": "https://www.dino3d.com.ar/productos.php?q=GST-FUC",
-      "scrapedFrom": "https://www.dino3d.com.ar/productos.php?por_pagina=Todos",
-      "variants": [
-        {
-          "id": "GST-FUC",
-          "sku": "GST-FUC",
-          "price": 20500,
-          "stock": 1,
-          "available": true,
-          "options": [
-            "Fucsia",
-            "Pla"
-          ],
-          "image": "https://www.dino3d.com.ar/img/productos/BobinadefilamentofucsiaGST3D-20261106193026-1c1a68.png"
         }
       ]
     },
@@ -5801,50 +5794,6 @@
             "Pla"
           ],
           "image": "https://www.dino3d.com.ar/img/productos/Negro-20260329121004-abeee7.png"
-        }
-      ]
-    },
-    {
-      "id": "dino3d-FRE-NEG",
-      "sourceProductId": "FRE-NEG",
-      "store": "Dino 3D",
-      "domain": "dino3d.com.ar",
-      "name": "Negro x 1 Kg",
-      "category": "Filamentos",
-      "price": 21900,
-      "currency": "ARS",
-      "previousPrice": null,
-      "transferPrice": null,
-      "purchaseModes": [
-        "Entrega inmediata"
-      ],
-      "stock": 1,
-      "stockLabel": "En stock",
-      "available": true,
-      "brand": "Fremover",
-      "color": "Negro",
-      "tags": [
-        "Fremover",
-        "Negro",
-        "PLA+",
-        "PLA",
-        "1kg"
-      ],
-      "image": "https://www.dino3d.com.ar/img/productos/Negro-20260402151100-98db34.png",
-      "url": "https://www.dino3d.com.ar/productos.php?q=FRE-NEG",
-      "scrapedFrom": "https://www.dino3d.com.ar/productos.php?por_pagina=Todos",
-      "variants": [
-        {
-          "id": "FRE-NEG",
-          "sku": "FRE-NEG",
-          "price": 21900,
-          "stock": 1,
-          "available": true,
-          "options": [
-            "Negro",
-            "Pla+"
-          ],
-          "image": "https://www.dino3d.com.ar/img/productos/Negro-20260402151100-98db34.png"
         }
       ]
     },
@@ -8222,7 +8171,7 @@
         "ABS",
         "1kg"
       ],
-      "image": "https://www.dino3d.com.ar/img/accesorios.jpg",
+      "image": "https://www.dino3d.com.ar/img/productos/ABS-High-SpeedBlack-scaled-3-20261228091158-c7eeae.png",
       "url": "https://www.dino3d.com.ar/productos.php?q=ABS-FRE-NEG",
       "scrapedFrom": "https://www.dino3d.com.ar/productos.php?por_pagina=Todos",
       "variants": [
@@ -8236,7 +8185,7 @@
             "Negro",
             "Abs"
           ],
-          "image": "https://www.dino3d.com.ar/img/accesorios.jpg"
+          "image": "https://www.dino3d.com.ar/img/productos/ABS-High-SpeedBlack-scaled-3-20261228091158-c7eeae.png"
         }
       ]
     },
@@ -9347,49 +9296,6 @@
       ]
     },
     {
-      "id": "dino3d-PET-TOO-NAR",
-      "sourceProductId": "PET-TOO-NAR",
-      "store": "Dino 3D",
-      "domain": "dino3d.com.ar",
-      "name": "Petg Naranja x 1 Kg",
-      "category": "Filamentos",
-      "price": 19900,
-      "currency": "ARS",
-      "previousPrice": null,
-      "transferPrice": null,
-      "purchaseModes": [
-        "Entrega inmediata"
-      ],
-      "stock": 1,
-      "stockLabel": "En stock",
-      "available": true,
-      "brand": "Toolbox",
-      "color": "Naranja",
-      "tags": [
-        "Toolbox",
-        "Naranja",
-        "PETG",
-        "1kg"
-      ],
-      "image": "https://www.dino3d.com.ar/img/productos/orange-3petg-20260529152525-b6c472.png",
-      "url": "https://www.dino3d.com.ar/productos.php?q=PET-TOO-NAR",
-      "scrapedFrom": "https://www.dino3d.com.ar/productos.php?por_pagina=Todos",
-      "variants": [
-        {
-          "id": "PET-TOO-NAR",
-          "sku": "PET-TOO-NAR",
-          "price": 19900,
-          "stock": 1,
-          "available": true,
-          "options": [
-            "Naranja",
-            "Petg"
-          ],
-          "image": "https://www.dino3d.com.ar/img/productos/orange-3petg-20260529152525-b6c472.png"
-        }
-      ]
-    },
-    {
       "id": "dino3d-PET-HEL-NEG",
       "sourceProductId": "PET-HEL-NEG",
       "store": "Dino 3D",
@@ -9847,7 +9753,7 @@
         "TPU",
         "1kg"
       ],
-      "image": "https://www.dino3d.com.ar/img/productos/TPU_WHITE2-20261226115340-28ac22.png",
+      "image": "https://www.dino3d.com.ar/img/productos/ABS-High-SpeedWhite-scaled-5-20261228091207-bb357a.png",
       "url": "https://www.dino3d.com.ar/productos.php?q=TPU-GST-BLA",
       "scrapedFrom": "https://www.dino3d.com.ar/productos.php?por_pagina=Todos",
       "variants": [
@@ -9861,7 +9767,7 @@
             "Blanco",
             "TPU"
           ],
-          "image": "https://www.dino3d.com.ar/img/productos/TPU_WHITE2-20261226115340-28ac22.png"
+          "image": "https://www.dino3d.com.ar/img/productos/ABS-High-SpeedWhite-scaled-5-20261228091207-bb357a.png"
         }
       ]
     },
@@ -10498,6 +10404,46 @@
       ]
     },
     {
+      "id": "dino3d-LLA-CAD-PLA-25M",
+      "sourceProductId": "LLA-CAD-PLA-25M",
+      "store": "Dino 3D",
+      "domain": "dino3d.com.ar",
+      "name": "Llavero C/Cadena argolla plana reforzada",
+      "category": "Filamentos",
+      "price": 280,
+      "currency": "ARS",
+      "previousPrice": null,
+      "transferPrice": null,
+      "purchaseModes": [
+        "Entrega inmediata"
+      ],
+      "stock": 1,
+      "stockLabel": "En stock",
+      "available": true,
+      "brand": "Generico",
+      "color": null,
+      "tags": [
+        "Generico",
+        "PLA"
+      ],
+      "image": "https://www.dino3d.com.ar/img/productos/LlaverosPlanos-20260421215800-d09f4c.png",
+      "url": "https://www.dino3d.com.ar/productos.php?q=LLA-CAD-PLA-25M",
+      "scrapedFrom": "https://www.dino3d.com.ar/productos.php?por_pagina=Todos",
+      "variants": [
+        {
+          "id": "LLA-CAD-PLA-25M",
+          "sku": "LLA-CAD-PLA-25M",
+          "price": 280,
+          "stock": 1,
+          "available": true,
+          "options": [
+            "Metálico"
+          ],
+          "image": "https://www.dino3d.com.ar/img/productos/LlaverosPlanos-20260421215800-d09f4c.png"
+        }
+      ]
+    },
+    {
       "id": "dino3d-LLA-CAD-REF-25M",
       "sourceProductId": "LLA-CAD-REF-25M",
       "store": "Dino 3D",
@@ -10535,6 +10481,46 @@
             "Metálico"
           ],
           "image": "https://www.dino3d.com.ar/img/productos/llaveroreforzada25mmh36Better-20260630133002-715e74.webp"
+        }
+      ]
+    },
+    {
+      "id": "dino3d-PIT-MET-5x10",
+      "sourceProductId": "PIT-MET-5x10",
+      "store": "Dino 3D",
+      "domain": "dino3d.com.ar",
+      "name": "Pitones de Metal pack x 100 u",
+      "category": "Accesorios",
+      "price": 4500,
+      "currency": "ARS",
+      "previousPrice": null,
+      "transferPrice": null,
+      "purchaseModes": [
+        "Entrega inmediata"
+      ],
+      "stock": 1,
+      "stockLabel": "En stock",
+      "available": true,
+      "brand": null,
+      "color": "Niquel",
+      "tags": [
+        "Niquel"
+      ],
+      "image": "https://www.dino3d.com.ar/img/productos/D_NQ_NP_2X_786199-MLA70369957581_072023-F-20261228195050-59685e.webp",
+      "url": "https://www.dino3d.com.ar/productos.php?q=PIT-MET-5x10",
+      "scrapedFrom": "https://www.dino3d.com.ar/productos.php?por_pagina=Todos",
+      "variants": [
+        {
+          "id": "PIT-MET-5x10",
+          "sku": "PIT-MET-5x10",
+          "price": 4500,
+          "stock": 1,
+          "available": true,
+          "options": [
+            "Niquel",
+            "Metálico"
+          ],
+          "image": "https://www.dino3d.com.ar/img/productos/D_NQ_NP_2X_786199-MLA70369957581_072023-F-20261228195050-59685e.webp"
         }
       ]
     },
@@ -11910,80 +11896,6 @@
       ]
     },
     {
-      "id": "dino3d-BAM-A1-MIN-COM",
-      "sourceProductId": "BAM-A1-MIN-COM",
-      "store": "Dino 3D",
-      "domain": "dino3d.com.ar",
-      "name": "Bambu Lab A1 Mini Combo",
-      "category": "Impresoras",
-      "price": 1056900,
-      "currency": "ARS",
-      "previousPrice": null,
-      "transferPrice": null,
-      "purchaseModes": [],
-      "stock": 0,
-      "stockLabel": "Consultar",
-      "available": false,
-      "brand": "Bambu Lab",
-      "color": null,
-      "tags": [
-        "Bambu Lab"
-      ],
-      "image": "https://www.dino3d.com.ar/img/productos/BambuA1Mini-20260401234654-1de620.png",
-      "url": "https://www.dino3d.com.ar/productos.php?q=BAM-A1-MIN-COM",
-      "scrapedFrom": "https://www.dino3d.com.ar/productos.php?por_pagina=Todos",
-      "variants": [
-        {
-          "id": "BAM-A1-MIN-COM",
-          "sku": "BAM-A1-MIN-COM",
-          "price": 1056900,
-          "stock": 0,
-          "available": false,
-          "options": [
-            "A1"
-          ],
-          "image": "https://www.dino3d.com.ar/img/productos/BambuA1Mini-20260401234654-1de620.png"
-        }
-      ]
-    },
-    {
-      "id": "dino3d-BAM-AMS-LIT",
-      "sourceProductId": "BAM-AMS-LIT",
-      "store": "Dino 3D",
-      "domain": "dino3d.com.ar",
-      "name": "Ams Lite Bambu Lab A1/ A1 Min",
-      "category": "Impresoras",
-      "price": 710000,
-      "currency": "ARS",
-      "previousPrice": null,
-      "transferPrice": null,
-      "purchaseModes": [],
-      "stock": 0,
-      "stockLabel": "Consultar",
-      "available": false,
-      "brand": "Bambu Lab",
-      "color": null,
-      "tags": [
-        "Bambu Lab"
-      ],
-      "image": "https://www.dino3d.com.ar/img/productos/WhatsAppImage2026-07-31at22206PM-20260731142226-bf4cf2.jpeg",
-      "url": "https://www.dino3d.com.ar/productos.php?q=BAM-AMS-LIT",
-      "scrapedFrom": "https://www.dino3d.com.ar/productos.php?por_pagina=Todos",
-      "variants": [
-        {
-          "id": "BAM-AMS-LIT",
-          "sku": "BAM-AMS-LIT",
-          "price": 710000,
-          "stock": 0,
-          "available": false,
-          "options": [
-            "A1"
-          ],
-          "image": "https://www.dino3d.com.ar/img/productos/WhatsAppImage2026-07-31at22206PM-20260731142226-bf4cf2.jpeg"
-        }
-      ]
-    },
-    {
       "id": "dino3d-FRE-DUA-SIL-VAR",
       "sourceProductId": "FRE-DUA-SIL-VAR",
       "store": "Dino 3D",
@@ -12063,6 +11975,31 @@
           "image": "https://www.dino3d.com.ar/img/productos/RollosdefilamentoGST3Dencoloresvibrantes-20261106214031-75e011.png"
         }
       ]
+    },
+    {
+      "id": "dino3d-BAM-A2L-COM",
+      "sourceProductId": "BAM-A2L-COM",
+      "store": "Dino 3D",
+      "domain": "dino3d.com.ar",
+      "name": "Bambu Lab A2L Combo Entrega Inmediata",
+      "category": "Impresoras",
+      "price": 1832900,
+      "currency": "ARS",
+      "previousPrice": null,
+      "transferPrice": null,
+      "purchaseModes": [],
+      "stock": 0,
+      "stockLabel": "Consultar",
+      "available": false,
+      "brand": "Bambu Lab",
+      "color": null,
+      "tags": [
+        "Bambu Lab"
+      ],
+      "image": "https://www.dino3d.com.ar/img/productos/A2l-20261020095425-be989d.jpeg",
+      "url": "https://www.dino3d.com.ar/productos.php?q=BAM-A2L-COM",
+      "scrapedFrom": "https://www.dino3d.com.ar/productos.php?por_pagina=Todos",
+      "variants": []
     },
     {
       "id": "dino3d-GST-ALU-SIK",
@@ -15012,6 +14949,46 @@
       ]
     },
     {
+      "id": "dino3d-MIX-PLA-GST-20X5",
+      "sourceProductId": "MIX-PLA-GST-20X5",
+      "store": "Dino 3D",
+      "domain": "dino3d.com.ar",
+      "name": "Filamento Pla Mix de 20 Colores para Lapiz 3D x 5 m",
+      "category": "Filamentos",
+      "price": 12000,
+      "currency": "ARS",
+      "previousPrice": null,
+      "transferPrice": null,
+      "purchaseModes": [],
+      "stock": 0,
+      "stockLabel": "Consultar",
+      "available": false,
+      "brand": "Gst",
+      "color": "Variedad",
+      "tags": [
+        "Gst",
+        "Variedad",
+        "PLA"
+      ],
+      "image": "https://www.dino3d.com.ar/img/productos/WhatsAppImage2026-10-07at111520-20261007111638-dec4b2.jpeg",
+      "url": "https://www.dino3d.com.ar/productos.php?q=MIX-PLA-GST-20X5",
+      "scrapedFrom": "https://www.dino3d.com.ar/productos.php?por_pagina=Todos",
+      "variants": [
+        {
+          "id": "MIX-PLA-GST-20X5",
+          "sku": "MIX-PLA-GST-20X5",
+          "price": 12000,
+          "stock": 0,
+          "available": false,
+          "options": [
+            "Variedad",
+            "Pla"
+          ],
+          "image": "https://www.dino3d.com.ar/img/productos/WhatsAppImage2026-10-07at111520-20261007111638-dec4b2.jpeg"
+        }
+      ]
+    },
+    {
       "id": "dino3d-MIX-PLA-LAP",
       "sourceProductId": "MIX-PLA-LAP",
       "store": "Dino 3D",
@@ -15174,6 +15151,47 @@
             "Pla Silk"
           ],
           "image": "https://www.dino3d.com.ar/img/productos/Carretedefilamentofucsiabrillante-20261106201320-eaf3bd.png"
+        }
+      ]
+    },
+    {
+      "id": "dino3d-GST-FUC",
+      "sourceProductId": "GST-FUC",
+      "store": "Dino 3D",
+      "domain": "dino3d.com.ar",
+      "name": "Fucsia x 1 Kg",
+      "category": "Filamentos",
+      "price": 20500,
+      "currency": "ARS",
+      "previousPrice": null,
+      "transferPrice": null,
+      "purchaseModes": [],
+      "stock": 0,
+      "stockLabel": "Consultar",
+      "available": false,
+      "brand": "Gst Black Edition",
+      "color": "Fucsia",
+      "tags": [
+        "Gst Black Edition",
+        "Fucsia",
+        "PLA",
+        "1kg"
+      ],
+      "image": "https://www.dino3d.com.ar/img/productos/BobinadefilamentofucsiaGST3D-20261106193026-1c1a68.png",
+      "url": "https://www.dino3d.com.ar/productos.php?q=GST-FUC",
+      "scrapedFrom": "https://www.dino3d.com.ar/productos.php?por_pagina=Todos",
+      "variants": [
+        {
+          "id": "GST-FUC",
+          "sku": "GST-FUC",
+          "price": 20500,
+          "stock": 0,
+          "available": false,
+          "options": [
+            "Fucsia",
+            "Pla"
+          ],
+          "image": "https://www.dino3d.com.ar/img/productos/BobinadefilamentofucsiaGST3D-20261106193026-1c1a68.png"
         }
       ]
     },
@@ -17518,6 +17536,48 @@
             "Pla HS"
           ],
           "image": "https://www.dino3d.com.ar/img/productos/PLA-BLACK-3-20260529144557-514bbc.png"
+        }
+      ]
+    },
+    {
+      "id": "dino3d-FRE-NEG",
+      "sourceProductId": "FRE-NEG",
+      "store": "Dino 3D",
+      "domain": "dino3d.com.ar",
+      "name": "Negro x 1 Kg",
+      "category": "Filamentos",
+      "price": 21900,
+      "currency": "ARS",
+      "previousPrice": null,
+      "transferPrice": null,
+      "purchaseModes": [],
+      "stock": 0,
+      "stockLabel": "Consultar",
+      "available": false,
+      "brand": "Fremover",
+      "color": "Negro",
+      "tags": [
+        "Fremover",
+        "Negro",
+        "PLA+",
+        "PLA",
+        "1kg"
+      ],
+      "image": "https://www.dino3d.com.ar/img/productos/Negro-20260402151100-98db34.png",
+      "url": "https://www.dino3d.com.ar/productos.php?q=FRE-NEG",
+      "scrapedFrom": "https://www.dino3d.com.ar/productos.php?por_pagina=Todos",
+      "variants": [
+        {
+          "id": "FRE-NEG",
+          "sku": "FRE-NEG",
+          "price": 21900,
+          "stock": 0,
+          "available": false,
+          "options": [
+            "Negro",
+            "Pla+"
+          ],
+          "image": "https://www.dino3d.com.ar/img/productos/Negro-20260402151100-98db34.png"
         }
       ]
     },
@@ -21518,6 +21578,47 @@
       ]
     },
     {
+      "id": "dino3d-PET-TOO-NAR",
+      "sourceProductId": "PET-TOO-NAR",
+      "store": "Dino 3D",
+      "domain": "dino3d.com.ar",
+      "name": "Petg Naranja x 1 Kg",
+      "category": "Filamentos",
+      "price": 19900,
+      "currency": "ARS",
+      "previousPrice": null,
+      "transferPrice": null,
+      "purchaseModes": [],
+      "stock": 0,
+      "stockLabel": "Consultar",
+      "available": false,
+      "brand": "Toolbox",
+      "color": "Naranja",
+      "tags": [
+        "Toolbox",
+        "Naranja",
+        "PETG",
+        "1kg"
+      ],
+      "image": "https://www.dino3d.com.ar/img/productos/orange-3petg-20260529152525-b6c472.png",
+      "url": "https://www.dino3d.com.ar/productos.php?q=PET-TOO-NAR",
+      "scrapedFrom": "https://www.dino3d.com.ar/productos.php?por_pagina=Todos",
+      "variants": [
+        {
+          "id": "PET-TOO-NAR",
+          "sku": "PET-TOO-NAR",
+          "price": 19900,
+          "stock": 0,
+          "available": false,
+          "options": [
+            "Naranja",
+            "Petg"
+          ],
+          "image": "https://www.dino3d.com.ar/img/productos/orange-3petg-20260529152525-b6c472.png"
+        }
+      ]
+    },
+    {
       "id": "dino3d-PET-FAR-NEG",
       "sourceProductId": "PET-FAR-NEG",
       "store": "Dino 3D",
@@ -22662,44 +22763,6 @@
             "U1"
           ],
           "image": "https://www.dino3d.com.ar/img/productos/ImpresoraSnapmakerU1-20260423125946-3d2c64.png"
-        }
-      ]
-    },
-    {
-      "id": "dino3d-LLA-CAD-PLA-25M",
-      "sourceProductId": "LLA-CAD-PLA-25M",
-      "store": "Dino 3D",
-      "domain": "dino3d.com.ar",
-      "name": "Llavero C/Cadena argolla plana reforzada",
-      "category": "Filamentos",
-      "price": 280,
-      "currency": "ARS",
-      "previousPrice": null,
-      "transferPrice": null,
-      "purchaseModes": [],
-      "stock": 0,
-      "stockLabel": "Consultar",
-      "available": false,
-      "brand": "Generico",
-      "color": null,
-      "tags": [
-        "Generico",
-        "PLA"
-      ],
-      "image": "https://www.dino3d.com.ar/img/productos/LlaverosPlanos-20260421215800-d09f4c.png",
-      "url": "https://www.dino3d.com.ar/productos.php?q=LLA-CAD-PLA-25M",
-      "scrapedFrom": "https://www.dino3d.com.ar/productos.php?por_pagina=Todos",
-      "variants": [
-        {
-          "id": "LLA-CAD-PLA-25M",
-          "sku": "LLA-CAD-PLA-25M",
-          "price": 280,
-          "stock": 0,
-          "available": false,
-          "options": [
-            "Metálico"
-          ],
-          "image": "https://www.dino3d.com.ar/img/productos/LlaverosPlanos-20260421215800-d09f4c.png"
         }
       ]
     },
