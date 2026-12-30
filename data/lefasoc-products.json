@@ -5,8 +5,8 @@
     "baseUrl": "https://lefasoc.com.ar",
     "listingPath": "/productos/"
   },
-  "scrapedAt": "2026-12-29T16:19:34.889Z",
-  "count": 180,
+  "scrapedAt": "2026-12-30T15:54:10.484Z",
+  "count": 181,
   "pages": [
     {
       "page": 1,
@@ -29,8 +29,8 @@
     {
       "page": 4,
       "url": "https://lefasoc.com.ar/productos/?page=4",
-      "found": 30,
-      "added": 30
+      "found": 31,
+      "added": 31
     },
     {
       "page": 5,
@@ -52,7 +52,7 @@
       "previousPrice": null,
       "transferPrice": 23750,
       "purchaseModes": [],
-      "stock": 485,
+      "stock": 451,
       "stockLabel": "En stock",
       "available": true,
       "brand": "Grilon3",
@@ -70,7 +70,7 @@
           "sku": "M10IAM175CJ",
           "price": 25000,
           "isDeposit": false,
-          "stock": 123,
+          "stock": 122,
           "available": true,
           "options": [
             "Amarillo"
@@ -106,7 +106,7 @@
           "sku": "M10IBL175CJ",
           "price": 25000,
           "isDeposit": false,
-          "stock": 65,
+          "stock": 48,
           "available": true,
           "options": [
             "Blanco"
@@ -166,7 +166,7 @@
           "sku": "M10IFU175CJ",
           "price": 25000,
           "isDeposit": false,
-          "stock": 19,
+          "stock": 15,
           "available": true,
           "options": [
             "Fucsia"
@@ -226,7 +226,7 @@
           "sku": "M10IRS175CJ",
           "price": 25000,
           "isDeposit": false,
-          "stock": 38,
+          "stock": 35,
           "available": true,
           "options": [
             "Rosa"
@@ -238,7 +238,7 @@
           "sku": "M10ITU175CJ",
           "price": 25000,
           "isDeposit": false,
-          "stock": 15,
+          "stock": 14,
           "available": true,
           "options": [
             "Turquesa"
@@ -250,7 +250,7 @@
           "sku": "M10IVR175CJ",
           "price": 25000,
           "isDeposit": false,
-          "stock": 71,
+          "stock": 63,
           "available": true,
           "options": [
             "Verde"
@@ -295,7 +295,7 @@
       "previousPrice": null,
       "transferPrice": 20900,
       "purchaseModes": [],
-      "stock": 794,
+      "stock": 759,
       "stockLabel": "En stock",
       "available": true,
       "brand": "3N3",
@@ -325,24 +325,12 @@
           "sku": "M80IBL175CJ",
           "price": 22000,
           "isDeposit": false,
-          "stock": 248,
+          "stock": 242,
           "available": true,
           "options": [
             "blanco"
           ],
           "image": "https://acdn-us.mitiendanube.com/stores/007/254/218/products/blanco_ml-fa4cefec9f08a64a8717731633421173-1024-1024.webp"
-        },
-        {
-          "id": 1454607602,
-          "sku": "M80IBR175CJ",
-          "price": 22000,
-          "isDeposit": false,
-          "stock": 0,
-          "available": false,
-          "options": [
-            "bronce"
-          ],
-          "image": "https://acdn-us.mitiendanube.com/stores/007/254/218/products/bronce_ml-881f66683c5734266517731633434715-1024-1024.webp"
         },
         {
           "id": 1454607611,
@@ -373,7 +361,7 @@
           "sku": "M80IGR175CJ",
           "price": 22000,
           "isDeposit": false,
-          "stock": 59,
+          "stock": 51,
           "available": true,
           "options": [
             "Gris plomo"
@@ -381,23 +369,11 @@
           "image": "https://acdn-us.mitiendanube.com/stores/007/254/218/products/grisplomo_ml-d53fa8cea6876bbc1117731634272685-1024-1024.webp"
         },
         {
-          "id": 1454607697,
-          "sku": "M80INR175CJ",
-          "price": 22000,
-          "isDeposit": false,
-          "stock": 5,
-          "available": true,
-          "options": [
-            "naranja"
-          ],
-          "image": "https://acdn-us.mitiendanube.com/stores/007/254/218/products/naranja_ml-6b9243ac78116afaa017731635013778-1024-1024.webp"
-        },
-        {
           "id": 1454607716,
           "sku": "M80ING175CJ",
           "price": 22000,
           "isDeposit": false,
-          "stock": 83,
+          "stock": 69,
           "available": true,
           "options": [
             "negro"
@@ -421,7 +397,7 @@
           "sku": "M80IRU175CJ",
           "price": 22000,
           "isDeposit": false,
-          "stock": 70,
+          "stock": 69,
           "available": true,
           "options": [
             "rustico"
@@ -445,7 +421,7 @@
           "sku": "M80IVF175CJ",
           "price": 22000,
           "isDeposit": false,
-          "stock": 9,
+          "stock": 8,
           "available": true,
           "options": [
             "verde fluo"
@@ -466,7 +442,7 @@
       "previousPrice": null,
       "transferPrice": 19000,
       "purchaseModes": [],
-      "stock": 292,
+      "stock": 285,
       "stockLabel": "En stock",
       "available": true,
       "brand": "3N3",
@@ -475,16 +451,28 @@
         "PETG",
         "1kg"
       ],
-      "image": "https://acdn-us.mitiendanube.com/stores/007/254/218/products/petg_blanco_ml-0e560b5b6821de18b917733250667655-1024-1024.webp",
+      "image": "https://acdn-us.mitiendanube.com/stores/007/254/218/products/petg_azul_ml-babe63600112b4f3f017733250667045-1024-1024.webp",
       "url": "https://lefasoc.com.ar/productos/filamento-3n3-petg-1-75mm-x-1kg/?entry_path=category",
       "scrapedFrom": "https://lefasoc.com.ar/productos/",
       "variants": [
+        {
+          "id": 1454594079,
+          "sku": "M88IAZ175CJ",
+          "price": 20000,
+          "isDeposit": false,
+          "stock": 0,
+          "available": false,
+          "options": [
+            "azul"
+          ],
+          "image": "https://acdn-us.mitiendanube.com/stores/007/254/218/products/petg_azul_ml-babe63600112b4f3f017733250667045-1024-1024.webp"
+        },
         {
           "id": 1454594097,
           "sku": "M88IBL175CJ",
           "price": 20000,
           "isDeposit": false,
-          "stock": 292,
+          "stock": 285,
           "available": true,
           "options": [
             "blanco"
@@ -517,7 +505,7 @@
       "previousPrice": null,
       "transferPrice": 20900,
       "purchaseModes": [],
-      "stock": 729,
+      "stock": 703,
       "stockLabel": "En stock",
       "available": true,
       "brand": "Grilon3",
@@ -535,7 +523,7 @@
           "sku": "M77IBL175CJ",
           "price": 22000,
           "isDeposit": false,
-          "stock": 225,
+          "stock": 214,
           "available": true,
           "options": [
             "Blanco"
@@ -595,7 +583,7 @@
           "sku": "M77IRJ175CJ",
           "price": 22000,
           "isDeposit": false,
-          "stock": 60,
+          "stock": 58,
           "available": true,
           "options": [
             "Clear rojo"
@@ -607,7 +595,7 @@
           "sku": "M77IGA175CJ",
           "price": 22000,
           "isDeposit": false,
-          "stock": 43,
+          "stock": 42,
           "available": true,
           "options": [
             "Gris acero"
@@ -619,7 +607,7 @@
           "sku": "M77INP175CJ",
           "price": 22000,
           "isDeposit": false,
-          "stock": 52,
+          "stock": 50,
           "available": true,
           "options": [
             "Naranja praga"
@@ -631,7 +619,7 @@
           "sku": "M77ING175CJ",
           "price": 22000,
           "isDeposit": false,
-          "stock": 40,
+          "stock": 30,
           "available": true,
           "options": [
             "Negro"
@@ -664,8 +652,8 @@
       "previousPrice": null,
       "transferPrice": 18050,
       "purchaseModes": [],
-      "stock": 1,
-      "stockLabel": "Pocas unidades",
+      "stock": 621,
+      "stockLabel": "En stock",
       "available": true,
       "brand": null,
       "tags": [
@@ -680,12 +668,24 @@
           "sku": "M81ING175CE",
           "price": 19000,
           "isDeposit": false,
-          "stock": 1,
+          "stock": 141,
           "available": true,
           "options": [
             "Negro"
           ],
           "image": "https://acdn-us.mitiendanube.com/stores/007/254/218/products/d_nq_np_685653-mla100016492022_122025-o-e9e73e9233bd02b09217909743830592-1024-1024.webp"
+        },
+        {
+          "id": 1610988813,
+          "sku": "M81IBL175CE",
+          "price": 19000,
+          "isDeposit": false,
+          "stock": 480,
+          "available": true,
+          "options": [
+            "Blanco"
+          ],
+          "image": "https://acdn-us.mitiendanube.com/stores/007/254/218/products/3nmax-pla-blanco-175mm-x1kg-9a0b0f2dbcf378996b17909726538792-1024-1024.webp"
         }
       ]
     },
@@ -701,7 +701,7 @@
       "previousPrice": null,
       "transferPrice": 23750,
       "purchaseModes": [],
-      "stock": 149,
+      "stock": 144,
       "stockLabel": "En stock",
       "available": true,
       "brand": "Grilon3",
@@ -719,7 +719,7 @@
           "sku": "M17IAQ175CJ",
           "price": 25000,
           "isDeposit": false,
-          "stock": 39,
+          "stock": 37,
           "available": true,
           "options": [
             "boutique acqua"
@@ -731,7 +731,7 @@
           "sku": "M17IAR175CJ",
           "price": 25000,
           "isDeposit": false,
-          "stock": 3,
+          "stock": 1,
           "available": true,
           "options": [
             "boutique arena"
@@ -779,7 +779,7 @@
           "sku": "M17IPE175CJ",
           "price": 25000,
           "isDeposit": false,
-          "stock": 49,
+          "stock": 48,
           "available": true,
           "options": [
             "boutique perla calido"
@@ -824,7 +824,7 @@
       "previousPrice": null,
       "transferPrice": 23275,
       "purchaseModes": [],
-      "stock": 108,
+      "stock": 105,
       "stockLabel": "En stock",
       "available": true,
       "brand": "Grilon3",
@@ -848,18 +848,6 @@
             "Amarillo"
           ],
           "image": "https://acdn-us.mitiendanube.com/stores/007/254/218/products/-63c32463b1f6874da317745579224244-1024-1024.webp"
-        },
-        {
-          "id": 1486471802,
-          "sku": "M09IAZ175CJ",
-          "price": 24500,
-          "isDeposit": false,
-          "stock": 0,
-          "available": false,
-          "options": [
-            "Azul"
-          ],
-          "image": "https://acdn-us.mitiendanube.com/stores/007/254/218/products/abs_azul1-be48a71774d5e1264d17745579224317-1024-1024.webp"
         },
         {
           "id": 1486471811,
@@ -890,7 +878,7 @@
           "sku": "M09ING175CJ",
           "price": 24500,
           "isDeposit": false,
-          "stock": 55,
+          "stock": 52,
           "available": true,
           "options": [
             "Negro"
@@ -923,7 +911,7 @@
       "previousPrice": null,
       "transferPrice": 18050,
       "purchaseModes": [],
-      "stock": 94,
+      "stock": 93,
       "stockLabel": "En stock",
       "available": true,
       "brand": null,
@@ -939,7 +927,7 @@
           "sku": "M81IAZ175CJ",
           "price": 19000,
           "isDeposit": false,
-          "stock": 69,
+          "stock": 68,
           "available": true,
           "options": [
             "Azul"
@@ -1022,7 +1010,7 @@
       "previousPrice": null,
       "transferPrice": 62690.5,
       "purchaseModes": [],
-      "stock": 5,
+      "stock": 4,
       "stockLabel": "En stock",
       "available": true,
       "brand": "Bambu Lab",
@@ -1039,7 +1027,7 @@
           "sku": "DLB021-V2",
           "price": 65990,
           "isDeposit": false,
-          "stock": 5,
+          "stock": 4,
           "available": true,
           "options": [],
           "image": "https://acdn-us.mitiendanube.com/stores/007/254/218/products/1820_5-73acca935d6b162d2b17786186467354-1024-1024.webp"
@@ -1433,7 +1421,7 @@
       "previousPrice": null,
       "transferPrice": 25270,
       "purchaseModes": [],
-      "stock": 10,
+      "stock": 7,
       "stockLabel": "En stock",
       "available": true,
       "brand": "Elegoo",
@@ -1463,7 +1451,7 @@
           "sku": "502030464",
           "price": 41400,
           "isDeposit": false,
-          "stock": 2,
+          "stock": 1,
           "available": true,
           "options": [
             "Fibra de Carbono"
@@ -1475,7 +1463,7 @@
           "sku": "502030071",
           "price": 26600,
           "isDeposit": false,
-          "stock": 5,
+          "stock": 3,
           "available": true,
           "options": [
             "Verde"
@@ -2038,6 +2026,69 @@
       ]
     },
     {
+      "id": "lefasoc-359230911",
+      "sourceProductId": "359230911",
+      "store": "Lefasoc",
+      "domain": "lefasoc.com.ar",
+      "name": "FILAMENTO 3N3 PLA SILK 1.75MM X 1KG",
+      "category": "Filamentos",
+      "price": 24000,
+      "currency": "ARS",
+      "previousPrice": null,
+      "transferPrice": 22800,
+      "purchaseModes": [],
+      "stock": 21,
+      "stockLabel": "En stock",
+      "available": true,
+      "brand": "3N3",
+      "tags": [
+        "3N3",
+        "PLA",
+        "1kg"
+      ],
+      "image": "https://acdn-us.mitiendanube.com/stores/007/254/218/products/cobre-3-b362f1708092456c8f17859495596654-1024-1024.webp",
+      "url": "https://lefasoc.com.ar/productos/filamento-3n3-pla-silk-1-75mm-x-1kg/?entry_path=category",
+      "scrapedFrom": "https://lefasoc.com.ar/productos/",
+      "variants": [
+        {
+          "id": 1570677654,
+          "sku": "M84ICO175CJ",
+          "price": 24000,
+          "isDeposit": false,
+          "stock": 7,
+          "available": true,
+          "options": [
+            "Cobre"
+          ],
+          "image": "https://acdn-us.mitiendanube.com/stores/007/254/218/products/cobre-3-b362f1708092456c8f17859495596654-1024-1024.webp"
+        },
+        {
+          "id": 1570677655,
+          "sku": "M84IMQ175CJ",
+          "price": 24000,
+          "isDeposit": false,
+          "stock": 7,
+          "available": true,
+          "options": [
+            "Malaquita Verde"
+          ],
+          "image": "https://acdn-us.mitiendanube.com/stores/007/254/218/products/whatsapp-image-2026-08-04-at-2-49-12-pm-13-7d643b370158966b5b17859536331239-1024-1024.webp"
+        },
+        {
+          "id": 1570677656,
+          "sku": "M84IPA175CJ",
+          "price": 24000,
+          "isDeposit": false,
+          "stock": 7,
+          "available": true,
+          "options": [
+            "Papaya"
+          ],
+          "image": "https://acdn-us.mitiendanube.com/stores/007/254/218/products/papaya-7d7bb7d4f924bc8a7b17859480538832-1024-1024.webp"
+        }
+      ]
+    },
+    {
       "id": "lefasoc-334289322",
       "sourceProductId": "334289322",
       "store": "Lefasoc",
@@ -2123,7 +2174,7 @@
       "previousPrice": null,
       "transferPrice": 36100,
       "purchaseModes": [],
-      "stock": 39,
+      "stock": 38,
       "stockLabel": "En stock",
       "available": true,
       "brand": "Grilon3",
@@ -2141,7 +2192,7 @@
           "sku": "M20ICA175CJ",
           "price": 38000,
           "isDeposit": false,
-          "stock": 23,
+          "stock": 22,
           "available": true,
           "options": [
             "Caoba"
@@ -2469,79 +2520,16 @@
       ]
     },
     {
-      "id": "lefasoc-359230911",
-      "sourceProductId": "359230911",
-      "store": "Lefasoc",
-      "domain": "lefasoc.com.ar",
-      "name": "FILAMENTO 3N3 PLA SILK 1.75MM X 1KG",
-      "category": "Filamentos",
-      "price": 24000,
-      "currency": "ARS",
-      "previousPrice": null,
-      "transferPrice": 22800,
-      "purchaseModes": [],
-      "stock": 23,
-      "stockLabel": "En stock",
-      "available": true,
-      "brand": "3N3",
-      "tags": [
-        "3N3",
-        "PLA",
-        "1kg"
-      ],
-      "image": "https://acdn-us.mitiendanube.com/stores/007/254/218/products/cobre-3-b362f1708092456c8f17859495596654-1024-1024.webp",
-      "url": "https://lefasoc.com.ar/productos/filamento-3n3-pla-silk-1-75mm-x-1kg/?entry_path=category",
-      "scrapedFrom": "https://lefasoc.com.ar/productos/",
-      "variants": [
-        {
-          "id": 1570677654,
-          "sku": "M84ICO175CJ",
-          "price": 24000,
-          "isDeposit": false,
-          "stock": 9,
-          "available": true,
-          "options": [
-            "Cobre"
-          ],
-          "image": "https://acdn-us.mitiendanube.com/stores/007/254/218/products/cobre-3-b362f1708092456c8f17859495596654-1024-1024.webp"
-        },
-        {
-          "id": 1570677655,
-          "sku": "M84IMQ175CJ",
-          "price": 24000,
-          "isDeposit": false,
-          "stock": 7,
-          "available": true,
-          "options": [
-            "Malaquita Verde"
-          ],
-          "image": "https://acdn-us.mitiendanube.com/stores/007/254/218/products/whatsapp-image-2026-08-04-at-2-49-12-pm-13-7d643b370158966b5b17859536331239-1024-1024.webp"
-        },
-        {
-          "id": 1570677656,
-          "sku": "M84IPA175CJ",
-          "price": 24000,
-          "isDeposit": false,
-          "stock": 7,
-          "available": true,
-          "options": [
-            "Papaya"
-          ],
-          "image": "https://acdn-us.mitiendanube.com/stores/007/254/218/products/papaya-7d7bb7d4f924bc8a7b17859480538832-1024-1024.webp"
-        }
-      ]
-    },
-    {
       "id": "lefasoc-337360943",
       "sourceProductId": "337360943",
       "store": "Lefasoc",
       "domain": "lefasoc.com.ar",
       "name": "Placa Superficie de Impresion Bambu Lab 256x256",
       "category": "Impresoras",
-      "price": 55000,
+      "price": 65000,
       "currency": "ARS",
-      "previousPrice": 59990,
-      "transferPrice": 52250,
+      "previousPrice": 69900,
+      "transferPrice": 61750,
       "purchaseModes": [],
       "stock": 5,
       "stockLabel": "En stock",
@@ -2558,7 +2546,7 @@
         {
           "id": 1499587327,
           "sku": "FAP023",
-          "price": 99900,
+          "price": 112900,
           "isDeposit": false,
           "stock": 3,
           "available": true,
@@ -2570,7 +2558,7 @@
         {
           "id": 1518735666,
           "sku": "FAP017N",
-          "price": 55000,
+          "price": 65000,
           "isDeposit": false,
           "stock": 2,
           "available": true,
@@ -2628,7 +2616,7 @@
       "previousPrice": null,
       "transferPrice": 25175,
       "purchaseModes": [],
-      "stock": 39,
+      "stock": 37,
       "stockLabel": "En stock",
       "available": true,
       "brand": "Grilon3",
@@ -2646,7 +2634,7 @@
           "sku": "M11IBL175CJ",
           "price": 26500,
           "isDeposit": false,
-          "stock": 8,
+          "stock": 7,
           "available": true,
           "options": [
             "Blanco"
@@ -2658,7 +2646,7 @@
           "sku": "M11ING175CJ",
           "price": 26500,
           "isDeposit": false,
-          "stock": 8,
+          "stock": 7,
           "available": true,
           "options": [
             "Negro"
@@ -3217,6 +3205,39 @@
       ]
     },
     {
+      "id": "lefasoc-358663875",
+      "sourceProductId": "358663875",
+      "store": "Lefasoc",
+      "domain": "lefasoc.com.ar",
+      "name": "CANVAS para Centauri Carbon ENTREGA INMEDIATA",
+      "category": "Accesorios",
+      "price": 258900,
+      "currency": "ARS",
+      "previousPrice": null,
+      "transferPrice": 245955,
+      "purchaseModes": [],
+      "stock": 2,
+      "stockLabel": "Pocas unidades",
+      "available": true,
+      "brand": null,
+      "tags": [],
+      "image": "https://acdn-us.mitiendanube.com/stores/007/254/218/products/canvas-for-centauri-carbon-canvas-01_9e2303bb-07cb-430e-ba6a-85e4a5f421a3-b8208dba2e212a5e9717855124209922-1024-1024.webp",
+      "url": "https://lefasoc.com.ar/productos/canvas-para-centauri-carbon/?entry_path=category",
+      "scrapedFrom": "https://lefasoc.com.ar/productos/?page=2",
+      "variants": [
+        {
+          "id": 1590225861,
+          "sku": "CANVAS-C1",
+          "price": 258900,
+          "isDeposit": false,
+          "stock": 2,
+          "available": true,
+          "options": [],
+          "image": "https://acdn-us.mitiendanube.com/stores/007/254/218/products/canvas-for-centauri-carbon-canvas-01_9e2303bb-07cb-430e-ba6a-85e4a5f421a3-b8208dba2e212a5e9717855124209922-1024-1024.webp"
+        }
+      ]
+    },
+    {
       "id": "lefasoc-344382091",
       "sourceProductId": "344382091",
       "store": "Lefasoc",
@@ -3246,6 +3267,41 @@
           "available": true,
           "options": [],
           "image": "https://acdn-us.mitiendanube.com/stores/007/254/218/products/d_q_np_938068-cbt104037836575_012026-f-568dc7963349e46f8b17788745991946-1024-1024.webp"
+        }
+      ]
+    },
+    {
+      "id": "lefasoc-344345691",
+      "sourceProductId": "344345691",
+      "store": "Lefasoc",
+      "domain": "lefasoc.com.ar",
+      "name": "Centauri Carbon 2 Combo Entrega Inmediata",
+      "category": "Accesorios",
+      "price": 1389000,
+      "currency": "ARS",
+      "previousPrice": 1410900,
+      "transferPrice": 1319550,
+      "purchaseModes": [],
+      "stock": 1,
+      "stockLabel": "Pocas unidades",
+      "available": true,
+      "brand": null,
+      "tags": [],
+      "image": "https://acdn-us.mitiendanube.com/stores/007/254/218/products/2-cc2c-d304068f1f36f26f3417788663441998-1024-1024.webp",
+      "url": "https://lefasoc.com.ar/productos/centauri-carbon-2-combo/?entry_path=category",
+      "scrapedFrom": "https://lefasoc.com.ar/productos/?page=2",
+      "variants": [
+        {
+          "id": 1591966975,
+          "sku": "CENTAURI-CARBON2-COMBO",
+          "price": 1389000,
+          "isDeposit": false,
+          "stock": 1,
+          "available": true,
+          "options": [
+            "Inmediata"
+          ],
+          "image": "https://acdn-us.mitiendanube.com/stores/007/254/218/products/2-cc2c-d304068f1f36f26f3417788663441998-1024-1024.webp"
         }
       ]
     },
@@ -3518,6 +3574,43 @@
           "available": true,
           "options": [],
           "image": "https://acdn-us.mitiendanube.com/stores/007/254/218/products/d_nq_np_627533-mco31780843869_082019-o-9b9d9e24b175823d6c17757426634025-1024-1024.webp"
+        }
+      ]
+    },
+    {
+      "id": "lefasoc-327101835",
+      "sourceProductId": "327101835",
+      "store": "Lefasoc",
+      "domain": "lefasoc.com.ar",
+      "name": "Flashforge Adventurer AD5X + Nozzle de Regalo 0.6mm",
+      "category": "Impresoras",
+      "price": 988900,
+      "currency": "ARS",
+      "previousPrice": null,
+      "transferPrice": 939455,
+      "purchaseModes": [],
+      "stock": 1,
+      "stockLabel": "Pocas unidades",
+      "available": true,
+      "brand": "Flashforge",
+      "tags": [
+        "Flashforge"
+      ],
+      "image": "https://acdn-us.mitiendanube.com/stores/007/254/218/products/lefasoc-productos_mesa-de-trabajo-1-28-377754da14f04a72d517718622909606-1024-1024.webp",
+      "url": "https://lefasoc.com.ar/productos/flashforge-adventurer-ad5x-nozzle-de-regalo-0-6mm/?entry_path=category",
+      "scrapedFrom": "https://lefasoc.com.ar/productos/?page=2",
+      "variants": [
+        {
+          "id": 1454678660,
+          "sku": "ADVENTURER-5X",
+          "price": 988900,
+          "isDeposit": false,
+          "stock": 1,
+          "available": true,
+          "options": [
+            "negro"
+          ],
+          "image": "https://acdn-us.mitiendanube.com/stores/007/254/218/products/lefasoc-productos_mesa-de-trabajo-1-28-377754da14f04a72d517718622909606-1024-1024.webp"
         }
       ]
     },
@@ -4686,7 +4779,7 @@
       ],
       "image": "https://acdn-us.mitiendanube.com/stores/007/254/218/products/dsc6563-01ab16692bd3dce9ed17960654041202-1024-1024.webp",
       "url": "https://lefasoc.com.ar/productos/nozzle3d-flashforge-boquilla-creator5-creator5-pro/?entry_path=category",
-      "scrapedFrom": "https://lefasoc.com.ar/productos/?page=2",
+      "scrapedFrom": "https://lefasoc.com.ar/productos/?page=3",
       "variants": [
         {
           "id": 1650476544,
@@ -4745,7 +4838,7 @@
       "tags": [],
       "image": "https://acdn-us.mitiendanube.com/stores/007/254/218/products/1-80ceaadb4909b76fcf17960613240875-1024-1024.webp",
       "url": "https://lefasoc.com.ar/productos/extursor-completo-creator5-creator5-pro/?entry_path=category",
-      "scrapedFrom": "https://lefasoc.com.ar/productos/?page=2",
+      "scrapedFrom": "https://lefasoc.com.ar/productos/?page=3",
       "variants": [
         {
           "id": 1650424009,
@@ -4780,7 +4873,7 @@
       ],
       "image": "https://acdn-us.mitiendanube.com/stores/007/254/218/products/33784-1-09a1b46da77377432517960542509408-1024-1024.webp",
       "url": "https://lefasoc.com.ar/productos/bambu-lab-ams-2-pro-fuente-de-poder-original-adaptador-de-conmutacion-eu-1lu29/?entry_path=category",
-      "scrapedFrom": "https://lefasoc.com.ar/productos/?page=2",
+      "scrapedFrom": "https://lefasoc.com.ar/productos/?page=3",
       "variants": [
         {
           "id": 1650304363,
@@ -6585,7 +6678,7 @@
       ],
       "image": "https://acdn-us.mitiendanube.com/stores/007/254/218/products/heatercartridge_elegoo-neptune4_pro_01-c989960e1e30c385f517757583660351-1024-1024.webp",
       "url": "https://lefasoc.com.ar/productos/Tubo-Calefactor-Elegoo-Neptune-4-/?entry_path=category",
-      "scrapedFrom": "https://lefasoc.com.ar/productos/?page=3",
+      "scrapedFrom": "https://lefasoc.com.ar/productos/?page=4",
       "variants": [
         {
           "id": 1496132615,
@@ -6620,7 +6713,7 @@
       ],
       "image": "https://acdn-us.mitiendanube.com/stores/007/254/218/products/d_nq_np_2x_824797-mla105092320432_012026-f-e45903803a848a317c17756609439946-1024-1024.webp",
       "url": "https://lefasoc.com.ar/productos/Tubo-Calefactor-Creality-24v-50w-Ender-3-S1-/?entry_path=category",
-      "scrapedFrom": "https://lefasoc.com.ar/productos/?page=3",
+      "scrapedFrom": "https://lefasoc.com.ar/productos/?page=4",
       "variants": [
         {
           "id": 1496132604,
@@ -6655,7 +6748,7 @@
       ],
       "image": "https://acdn-us.mitiendanube.com/stores/007/254/218/products/d_nq_np_2x_739336-mla85008023236_052025-f-a36279e6178e83400017756614312492-1024-1024.webp",
       "url": "https://lefasoc.com.ar/productos/Termistor-Bambu-lab-Para-series-X1/?entry_path=category",
-      "scrapedFrom": "https://lefasoc.com.ar/productos/?page=3",
+      "scrapedFrom": "https://lefasoc.com.ar/productos/?page=4",
       "variants": [
         {
           "id": 1496132586,
@@ -7527,43 +7620,6 @@
       ]
     },
     {
-      "id": "lefasoc-327983040",
-      "sourceProductId": "327983040",
-      "store": "Lefasoc",
-      "domain": "lefasoc.com.ar",
-      "name": "Bambu Lab AMS 2 Pro",
-      "category": "Impresoras",
-      "price": 1297900,
-      "currency": "ARS",
-      "previousPrice": null,
-      "transferPrice": 1233005,
-      "purchaseModes": [],
-      "stock": 1,
-      "stockLabel": "Pocas unidades",
-      "available": true,
-      "brand": "Bambu Lab",
-      "tags": [
-        "Bambu Lab"
-      ],
-      "image": "https://acdn-us.mitiendanube.com/stores/007/254/218/products/lefasoc-productos-111-6a1f22f14b9144d51317721160145502-1024-1024.webp",
-      "url": "https://lefasoc.com.ar/productos/bambu-lab-ams-2-pro/?entry_path=category",
-      "scrapedFrom": "https://lefasoc.com.ar/productos/?page=4",
-      "variants": [
-        {
-          "id": 1458777099,
-          "sku": "AMS-2PRO",
-          "price": 1297900,
-          "isDeposit": false,
-          "stock": 1,
-          "available": true,
-          "options": [
-            "negro"
-          ],
-          "image": "https://acdn-us.mitiendanube.com/stores/007/254/218/products/lefasoc-productos-111-6a1f22f14b9144d51317721160145502-1024-1024.webp"
-        }
-      ]
-    },
-    {
       "id": "lefasoc-327980976",
       "sourceProductId": "327980976",
       "store": "Lefasoc",
@@ -7782,46 +7838,6 @@
             "Blanco"
           ],
           "image": "https://acdn-us.mitiendanube.com/stores/007/254/218/products/lefasoc-productos_mesa-de-trabajo-1-17-cb83fc8e4ac1540b0b17718601324649-1024-1024.webp"
-        }
-      ]
-    },
-    {
-      "id": "lefasoc-338568888",
-      "sourceProductId": "338568888",
-      "store": "Lefasoc",
-      "domain": "lefasoc.com.ar",
-      "name": "3N3 TPU (Flexible) 1.75mm x 1kg",
-      "category": "Filamentos",
-      "price": 33000,
-      "currency": "ARS",
-      "previousPrice": null,
-      "transferPrice": 31350,
-      "purchaseModes": [],
-      "stock": 0,
-      "stockLabel": "Consultar",
-      "available": false,
-      "brand": "3N3",
-      "tags": [
-        "3N3",
-        "TPU",
-        "FLEX",
-        "1kg"
-      ],
-      "image": "https://acdn-us.mitiendanube.com/stores/007/254/218/products/660383518_937193939008652_4352370625918415512_n-a2f502cc079ef22e4a17763619376218-1024-1024.webp",
-      "url": "https://lefasoc.com.ar/productos/3n3-tpu-flexible-1-75mm-x-1kg/?entry_path=category",
-      "scrapedFrom": "https://lefasoc.com.ar/productos/?page=4",
-      "variants": [
-        {
-          "id": 1504730859,
-          "sku": "M83ING175CJ",
-          "price": 33000,
-          "isDeposit": false,
-          "stock": 0,
-          "available": false,
-          "options": [
-            "Negro"
-          ],
-          "image": "https://acdn-us.mitiendanube.com/stores/007/254/218/products/660383518_937193939008652_4352370625918415512_n-a2f502cc079ef22e4a17763619376218-1024-1024.webp"
         }
       ]
     }

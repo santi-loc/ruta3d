@@ -5,15 +5,15 @@
     "baseUrl": "https://www.dino3d.com.ar",
     "listingPath": "/productos.php"
   },
-  "scrapedAt": "2026-12-29T16:19:25.812Z",
-  "count": 554,
+  "scrapedAt": "2026-12-30T15:54:00.961Z",
+  "count": 555,
   "pages": [
     {
       "page": 1,
       "path": "/productos.php",
       "url": "https://www.dino3d.com.ar/productos.php?por_pagina=Todos",
-      "found": 554,
-      "added": 554
+      "found": 555,
+      "added": 555
     }
   ],
   "products": [
@@ -332,45 +332,6 @@
             "Pla"
           ],
           "image": "https://www.dino3d.com.ar/img/productos/FilanovaVarios-20260410222305-e6ceff.png"
-        }
-      ]
-    },
-    {
-      "id": "dino3d-BAM-AMS-LIT",
-      "sourceProductId": "BAM-AMS-LIT",
-      "store": "Dino 3D",
-      "domain": "dino3d.com.ar",
-      "name": "Ams Lite Bambu Lab A1/ A1 Min",
-      "category": "Impresoras",
-      "price": 710000,
-      "currency": "ARS",
-      "previousPrice": null,
-      "transferPrice": null,
-      "purchaseModes": [
-        "Entrega inmediata"
-      ],
-      "stock": 1,
-      "stockLabel": "En stock",
-      "available": true,
-      "brand": "Bambu Lab",
-      "color": null,
-      "tags": [
-        "Bambu Lab"
-      ],
-      "image": "https://www.dino3d.com.ar/img/productos/WhatsAppImage2026-07-31at22206PM-20260731142226-bf4cf2.jpeg",
-      "url": "https://www.dino3d.com.ar/productos.php?q=BAM-AMS-LIT",
-      "scrapedFrom": "https://www.dino3d.com.ar/productos.php?por_pagina=Todos",
-      "variants": [
-        {
-          "id": "BAM-AMS-LIT",
-          "sku": "BAM-AMS-LIT",
-          "price": 710000,
-          "stock": 1,
-          "available": true,
-          "options": [
-            "A1"
-          ],
-          "image": "https://www.dino3d.com.ar/img/productos/WhatsAppImage2026-07-31at22206PM-20260731142226-bf4cf2.jpeg"
         }
       ]
     },
@@ -968,6 +929,49 @@
       ]
     },
     {
+      "id": "dino3d-FIL-AQU",
+      "sourceProductId": "FIL-AQU",
+      "store": "Dino 3D",
+      "domain": "dino3d.com.ar",
+      "name": "Aqua Green x 1 Kg",
+      "category": "Filamentos",
+      "price": 21500,
+      "currency": "ARS",
+      "previousPrice": null,
+      "transferPrice": null,
+      "purchaseModes": [
+        "Entrega inmediata"
+      ],
+      "stock": 1,
+      "stockLabel": "En stock",
+      "available": true,
+      "brand": "Filanova",
+      "color": "Verde Aqua",
+      "tags": [
+        "Filanova",
+        "Verde Aqua",
+        "PLA",
+        "1kg"
+      ],
+      "image": "https://www.dino3d.com.ar/img/productos/AquaGreen-20260407025510-b3de46.png",
+      "url": "https://www.dino3d.com.ar/productos.php?q=FIL-AQU",
+      "scrapedFrom": "https://www.dino3d.com.ar/productos.php?por_pagina=Todos",
+      "variants": [
+        {
+          "id": "FIL-AQU",
+          "sku": "FIL-AQU",
+          "price": 21500,
+          "stock": 1,
+          "available": true,
+          "options": [
+            "Verde Aqua",
+            "Pla"
+          ],
+          "image": "https://www.dino3d.com.ar/img/productos/AquaGreen-20260407025510-b3de46.png"
+        }
+      ]
+    },
+    {
       "id": "dino3d-HEL-R-AQU-PAS",
       "sourceProductId": "HEL-R-AQU-PAS",
       "store": "Dino 3D",
@@ -1535,6 +1539,51 @@
       ]
     },
     {
+      "id": "dino3d-FRE-DUA-BPU-SIL",
+      "sourceProductId": "FRE-DUA-BPU-SIL",
+      "store": "Dino 3D",
+      "domain": "dino3d.com.ar",
+      "name": "Black Purple Dual Silk x 1 Kg",
+      "category": "Filamentos",
+      "price": 23900,
+      "currency": "ARS",
+      "previousPrice": null,
+      "transferPrice": null,
+      "purchaseModes": [
+        "Entrega inmediata"
+      ],
+      "stock": 1,
+      "stockLabel": "En stock",
+      "available": true,
+      "brand": "Fremover",
+      "color": "Negro Purpura Silk",
+      "tags": [
+        "Fremover",
+        "Negro Purpura Silk",
+        "PLA Silk",
+        "PLA",
+        "1kg",
+        "Silk"
+      ],
+      "image": "https://www.dino3d.com.ar/img/productos/PLA_High_Speed_Dual_SilkSilk_Black-Purple_1c2262eb-9dfb-45ef-8c07-e3db374cdfb7-20260821192020-526560.webp",
+      "url": "https://www.dino3d.com.ar/productos.php?q=FRE-DUA-BPU-SIL",
+      "scrapedFrom": "https://www.dino3d.com.ar/productos.php?por_pagina=Todos",
+      "variants": [
+        {
+          "id": "FRE-DUA-BPU-SIL",
+          "sku": "FRE-DUA-BPU-SIL",
+          "price": 23900,
+          "stock": 1,
+          "available": true,
+          "options": [
+            "Negro Purpura Silk",
+            "Pla Silk"
+          ],
+          "image": "https://www.dino3d.com.ar/img/productos/PLA_High_Speed_Dual_SilkSilk_Black-Purple_1c2262eb-9dfb-45ef-8c07-e3db374cdfb7-20260821192020-526560.webp"
+        }
+      ]
+    },
+    {
       "id": "dino3d-FRE-DUA-RRG-SIL",
       "sourceProductId": "FRE-DUA-RRG-SIL",
       "store": "Dino 3D",
@@ -1794,6 +1843,50 @@
             "Pla Lite"
           ],
           "image": "https://www.dino3d.com.ar/img/productos/Blanco-20260411004501-0a9da1.png"
+        }
+      ]
+    },
+    {
+      "id": "dino3d-FRE-TRI-BGO-SIL",
+      "sourceProductId": "FRE-TRI-BGO-SIL",
+      "store": "Dino 3D",
+      "domain": "dino3d.com.ar",
+      "name": "Blue Green Orange Tricolor Silk x 1 Kg",
+      "category": "Filamentos",
+      "price": 24900,
+      "currency": "ARS",
+      "previousPrice": null,
+      "transferPrice": null,
+      "purchaseModes": [
+        "Entrega inmediata"
+      ],
+      "stock": 1,
+      "stockLabel": "En stock",
+      "available": true,
+      "brand": "Fremover",
+      "color": "Azul Verde Naranja Silk",
+      "tags": [
+        "Fremover",
+        "Azul Verde Naranja Silk",
+        "PLA",
+        "1kg",
+        "Silk"
+      ],
+      "image": "https://www.dino3d.com.ar/img/productos/PLA_HS_Tri-Color_SilkSilk_BlueCreenOrange_a2694153-1822-48e1-b79f-ec5d1f7ba4a4-20260710173040-a41d95.webp",
+      "url": "https://www.dino3d.com.ar/productos.php?q=FRE-TRI-BGO-SIL",
+      "scrapedFrom": "https://www.dino3d.com.ar/productos.php?por_pagina=Todos",
+      "variants": [
+        {
+          "id": "FRE-TRI-BGO-SIL",
+          "sku": "FRE-TRI-BGO-SIL",
+          "price": 24900,
+          "stock": 1,
+          "available": true,
+          "options": [
+            "Azul Verde Naranja Silk",
+            "Pla Trisilk"
+          ],
+          "image": "https://www.dino3d.com.ar/img/productos/PLA_HS_Tri-Color_SilkSilk_BlueCreenOrange_a2694153-1822-48e1-b79f-ec5d1f7ba4a4-20260710173040-a41d95.webp"
         }
       ]
     },
@@ -4277,6 +4370,49 @@
       ]
     },
     {
+      "id": "dino3d-FIL-NEG",
+      "sourceProductId": "FIL-NEG",
+      "store": "Dino 3D",
+      "domain": "dino3d.com.ar",
+      "name": "Jet Black x 1 Kg",
+      "category": "Filamentos",
+      "price": 21500,
+      "currency": "ARS",
+      "previousPrice": null,
+      "transferPrice": null,
+      "purchaseModes": [
+        "Entrega inmediata"
+      ],
+      "stock": 1,
+      "stockLabel": "En stock",
+      "available": true,
+      "brand": "Filanova",
+      "color": "Negro",
+      "tags": [
+        "Filanova",
+        "Negro",
+        "PLA",
+        "1kg"
+      ],
+      "image": "https://www.dino3d.com.ar/img/productos/JetBlack-20260404183729-2749a7.png",
+      "url": "https://www.dino3d.com.ar/productos.php?q=FIL-NEG",
+      "scrapedFrom": "https://www.dino3d.com.ar/productos.php?por_pagina=Todos",
+      "variants": [
+        {
+          "id": "FIL-NEG",
+          "sku": "FIL-NEG",
+          "price": 21500,
+          "stock": 1,
+          "available": true,
+          "options": [
+            "Negro",
+            "Pla"
+          ],
+          "image": "https://www.dino3d.com.ar/img/productos/JetBlack-20260404183729-2749a7.png"
+        }
+      ]
+    },
+    {
       "id": "dino3d-HEL-R-KIW-PAS",
       "sourceProductId": "HEL-R-KIW-PAS",
       "store": "Dino 3D",
@@ -4448,6 +4584,49 @@
             "Pla HS"
           ],
           "image": "https://www.dino3d.com.ar/img/productos/FNO-CHROMA-PLA-M-LAVANDER-PURPLE-20261021134849-6dc438.png"
+        }
+      ]
+    },
+    {
+      "id": "dino3d-FIL-CEL",
+      "sourceProductId": "FIL-CEL",
+      "store": "Dino 3D",
+      "domain": "dino3d.com.ar",
+      "name": "Light Blue x 1 Kg",
+      "category": "Filamentos",
+      "price": 21500,
+      "currency": "ARS",
+      "previousPrice": null,
+      "transferPrice": null,
+      "purchaseModes": [
+        "Entrega inmediata"
+      ],
+      "stock": 1,
+      "stockLabel": "En stock",
+      "available": true,
+      "brand": "Filanova",
+      "color": "Celeste",
+      "tags": [
+        "Filanova",
+        "Celeste",
+        "PLA",
+        "1kg"
+      ],
+      "image": "https://www.dino3d.com.ar/img/productos/Celeste-20260404190844-833ba6.png",
+      "url": "https://www.dino3d.com.ar/productos.php?q=FIL-CEL",
+      "scrapedFrom": "https://www.dino3d.com.ar/productos.php?por_pagina=Todos",
+      "variants": [
+        {
+          "id": "FIL-CEL",
+          "sku": "FIL-CEL",
+          "price": 21500,
+          "stock": 1,
+          "available": true,
+          "options": [
+            "Celeste",
+            "Pla"
+          ],
+          "image": "https://www.dino3d.com.ar/img/productos/Celeste-20260404190844-833ba6.png"
         }
       ]
     },
@@ -5146,6 +5325,94 @@
       ]
     },
     {
+      "id": "dino3d-FRE-LAV-MAT",
+      "sourceProductId": "FRE-LAV-MAT",
+      "store": "Dino 3D",
+      "domain": "dino3d.com.ar",
+      "name": "Matte Lavanda x 1 Kg",
+      "category": "Filamentos",
+      "price": 21900,
+      "currency": "ARS",
+      "previousPrice": null,
+      "transferPrice": null,
+      "purchaseModes": [
+        "Entrega inmediata"
+      ],
+      "stock": 1,
+      "stockLabel": "En stock",
+      "available": true,
+      "brand": "Fremover",
+      "color": "Lavanda Mate",
+      "tags": [
+        "Fremover",
+        "Lavanda Mate",
+        "PLA+",
+        "PLA",
+        "1kg"
+      ],
+      "image": "https://www.dino3d.com.ar/img/productos/MateLavanda-20260406230424-1bd077.png",
+      "url": "https://www.dino3d.com.ar/productos.php?q=FRE-LAV-MAT",
+      "scrapedFrom": "https://www.dino3d.com.ar/productos.php?por_pagina=Todos",
+      "variants": [
+        {
+          "id": "FRE-LAV-MAT",
+          "sku": "FRE-LAV-MAT",
+          "price": 21900,
+          "stock": 1,
+          "available": true,
+          "options": [
+            "Lavanda Mate",
+            "Pla+"
+          ],
+          "image": "https://www.dino3d.com.ar/img/productos/MateLavanda-20260406230424-1bd077.png"
+        }
+      ]
+    },
+    {
+      "id": "dino3d-FRE-OAT",
+      "sourceProductId": "FRE-OAT",
+      "store": "Dino 3D",
+      "domain": "dino3d.com.ar",
+      "name": "Matte Oats x 1 Kg",
+      "category": "Filamentos",
+      "price": 21900,
+      "currency": "ARS",
+      "previousPrice": null,
+      "transferPrice": null,
+      "purchaseModes": [
+        "Entrega inmediata"
+      ],
+      "stock": 1,
+      "stockLabel": "En stock",
+      "available": true,
+      "brand": "Fremover",
+      "color": "Avellana Mate",
+      "tags": [
+        "Fremover",
+        "Avellana Mate",
+        "PLA+",
+        "PLA",
+        "1kg"
+      ],
+      "image": "https://www.dino3d.com.ar/img/productos/matteoats-20260406231139-7bccf3.png",
+      "url": "https://www.dino3d.com.ar/productos.php?q=FRE-OAT",
+      "scrapedFrom": "https://www.dino3d.com.ar/productos.php?por_pagina=Todos",
+      "variants": [
+        {
+          "id": "FRE-OAT",
+          "sku": "FRE-OAT",
+          "price": 21900,
+          "stock": 1,
+          "available": true,
+          "options": [
+            "Avellana Mate",
+            "Pla+"
+          ],
+          "image": "https://www.dino3d.com.ar/img/productos/matteoats-20260406231139-7bccf3.png"
+        }
+      ]
+    },
+    {
       "id": "dino3d-FRE-PUM-MAT",
       "sourceProductId": "FRE-PUM-MAT",
       "store": "Dino 3D",
@@ -5316,6 +5583,49 @@
             "Pla"
           ],
           "image": "https://www.dino3d.com.ar/img/productos/D_NQ_NP_2X_752975-MLA99954624753_112025-F-20261017110954-154557.webp"
+        }
+      ]
+    },
+    {
+      "id": "dino3d-FIL-PIN",
+      "sourceProductId": "FIL-PIN",
+      "store": "Dino 3D",
+      "domain": "dino3d.com.ar",
+      "name": "Miami Pink x 1 Kg",
+      "category": "Filamentos",
+      "price": 21500,
+      "currency": "ARS",
+      "previousPrice": null,
+      "transferPrice": null,
+      "purchaseModes": [
+        "Entrega inmediata"
+      ],
+      "stock": 1,
+      "stockLabel": "En stock",
+      "available": true,
+      "brand": "Filanova",
+      "color": "Rosa",
+      "tags": [
+        "Filanova",
+        "Rosa",
+        "PLA",
+        "1kg"
+      ],
+      "image": "https://www.dino3d.com.ar/img/productos/images3-20261230122533-33a883.jpeg",
+      "url": "https://www.dino3d.com.ar/productos.php?q=FIL-PIN",
+      "scrapedFrom": "https://www.dino3d.com.ar/productos.php?por_pagina=Todos",
+      "variants": [
+        {
+          "id": "FIL-PIN",
+          "sku": "FIL-PIN",
+          "price": 21500,
+          "stock": 1,
+          "available": true,
+          "options": [
+            "Rosa",
+            "Pla"
+          ],
+          "image": "https://www.dino3d.com.ar/img/productos/images3-20261230122533-33a883.jpeg"
         }
       ]
     },
@@ -5841,6 +6151,94 @@
       ]
     },
     {
+      "id": "dino3d-FRE-OCR",
+      "sourceProductId": "FRE-OCR",
+      "store": "Dino 3D",
+      "domain": "dino3d.com.ar",
+      "name": "Ochre ART x 1 Kg",
+      "category": "Filamentos",
+      "price": 21900,
+      "currency": "ARS",
+      "previousPrice": null,
+      "transferPrice": null,
+      "purchaseModes": [
+        "Entrega inmediata"
+      ],
+      "stock": 1,
+      "stockLabel": "En stock",
+      "available": true,
+      "brand": "Fremover",
+      "color": "Ocre",
+      "tags": [
+        "Fremover",
+        "Ocre",
+        "PLA+",
+        "PLA",
+        "1kg"
+      ],
+      "image": "https://www.dino3d.com.ar/img/productos/Ochre-20260406231423-557121.png",
+      "url": "https://www.dino3d.com.ar/productos.php?q=FRE-OCR",
+      "scrapedFrom": "https://www.dino3d.com.ar/productos.php?por_pagina=Todos",
+      "variants": [
+        {
+          "id": "FRE-OCR",
+          "sku": "FRE-OCR",
+          "price": 21900,
+          "stock": 1,
+          "available": true,
+          "options": [
+            "Ocre",
+            "Pla+"
+          ],
+          "image": "https://www.dino3d.com.ar/img/productos/Ochre-20260406231423-557121.png"
+        }
+      ]
+    },
+    {
+      "id": "dino3d-FRE-NAR",
+      "sourceProductId": "FRE-NAR",
+      "store": "Dino 3D",
+      "domain": "dino3d.com.ar",
+      "name": "Orange x 1 Kg",
+      "category": "Filamentos",
+      "price": 21900,
+      "currency": "ARS",
+      "previousPrice": null,
+      "transferPrice": null,
+      "purchaseModes": [
+        "Entrega inmediata"
+      ],
+      "stock": 1,
+      "stockLabel": "En stock",
+      "available": true,
+      "brand": "Fremover",
+      "color": "Naranja",
+      "tags": [
+        "Fremover",
+        "Naranja",
+        "PLA+",
+        "PLA",
+        "1kg"
+      ],
+      "image": "https://www.dino3d.com.ar/img/productos/Naranja-20260406230554-7d9e22.png",
+      "url": "https://www.dino3d.com.ar/productos.php?q=FRE-NAR",
+      "scrapedFrom": "https://www.dino3d.com.ar/productos.php?por_pagina=Todos",
+      "variants": [
+        {
+          "id": "FRE-NAR",
+          "sku": "FRE-NAR",
+          "price": 21900,
+          "stock": 1,
+          "available": true,
+          "options": [
+            "Naranja",
+            "Pla+"
+          ],
+          "image": "https://www.dino3d.com.ar/img/productos/Naranja-20260406230554-7d9e22.png"
+        }
+      ]
+    },
+    {
       "id": "dino3d-FRE-PEA",
       "sourceProductId": "FRE-PEA",
       "store": "Dino 3D",
@@ -6138,6 +6536,49 @@
             "Pla Lite"
           ],
           "image": "https://www.dino3d.com.ar/img/productos/BambuPlaVarios3Lite-20260411004326-40067b.png"
+        }
+      ]
+    },
+    {
+      "id": "dino3d-FIL-PLA-BLA",
+      "sourceProductId": "FIL-PLA-BLA",
+      "store": "Dino 3D",
+      "domain": "dino3d.com.ar",
+      "name": "Platinum White x 1 Kg",
+      "category": "Filamentos",
+      "price": 21500,
+      "currency": "ARS",
+      "previousPrice": null,
+      "transferPrice": null,
+      "purchaseModes": [
+        "Entrega inmediata"
+      ],
+      "stock": 1,
+      "stockLabel": "En stock",
+      "available": true,
+      "brand": "Filanova",
+      "color": "Blanco Platino / Calido",
+      "tags": [
+        "Filanova",
+        "Blanco Platino / Calido",
+        "PLA",
+        "1kg"
+      ],
+      "image": "https://www.dino3d.com.ar/img/productos/PlaninumWhite-20260404183914-8ab578.png",
+      "url": "https://www.dino3d.com.ar/productos.php?q=FIL-PLA-BLA",
+      "scrapedFrom": "https://www.dino3d.com.ar/productos.php?por_pagina=Todos",
+      "variants": [
+        {
+          "id": "FIL-PLA-BLA",
+          "sku": "FIL-PLA-BLA",
+          "price": 21500,
+          "stock": 1,
+          "available": true,
+          "options": [
+            "Blanco Platino / Calido",
+            "Pla"
+          ],
+          "image": "https://www.dino3d.com.ar/img/productos/PlaninumWhite-20260404183914-8ab578.png"
         }
       ]
     },
@@ -7104,6 +7545,49 @@
       ]
     },
     {
+      "id": "dino3d-FIL-SOF-BRO",
+      "sourceProductId": "FIL-SOF-BRO",
+      "store": "Dino 3D",
+      "domain": "dino3d.com.ar",
+      "name": "Soft Brown x 1 Kg",
+      "category": "Filamentos",
+      "price": 21500,
+      "currency": "ARS",
+      "previousPrice": null,
+      "transferPrice": null,
+      "purchaseModes": [
+        "Entrega inmediata"
+      ],
+      "stock": 1,
+      "stockLabel": "En stock",
+      "available": true,
+      "brand": "Filanova",
+      "color": "Marron Suave",
+      "tags": [
+        "Filanova",
+        "Marron Suave",
+        "PLA",
+        "1kg"
+      ],
+      "image": "https://www.dino3d.com.ar/img/productos/softbrown-20260609123137-f419f5.png",
+      "url": "https://www.dino3d.com.ar/productos.php?q=FIL-SOF-BRO",
+      "scrapedFrom": "https://www.dino3d.com.ar/productos.php?por_pagina=Todos",
+      "variants": [
+        {
+          "id": "FIL-SOF-BRO",
+          "sku": "FIL-SOF-BRO",
+          "price": 21500,
+          "stock": 1,
+          "available": true,
+          "options": [
+            "Marron Suave",
+            "Pla"
+          ],
+          "image": "https://www.dino3d.com.ar/img/productos/softbrown-20260609123137-f419f5.png"
+        }
+      ]
+    },
+    {
       "id": "dino3d-FIL-IVO",
       "sourceProductId": "FIL-IVO",
       "store": "Dino 3D",
@@ -7229,6 +7713,50 @@
             "Pla"
           ],
           "image": "https://www.dino3d.com.ar/img/productos/62769dce8639355b1fce47e16f9d1b0f8a487da093e7d4c8d66c956fa6b981f7348636-20260730163122-85eb9b.jpeg"
+        }
+      ]
+    },
+    {
+      "id": "dino3d-FRE-TUR",
+      "sourceProductId": "FRE-TUR",
+      "store": "Dino 3D",
+      "domain": "dino3d.com.ar",
+      "name": "Turquoise Blue ART x 1 Kg",
+      "category": "Filamentos",
+      "price": 21900,
+      "currency": "ARS",
+      "previousPrice": null,
+      "transferPrice": null,
+      "purchaseModes": [
+        "Entrega inmediata"
+      ],
+      "stock": 1,
+      "stockLabel": "En stock",
+      "available": true,
+      "brand": "Fremover",
+      "color": "Azul Turquesa",
+      "tags": [
+        "Fremover",
+        "Azul Turquesa",
+        "PLA+",
+        "PLA",
+        "1kg"
+      ],
+      "image": "https://www.dino3d.com.ar/img/productos/TURQUOISEBLUE-PLA_HSART-20260821182915-cd12ea.webp",
+      "url": "https://www.dino3d.com.ar/productos.php?q=FRE-TUR",
+      "scrapedFrom": "https://www.dino3d.com.ar/productos.php?por_pagina=Todos",
+      "variants": [
+        {
+          "id": "FRE-TUR",
+          "sku": "FRE-TUR",
+          "price": 21900,
+          "stock": 1,
+          "available": true,
+          "options": [
+            "Azul Turquesa",
+            "Pla+"
+          ],
+          "image": "https://www.dino3d.com.ar/img/productos/TURQUOISEBLUE-PLA_HSART-20260821182915-cd12ea.webp"
         }
       ]
     },
@@ -7402,6 +7930,50 @@
             "Pla"
           ],
           "image": "https://www.dino3d.com.ar/img/productos/VainillaPastel-20260329132305-c665fd.png"
+        }
+      ]
+    },
+    {
+      "id": "dino3d-FRE-VAI",
+      "sourceProductId": "FRE-VAI",
+      "store": "Dino 3D",
+      "domain": "dino3d.com.ar",
+      "name": "Vanilla x 1 Kg",
+      "category": "Filamentos",
+      "price": 21900,
+      "currency": "ARS",
+      "previousPrice": null,
+      "transferPrice": null,
+      "purchaseModes": [
+        "Entrega inmediata"
+      ],
+      "stock": 1,
+      "stockLabel": "En stock",
+      "available": true,
+      "brand": "Fremover",
+      "color": "Vainilla",
+      "tags": [
+        "Fremover",
+        "Vainilla",
+        "PLA+",
+        "PLA",
+        "1kg"
+      ],
+      "image": "https://www.dino3d.com.ar/img/productos/Vanilla-20260406231533-9c1552.png",
+      "url": "https://www.dino3d.com.ar/productos.php?q=FRE-VAI",
+      "scrapedFrom": "https://www.dino3d.com.ar/productos.php?por_pagina=Todos",
+      "variants": [
+        {
+          "id": "FRE-VAI",
+          "sku": "FRE-VAI",
+          "price": 21900,
+          "stock": 1,
+          "available": true,
+          "options": [
+            "Vainilla",
+            "Pla+"
+          ],
+          "image": "https://www.dino3d.com.ar/img/productos/Vanilla-20260406231533-9c1552.png"
         }
       ]
     },
@@ -7927,6 +8499,50 @@
             "Pla"
           ],
           "image": "https://www.dino3d.com.ar/img/productos/FNO-PLA-VIO-1KG-20261217095423-8d0ac8.jpeg"
+        }
+      ]
+    },
+    {
+      "id": "dino3d-FRE-WIN",
+      "sourceProductId": "FRE-WIN",
+      "store": "Dino 3D",
+      "domain": "dino3d.com.ar",
+      "name": "Wine x 1 Kg",
+      "category": "Filamentos",
+      "price": 21900,
+      "currency": "ARS",
+      "previousPrice": null,
+      "transferPrice": null,
+      "purchaseModes": [
+        "Entrega inmediata"
+      ],
+      "stock": 1,
+      "stockLabel": "En stock",
+      "available": true,
+      "brand": "Fremover",
+      "color": "Bordo Vino",
+      "tags": [
+        "Fremover",
+        "Bordo Vino",
+        "PLA+",
+        "PLA",
+        "1kg"
+      ],
+      "image": "https://www.dino3d.com.ar/img/productos/VinoWine-20260406230857-15c922.png",
+      "url": "https://www.dino3d.com.ar/productos.php?q=FRE-WIN",
+      "scrapedFrom": "https://www.dino3d.com.ar/productos.php?por_pagina=Todos",
+      "variants": [
+        {
+          "id": "FRE-WIN",
+          "sku": "FRE-WIN",
+          "price": 21900,
+          "stock": 1,
+          "available": true,
+          "options": [
+            "Bordo Vino",
+            "Pla+"
+          ],
+          "image": "https://www.dino3d.com.ar/img/productos/VinoWine-20260406230857-15c922.png"
         }
       ]
     },
@@ -11896,6 +12512,43 @@
       ]
     },
     {
+      "id": "dino3d-BAM-AMS-LIT",
+      "sourceProductId": "BAM-AMS-LIT",
+      "store": "Dino 3D",
+      "domain": "dino3d.com.ar",
+      "name": "Ams Lite Bambu Lab A1/ A1 Min",
+      "category": "Impresoras",
+      "price": 710000,
+      "currency": "ARS",
+      "previousPrice": null,
+      "transferPrice": null,
+      "purchaseModes": [],
+      "stock": 0,
+      "stockLabel": "Consultar",
+      "available": false,
+      "brand": "Bambu Lab",
+      "color": null,
+      "tags": [
+        "Bambu Lab"
+      ],
+      "image": "https://www.dino3d.com.ar/img/productos/WhatsAppImage2026-07-31at22206PM-20260731142226-bf4cf2.jpeg",
+      "url": "https://www.dino3d.com.ar/productos.php?q=BAM-AMS-LIT",
+      "scrapedFrom": "https://www.dino3d.com.ar/productos.php?por_pagina=Todos",
+      "variants": [
+        {
+          "id": "BAM-AMS-LIT",
+          "sku": "BAM-AMS-LIT",
+          "price": 710000,
+          "stock": 0,
+          "available": false,
+          "options": [
+            "A1"
+          ],
+          "image": "https://www.dino3d.com.ar/img/productos/WhatsAppImage2026-07-31at22206PM-20260731142226-bf4cf2.jpeg"
+        }
+      ]
+    },
+    {
       "id": "dino3d-FRE-DUA-SIL-VAR",
       "sourceProductId": "FRE-DUA-SIL-VAR",
       "store": "Dino 3D",
@@ -12375,47 +13028,6 @@
             "Pla Lite"
           ],
           "image": "https://www.dino3d.com.ar/img/productos/Amarillo-20260411004421-b49d30.png"
-        }
-      ]
-    },
-    {
-      "id": "dino3d-FIL-AQU",
-      "sourceProductId": "FIL-AQU",
-      "store": "Dino 3D",
-      "domain": "dino3d.com.ar",
-      "name": "Aqua Green x 1 Kg",
-      "category": "Filamentos",
-      "price": 21500,
-      "currency": "ARS",
-      "previousPrice": null,
-      "transferPrice": null,
-      "purchaseModes": [],
-      "stock": 0,
-      "stockLabel": "Consultar",
-      "available": false,
-      "brand": "Filanova",
-      "color": "Verde Aqua",
-      "tags": [
-        "Filanova",
-        "Verde Aqua",
-        "PLA",
-        "1kg"
-      ],
-      "image": "https://www.dino3d.com.ar/img/productos/AquaGreen-20260407025510-b3de46.png",
-      "url": "https://www.dino3d.com.ar/productos.php?q=FIL-AQU",
-      "scrapedFrom": "https://www.dino3d.com.ar/productos.php?por_pagina=Todos",
-      "variants": [
-        {
-          "id": "FIL-AQU",
-          "sku": "FIL-AQU",
-          "price": 21500,
-          "stock": 0,
-          "available": false,
-          "options": [
-            "Verde Aqua",
-            "Pla"
-          ],
-          "image": "https://www.dino3d.com.ar/img/productos/AquaGreen-20260407025510-b3de46.png"
         }
       ]
     },
@@ -13087,49 +13699,6 @@
       ]
     },
     {
-      "id": "dino3d-FRE-DUA-BPU-SIL",
-      "sourceProductId": "FRE-DUA-BPU-SIL",
-      "store": "Dino 3D",
-      "domain": "dino3d.com.ar",
-      "name": "Black Purple Dual Silk x 1 Kg",
-      "category": "Filamentos",
-      "price": 23900,
-      "currency": "ARS",
-      "previousPrice": null,
-      "transferPrice": null,
-      "purchaseModes": [],
-      "stock": 0,
-      "stockLabel": "Consultar",
-      "available": false,
-      "brand": "Fremover",
-      "color": "Negro Purpura Silk",
-      "tags": [
-        "Fremover",
-        "Negro Purpura Silk",
-        "PLA Silk",
-        "PLA",
-        "1kg",
-        "Silk"
-      ],
-      "image": "https://www.dino3d.com.ar/img/productos/PLA_High_Speed_Dual_SilkSilk_Black-Purple_1c2262eb-9dfb-45ef-8c07-e3db374cdfb7-20260821192020-526560.webp",
-      "url": "https://www.dino3d.com.ar/productos.php?q=FRE-DUA-BPU-SIL",
-      "scrapedFrom": "https://www.dino3d.com.ar/productos.php?por_pagina=Todos",
-      "variants": [
-        {
-          "id": "FRE-DUA-BPU-SIL",
-          "sku": "FRE-DUA-BPU-SIL",
-          "price": 23900,
-          "stock": 0,
-          "available": false,
-          "options": [
-            "Negro Purpura Silk",
-            "Pla Silk"
-          ],
-          "image": "https://www.dino3d.com.ar/img/productos/PLA_High_Speed_Dual_SilkSilk_Black-Purple_1c2262eb-9dfb-45ef-8c07-e3db374cdfb7-20260821192020-526560.webp"
-        }
-      ]
-    },
-    {
       "id": "dino3d-TOO-DUA-SIL-BR",
       "sourceProductId": "TOO-DUA-SIL-BR",
       "store": "Dino 3D",
@@ -13551,48 +14120,6 @@
             "Pla Silk"
           ],
           "image": "https://www.dino3d.com.ar/img/productos/D_NQ_NP_686279-MLA111906199105_052026-O-20261022164724-dfccf0.webp"
-        }
-      ]
-    },
-    {
-      "id": "dino3d-FRE-TRI-BGO-SIL",
-      "sourceProductId": "FRE-TRI-BGO-SIL",
-      "store": "Dino 3D",
-      "domain": "dino3d.com.ar",
-      "name": "Blue Green Orange Tricolor Silk x 1 Kg",
-      "category": "Filamentos",
-      "price": 24900,
-      "currency": "ARS",
-      "previousPrice": null,
-      "transferPrice": null,
-      "purchaseModes": [],
-      "stock": 0,
-      "stockLabel": "Consultar",
-      "available": false,
-      "brand": "Fremover",
-      "color": "Azul Verde Naranja Silk",
-      "tags": [
-        "Fremover",
-        "Azul Verde Naranja Silk",
-        "PLA",
-        "1kg",
-        "Silk"
-      ],
-      "image": "https://www.dino3d.com.ar/img/productos/PLA_HS_Tri-Color_SilkSilk_BlueCreenOrange_a2694153-1822-48e1-b79f-ec5d1f7ba4a4-20260710173040-a41d95.webp",
-      "url": "https://www.dino3d.com.ar/productos.php?q=FRE-TRI-BGO-SIL",
-      "scrapedFrom": "https://www.dino3d.com.ar/productos.php?por_pagina=Todos",
-      "variants": [
-        {
-          "id": "FRE-TRI-BGO-SIL",
-          "sku": "FRE-TRI-BGO-SIL",
-          "price": 24900,
-          "stock": 0,
-          "available": false,
-          "options": [
-            "Azul Verde Naranja Silk",
-            "Pla Trisilk"
-          ],
-          "image": "https://www.dino3d.com.ar/img/productos/PLA_HS_Tri-Color_SilkSilk_BlueCreenOrange_a2694153-1822-48e1-b79f-ec5d1f7ba4a4-20260710173040-a41d95.webp"
         }
       ]
     },
@@ -16248,47 +16775,6 @@
       ]
     },
     {
-      "id": "dino3d-FIL-NEG",
-      "sourceProductId": "FIL-NEG",
-      "store": "Dino 3D",
-      "domain": "dino3d.com.ar",
-      "name": "Jet Black x 1 Kg",
-      "category": "Filamentos",
-      "price": 21500,
-      "currency": "ARS",
-      "previousPrice": null,
-      "transferPrice": null,
-      "purchaseModes": [],
-      "stock": 0,
-      "stockLabel": "Consultar",
-      "available": false,
-      "brand": "Filanova",
-      "color": "Negro",
-      "tags": [
-        "Filanova",
-        "Negro",
-        "PLA",
-        "1kg"
-      ],
-      "image": "https://www.dino3d.com.ar/img/productos/JetBlack-20260404183729-2749a7.png",
-      "url": "https://www.dino3d.com.ar/productos.php?q=FIL-NEG",
-      "scrapedFrom": "https://www.dino3d.com.ar/productos.php?por_pagina=Todos",
-      "variants": [
-        {
-          "id": "FIL-NEG",
-          "sku": "FIL-NEG",
-          "price": 21500,
-          "stock": 0,
-          "available": false,
-          "options": [
-            "Negro",
-            "Pla"
-          ],
-          "image": "https://www.dino3d.com.ar/img/productos/JetBlack-20260404183729-2749a7.png"
-        }
-      ]
-    },
-    {
       "id": "dino3d-GST-TRI-LAM-SIL",
       "sourceProductId": "GST-TRI-LAM-SIL",
       "store": "Dino 3D",
@@ -16453,47 +16939,6 @@
             "Pla"
           ],
           "image": "https://www.dino3d.com.ar/img/productos/LavandaPastel-20260329132952-f4cb5d.png"
-        }
-      ]
-    },
-    {
-      "id": "dino3d-FIL-CEL",
-      "sourceProductId": "FIL-CEL",
-      "store": "Dino 3D",
-      "domain": "dino3d.com.ar",
-      "name": "Light Blue x 1 Kg",
-      "category": "Filamentos",
-      "price": 21500,
-      "currency": "ARS",
-      "previousPrice": null,
-      "transferPrice": null,
-      "purchaseModes": [],
-      "stock": 0,
-      "stockLabel": "Consultar",
-      "available": false,
-      "brand": "Filanova",
-      "color": "Celeste",
-      "tags": [
-        "Filanova",
-        "Celeste",
-        "PLA",
-        "1kg"
-      ],
-      "image": "https://www.dino3d.com.ar/img/productos/Celeste-20260404190844-833ba6.png",
-      "url": "https://www.dino3d.com.ar/productos.php?q=FIL-CEL",
-      "scrapedFrom": "https://www.dino3d.com.ar/productos.php?por_pagina=Todos",
-      "variants": [
-        {
-          "id": "FIL-CEL",
-          "sku": "FIL-CEL",
-          "price": 21500,
-          "stock": 0,
-          "available": false,
-          "options": [
-            "Celeste",
-            "Pla"
-          ],
-          "image": "https://www.dino3d.com.ar/img/productos/Celeste-20260404190844-833ba6.png"
         }
       ]
     },
@@ -17038,90 +17483,6 @@
       ]
     },
     {
-      "id": "dino3d-FRE-LAV-MAT",
-      "sourceProductId": "FRE-LAV-MAT",
-      "store": "Dino 3D",
-      "domain": "dino3d.com.ar",
-      "name": "Matte Lavanda x 1 Kg",
-      "category": "Filamentos",
-      "price": 21900,
-      "currency": "ARS",
-      "previousPrice": null,
-      "transferPrice": null,
-      "purchaseModes": [],
-      "stock": 0,
-      "stockLabel": "Consultar",
-      "available": false,
-      "brand": "Fremover",
-      "color": "Lavanda Mate",
-      "tags": [
-        "Fremover",
-        "Lavanda Mate",
-        "PLA+",
-        "PLA",
-        "1kg"
-      ],
-      "image": "https://www.dino3d.com.ar/img/productos/MateLavanda-20260406230424-1bd077.png",
-      "url": "https://www.dino3d.com.ar/productos.php?q=FRE-LAV-MAT",
-      "scrapedFrom": "https://www.dino3d.com.ar/productos.php?por_pagina=Todos",
-      "variants": [
-        {
-          "id": "FRE-LAV-MAT",
-          "sku": "FRE-LAV-MAT",
-          "price": 21900,
-          "stock": 0,
-          "available": false,
-          "options": [
-            "Lavanda Mate",
-            "Pla+"
-          ],
-          "image": "https://www.dino3d.com.ar/img/productos/MateLavanda-20260406230424-1bd077.png"
-        }
-      ]
-    },
-    {
-      "id": "dino3d-FRE-OAT",
-      "sourceProductId": "FRE-OAT",
-      "store": "Dino 3D",
-      "domain": "dino3d.com.ar",
-      "name": "Matte Oats x 1 Kg",
-      "category": "Filamentos",
-      "price": 21900,
-      "currency": "ARS",
-      "previousPrice": null,
-      "transferPrice": null,
-      "purchaseModes": [],
-      "stock": 0,
-      "stockLabel": "Consultar",
-      "available": false,
-      "brand": "Fremover",
-      "color": "Avellana Mate",
-      "tags": [
-        "Fremover",
-        "Avellana Mate",
-        "PLA+",
-        "PLA",
-        "1kg"
-      ],
-      "image": "https://www.dino3d.com.ar/img/productos/matteoats-20260406231139-7bccf3.png",
-      "url": "https://www.dino3d.com.ar/productos.php?q=FRE-OAT",
-      "scrapedFrom": "https://www.dino3d.com.ar/productos.php?por_pagina=Todos",
-      "variants": [
-        {
-          "id": "FRE-OAT",
-          "sku": "FRE-OAT",
-          "price": 21900,
-          "stock": 0,
-          "available": false,
-          "options": [
-            "Avellana Mate",
-            "Pla+"
-          ],
-          "image": "https://www.dino3d.com.ar/img/productos/matteoats-20260406231139-7bccf3.png"
-        }
-      ]
-    },
-    {
       "id": "dino3d-FRE-ROJ-MAT",
       "sourceProductId": "FRE-ROJ-MAT",
       "store": "Dino 3D",
@@ -17624,90 +17985,6 @@
       ]
     },
     {
-      "id": "dino3d-FRE-OCR",
-      "sourceProductId": "FRE-OCR",
-      "store": "Dino 3D",
-      "domain": "dino3d.com.ar",
-      "name": "Ochre ART x 1 Kg",
-      "category": "Filamentos",
-      "price": 21900,
-      "currency": "ARS",
-      "previousPrice": null,
-      "transferPrice": null,
-      "purchaseModes": [],
-      "stock": 0,
-      "stockLabel": "Consultar",
-      "available": false,
-      "brand": "Fremover",
-      "color": "Ocre",
-      "tags": [
-        "Fremover",
-        "Ocre",
-        "PLA+",
-        "PLA",
-        "1kg"
-      ],
-      "image": "https://www.dino3d.com.ar/img/productos/Ochre-20260406231423-557121.png",
-      "url": "https://www.dino3d.com.ar/productos.php?q=FRE-OCR",
-      "scrapedFrom": "https://www.dino3d.com.ar/productos.php?por_pagina=Todos",
-      "variants": [
-        {
-          "id": "FRE-OCR",
-          "sku": "FRE-OCR",
-          "price": 21900,
-          "stock": 0,
-          "available": false,
-          "options": [
-            "Ocre",
-            "Pla+"
-          ],
-          "image": "https://www.dino3d.com.ar/img/productos/Ochre-20260406231423-557121.png"
-        }
-      ]
-    },
-    {
-      "id": "dino3d-FRE-NAR",
-      "sourceProductId": "FRE-NAR",
-      "store": "Dino 3D",
-      "domain": "dino3d.com.ar",
-      "name": "Orange x 1 Kg",
-      "category": "Filamentos",
-      "price": 21900,
-      "currency": "ARS",
-      "previousPrice": null,
-      "transferPrice": null,
-      "purchaseModes": [],
-      "stock": 0,
-      "stockLabel": "Consultar",
-      "available": false,
-      "brand": "Fremover",
-      "color": "Naranja",
-      "tags": [
-        "Fremover",
-        "Naranja",
-        "PLA+",
-        "PLA",
-        "1kg"
-      ],
-      "image": "https://www.dino3d.com.ar/img/productos/Naranja-20260406230554-7d9e22.png",
-      "url": "https://www.dino3d.com.ar/productos.php?q=FRE-NAR",
-      "scrapedFrom": "https://www.dino3d.com.ar/productos.php?por_pagina=Todos",
-      "variants": [
-        {
-          "id": "FRE-NAR",
-          "sku": "FRE-NAR",
-          "price": 21900,
-          "stock": 0,
-          "available": false,
-          "options": [
-            "Naranja",
-            "Pla+"
-          ],
-          "image": "https://www.dino3d.com.ar/img/productos/Naranja-20260406230554-7d9e22.png"
-        }
-      ]
-    },
-    {
       "id": "dino3d-HEL-SIL-ORO",
       "sourceProductId": "HEL-SIL-ORO",
       "store": "Dino 3D",
@@ -18039,47 +18316,6 @@
             "Pla"
           ],
           "image": "https://www.dino3d.com.ar/img/productos/GrisPlata-20260329122211-594842.png"
-        }
-      ]
-    },
-    {
-      "id": "dino3d-FIL-PLA-BLA",
-      "sourceProductId": "FIL-PLA-BLA",
-      "store": "Dino 3D",
-      "domain": "dino3d.com.ar",
-      "name": "Platinum White x 1 Kg",
-      "category": "Filamentos",
-      "price": 21500,
-      "currency": "ARS",
-      "previousPrice": null,
-      "transferPrice": null,
-      "purchaseModes": [],
-      "stock": 0,
-      "stockLabel": "Consultar",
-      "available": false,
-      "brand": "Filanova",
-      "color": "Blanco Platino / Calido",
-      "tags": [
-        "Filanova",
-        "Blanco Platino / Calido",
-        "PLA",
-        "1kg"
-      ],
-      "image": "https://www.dino3d.com.ar/img/productos/PlaninumWhite-20260404183914-8ab578.png",
-      "url": "https://www.dino3d.com.ar/productos.php?q=FIL-PLA-BLA",
-      "scrapedFrom": "https://www.dino3d.com.ar/productos.php?por_pagina=Todos",
-      "variants": [
-        {
-          "id": "FIL-PLA-BLA",
-          "sku": "FIL-PLA-BLA",
-          "price": 21500,
-          "stock": 0,
-          "available": false,
-          "options": [
-            "Blanco Platino / Calido",
-            "Pla"
-          ],
-          "image": "https://www.dino3d.com.ar/img/productos/PlaninumWhite-20260404183914-8ab578.png"
         }
       ]
     },
@@ -19634,47 +19870,6 @@
       ]
     },
     {
-      "id": "dino3d-FIL-SOF-BRO",
-      "sourceProductId": "FIL-SOF-BRO",
-      "store": "Dino 3D",
-      "domain": "dino3d.com.ar",
-      "name": "Soft Brown x 1 Kg",
-      "category": "Filamentos",
-      "price": 21500,
-      "currency": "ARS",
-      "previousPrice": null,
-      "transferPrice": null,
-      "purchaseModes": [],
-      "stock": 0,
-      "stockLabel": "Consultar",
-      "available": false,
-      "brand": "Filanova",
-      "color": "Marron Suave",
-      "tags": [
-        "Filanova",
-        "Marron Suave",
-        "PLA",
-        "1kg"
-      ],
-      "image": "https://www.dino3d.com.ar/img/productos/softbrown-20260609123137-f419f5.png",
-      "url": "https://www.dino3d.com.ar/productos.php?q=FIL-SOF-BRO",
-      "scrapedFrom": "https://www.dino3d.com.ar/productos.php?por_pagina=Todos",
-      "variants": [
-        {
-          "id": "FIL-SOF-BRO",
-          "sku": "FIL-SOF-BRO",
-          "price": 21500,
-          "stock": 0,
-          "available": false,
-          "options": [
-            "Marron Suave",
-            "Pla"
-          ],
-          "image": "https://www.dino3d.com.ar/img/productos/softbrown-20260609123137-f419f5.png"
-        }
-      ]
-    },
-    {
       "id": "dino3d-FIL-CRO-SPA-GRE",
       "sourceProductId": "FIL-CRO-SPA-GRE",
       "store": "Dino 3D",
@@ -19837,90 +20032,6 @@
             "Pla"
           ],
           "image": "https://www.dino3d.com.ar/img/productos/TERRA-BROWN-1-1-20260728170049-208fc7.png"
-        }
-      ]
-    },
-    {
-      "id": "dino3d-FRE-TUR",
-      "sourceProductId": "FRE-TUR",
-      "store": "Dino 3D",
-      "domain": "dino3d.com.ar",
-      "name": "Turquoise Blue ART x 1 Kg",
-      "category": "Filamentos",
-      "price": 21900,
-      "currency": "ARS",
-      "previousPrice": null,
-      "transferPrice": null,
-      "purchaseModes": [],
-      "stock": 0,
-      "stockLabel": "Consultar",
-      "available": false,
-      "brand": "Fremover",
-      "color": "Azul Turquesa",
-      "tags": [
-        "Fremover",
-        "Azul Turquesa",
-        "PLA+",
-        "PLA",
-        "1kg"
-      ],
-      "image": "https://www.dino3d.com.ar/img/productos/TURQUOISEBLUE-PLA_HSART-20260821182915-cd12ea.webp",
-      "url": "https://www.dino3d.com.ar/productos.php?q=FRE-TUR",
-      "scrapedFrom": "https://www.dino3d.com.ar/productos.php?por_pagina=Todos",
-      "variants": [
-        {
-          "id": "FRE-TUR",
-          "sku": "FRE-TUR",
-          "price": 21900,
-          "stock": 0,
-          "available": false,
-          "options": [
-            "Azul Turquesa",
-            "Pla+"
-          ],
-          "image": "https://www.dino3d.com.ar/img/productos/TURQUOISEBLUE-PLA_HSART-20260821182915-cd12ea.webp"
-        }
-      ]
-    },
-    {
-      "id": "dino3d-FRE-VAI",
-      "sourceProductId": "FRE-VAI",
-      "store": "Dino 3D",
-      "domain": "dino3d.com.ar",
-      "name": "Vanilla x 1 Kg",
-      "category": "Filamentos",
-      "price": 21900,
-      "currency": "ARS",
-      "previousPrice": null,
-      "transferPrice": null,
-      "purchaseModes": [],
-      "stock": 0,
-      "stockLabel": "Consultar",
-      "available": false,
-      "brand": "Fremover",
-      "color": "Vainilla",
-      "tags": [
-        "Fremover",
-        "Vainilla",
-        "PLA+",
-        "PLA",
-        "1kg"
-      ],
-      "image": "https://www.dino3d.com.ar/img/productos/Vanilla-20260406231533-9c1552.png",
-      "url": "https://www.dino3d.com.ar/productos.php?q=FRE-VAI",
-      "scrapedFrom": "https://www.dino3d.com.ar/productos.php?por_pagina=Todos",
-      "variants": [
-        {
-          "id": "FRE-VAI",
-          "sku": "FRE-VAI",
-          "price": 21900,
-          "stock": 0,
-          "available": false,
-          "options": [
-            "Vainilla",
-            "Pla+"
-          ],
-          "image": "https://www.dino3d.com.ar/img/productos/Vanilla-20260406231533-9c1552.png"
         }
       ]
     },
@@ -20545,48 +20656,6 @@
             "Pla HS"
           ],
           "image": "https://www.dino3d.com.ar/img/productos/9-9f0c99e6255be2754917901092635848-1024-1024-20261102172937-5e8e70.webp"
-        }
-      ]
-    },
-    {
-      "id": "dino3d-FRE-WIN",
-      "sourceProductId": "FRE-WIN",
-      "store": "Dino 3D",
-      "domain": "dino3d.com.ar",
-      "name": "Wine x 1 Kg",
-      "category": "Filamentos",
-      "price": 21900,
-      "currency": "ARS",
-      "previousPrice": null,
-      "transferPrice": null,
-      "purchaseModes": [],
-      "stock": 0,
-      "stockLabel": "Consultar",
-      "available": false,
-      "brand": "Fremover",
-      "color": "Bordo Vino",
-      "tags": [
-        "Fremover",
-        "Bordo Vino",
-        "PLA+",
-        "PLA",
-        "1kg"
-      ],
-      "image": "https://www.dino3d.com.ar/img/productos/VinoWine-20260406230857-15c922.png",
-      "url": "https://www.dino3d.com.ar/productos.php?q=FRE-WIN",
-      "scrapedFrom": "https://www.dino3d.com.ar/productos.php?por_pagina=Todos",
-      "variants": [
-        {
-          "id": "FRE-WIN",
-          "sku": "FRE-WIN",
-          "price": 21900,
-          "stock": 0,
-          "available": false,
-          "options": [
-            "Bordo Vino",
-            "Pla+"
-          ],
-          "image": "https://www.dino3d.com.ar/img/productos/VinoWine-20260406230857-15c922.png"
         }
       ]
     },
