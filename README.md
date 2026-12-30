@@ -69,6 +69,19 @@ pnpm run scrape:proyectocolor:sample
 pnpm run scrape:trimetra3d:sample
 ```
 
+## KMORRA Store
+
+El catálogo se genera a partir del tablero público de impresoras y del selector de filamentos de la tienda. Para refrescarlo localmente, instalar Playwright y Chromium en un directorio aislado:
+
+```bash
+npm install --prefix /tmp/ruta3d-kmorra playwright@1.51.1
+/tmp/ruta3d-kmorra/node_modules/.bin/playwright install chromium
+export KMORRA_PLAYWRIGHT_PATH=/tmp/ruta3d-kmorra/node_modules/playwright/index.mjs
+pnpm run scrape:kmorra
+```
+
+GitHub Actions prepara automáticamente el navegador para el refresh diario.
+
 ## Actualizacion regular
 
 El catalogo se refresca de forma atomica con:

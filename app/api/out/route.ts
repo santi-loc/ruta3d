@@ -46,12 +46,14 @@ async function allowedTargets() {
   for (const product of catalogProducts) {
     const targetUrl = canonicalUrl(product.url);
     if (targetUrl) {
-      targets.set(targetUrl, {
+      const target = {
         store: product.store,
         productId: String(product.id),
         productName: product.name,
         targetUrl,
-      });
+      };
+      targets.set(targetUrl, target);
+      targets.set(`${product.id}\0${targetUrl}`, target);
     }
   }
 
@@ -66,7 +68,8 @@ export async function GET(request: Request) {
   if (!targetUrl) return NextResponse.redirect(fallbackUrl);
 
   const targets = await allowedTargets();
-  const target = targets.get(targetUrl) ?? (() => {
+  const requestedProductId = sanitizeSearchQuery(requestUrl.searchParams.get("productId"), 120);
+  const target = targets.get(`${requestedProductId}\0${targetUrl}`) ?? targets.get(targetUrl) ?? (() => {
     const requestedStore = sanitizeSearchQuery(requestUrl.searchParams.get("store"), 80);
     const store = storesByName.get(requestedStore);
     if (!store || !hostnameMatchesStore(targetUrl, store.domain)) return null;

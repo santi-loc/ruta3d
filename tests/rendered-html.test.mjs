@@ -12,6 +12,7 @@ const allowedProductHostsByStore = new Map([
   ["Gprint 3D", new Set(["gprint3d.com.ar"])],
   ["Global Value", new Set(["globalvalue.ar"])],
   ["i3D Tienda", new Set(["www.i3dtienda.com.ar", "acdn-us.mitiendanube.com"])],
+  ["KMORRA Store", new Set(["kmorra.store"])],
   ["Kimera 3D", new Set(["kimera3d.com.ar", "acdn-us.mitiendanube.com"])],
   ["Laboratorio 3D", new Set(["laboratorio3d.com.ar", "acdn-us.mitiendanube.com"])],
   ["Lefasoc", new Set(["lefasoc.com.ar", "acdn-us.mitiendanube.com"])],
@@ -425,4 +426,37 @@ test("requires authentication for store metrics", async () => {
     response.headers.get("location"),
     "/signin-with-chatgpt?return_to=%2Fmetricas-tiendas",
   );
+});
+
+test("connects KMORRA printers and filament variants to the public catalog and map", async () => {
+  const raw = JSON.parse(await readFile(new URL("../data/kmorra-products.json", import.meta.url), "utf8"));
+  const response = await fetchWorker(new Request("http://localhost/api/catalog"));
+  assert.equal(response.status, 200);
+  const { products } = await response.json();
+  const kmorra = products.filter((product) => product.store === "KMORRA Store");
+  assert.equal(kmorra.length, raw.count);
+  assert.ok(kmorra.some((product) => product.isFdmPrinter));
+  assert.ok(kmorra.some((product) => product.isFilament));
+  for (const product of kmorra) {
+    assert.ok(product.storeLocations.some((location) => location.address.includes("Luján Walk") && Number.isFinite(location.lat) && Number.isFinite(location.lng)));
+    const original = raw.products.find((row) => row.id === product.id);
+    assert.ok(original);
+    if (!original.available) assert.equal(product.stock, "Consultar");
+    if (original.purchaseModes) assert.deepEqual(product.purchaseModes, original.purchaseModes);
+    if (original.transferPrice) assert.equal(product.bestPrice, original.transferPrice);
+  }
+});
+
+test("KMORRA importer preserves distinct filament colors and exact payment prices", async () => {
+  const { printerProduct, filamentProduct } = await import("../scripts/scrape-kmorra.mjs");
+  const printer = printerProduct({ href: "https://kmorra.store/product/test/", text: "Preventa\nBambu Lab\nP2S Combo\nTransferencia\n$ 500.000\n1 pago\n$ 600.000" });
+  assert.equal(printer.price, 600000);
+  assert.equal(printer.transferPrice, 500000);
+  assert.deepEqual(printer.purchaseModes, ["Preventa"]);
+  assert.equal(printer.stockLabel, "Consultar");
+  const filament = filamentProduct({ sku: "test-001", brand: "Elegoo PLA · 1 kg · 1,75 mm", color: "Rojo", stock: "", price: "$ 24.500" });
+  assert.equal(filament.price, 24500);
+  assert.equal(filament.color, "Rojo");
+  assert.equal(filament.available, false);
+  assert.equal(filament.stockLabel, "Consultar");
 });

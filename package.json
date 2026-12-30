@@ -55,7 +55,8 @@
     "scrape:proyectocolor": "node scripts/scrape-proyectocolor.mjs",
     "scrape:proyectocolor:sample": "PROYECTO_COLOR_MAX_PAGES=1 node scripts/scrape-proyectocolor.mjs --output=data/proyectocolor-products.sample.json",
     "scrape:all": "node scripts/scrape-all.mjs",
-    "db:generate": "drizzle-kit generate"
+    "db:generate": "drizzle-kit generate",
+    "scrape:kmorra": "node scripts/scrape-kmorra.mjs"
   },
   "dependencies": {
     "@neondatabase/serverless": "^1.1.0",

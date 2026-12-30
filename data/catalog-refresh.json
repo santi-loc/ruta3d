@@ -3,10 +3,10 @@
   "refreshedAt": "2026-12-30T15:58:24.465Z",
   "status": "partial",
   "lastSuccessfulFullRefreshAt": "2026-10-28T15:02:28.382Z",
-  "updatedStores": 16,
+  "updatedStores": 17,
   "staleStores": 5,
   "oldestScrapedAt": "2026-10-29T15:04:10.449Z",
-  "newestScrapedAt": "2026-12-30T15:58:24.427Z",
+  "newestScrapedAt": "2026-12-30T19:24:00.146Z",
   "stores": [
     {
       "store": "3DTisk",
@@ -138,6 +138,16 @@
       "reason": "catalog has no products for Tecknicam 3D",
       "count": 219,
       "scrapedAt": "2026-10-29T15:04:36.856Z"
+    },
+    {
+      "store": {
+        "name": "KMORRA Store",
+        "domain": "kmorra.store",
+        "baseUrl": "https://kmorra.store"
+      },
+      "status": "updated",
+      "count": 49,
+      "scrapedAt": "2026-12-30T19:24:00.146Z"
     }
   ]
 }

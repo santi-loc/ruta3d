@@ -70,6 +70,11 @@ const scrapers = [
     output: "data/proyectocolor-products.json",
   },
   {
+    name: "KMORRA Store",
+    script: "scripts/scrape-kmorra.mjs",
+    output: "data/kmorra-products.json",
+  },
+  {
     name: "Kimera 3D",
     script: "scripts/scrape-kimera3d.mjs",
     output: "data/kimera3d-products.json",

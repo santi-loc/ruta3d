@@ -145,5 +145,12 @@
     "baseUrl": "https://creaxis.com.ar",
     "integration": "scraper-woocommerce-store-api-full-catalog",
     "priority": 20
+  },
+  {
+    "name": "KMORRA Store",
+    "domain": "kmorra.store",
+    "baseUrl": "https://kmorra.store",
+    "integration": "scraper-browser-public-catalog",
+    "priority": 22
   }
 ]

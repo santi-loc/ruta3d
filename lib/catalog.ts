@@ -91,6 +91,7 @@ const storeLocationsByName: Record<string, StoreLocation[]> = {
     { area: "Córdoba", address: "Tristán Malbrán 3784, X5009ACO Córdoba", lat: -31.356, lng: -64.232 },
   ],
   "Kimera 3D": [{ area: "Online", address: "Tienda online" }],
+  "KMORRA Store": [{ area: "Buenos Aires", address: "Luján Walk, Roberto Payró 198, Luján, Buenos Aires, Argentina", lat: -34.54639, lng: -59.11002 }],
   "Laboratorio 3D": [{ area: "La Plata", address: "Avenida 520, C. 13 Bis y, B1900 La Plata, Provincia de Buenos Aires", lat: -34.926, lng: -57.999 }],
   "Lefasoc": [
     { area: "CABA", address: "Virrey Cevallos 149, CABA", lat: -34.609, lng: -58.384 },
@@ -787,6 +788,8 @@ function preorderLabelFromText(value: string) {
 }
 
 function inferPurchaseModes(product: ScrapedProduct): PurchaseMode[] {
+  // KMORRA has explicit current availability; older product slugs can still mention preventa.
+  if (product.store === "KMORRA Store" && product.purchaseModes) return product.purchaseModes;
   const modes = new Set<PurchaseMode>(product.purchaseModes ?? []);
   for (const mode of purchaseModesFromText([product.name, product.url, ...product.tags].join(" "))) modes.add(mode);
   for (const variant of product.variants ?? []) {
@@ -800,6 +803,7 @@ function inferPurchaseModes(product: ScrapedProduct): PurchaseMode[] {
 }
 
 function inferPreorderLabel(product: ScrapedProduct) {
+  if (product.store === "KMORRA Store" && product.purchaseModes && !product.purchaseModes.includes("Preventa")) return undefined;
   const candidates = [
     product.name,
     product.url,
@@ -970,6 +974,7 @@ const catalogLoaders = [
   () => import("@/data/starimpression3d-products.json"),
   () => import("@/data/tecknicam3d-products.json"),
   () => import("@/data/kimera3d-products.json"),
+  () => import("@/data/kmorra-products.json"),
   () => import("@/data/osiris3d-products.json"),
   () => import("@/data/todo3dsf-products.json"),
   () => import("@/data/trimetra3d-products.json"),

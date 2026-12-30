@@ -14,6 +14,7 @@ const scrapers = [
   ["Lefasoc", "scripts/scrape-lefasoc.mjs"],
   ["TP3D", "scripts/scrape-tp3d.mjs"],
   ["Proyecto Color", "scripts/scrape-proyectocolor.mjs"],
+  ["KMORRA Store", "scripts/scrape-kmorra.mjs"],
   ["Kimera 3D", "scripts/scrape-kimera3d.mjs"],
   ["Osiris 3D", "scripts/scrape-osiris3d.mjs"],
   ["Todo 3D", "scripts/scrape-todo3dsf.mjs"],

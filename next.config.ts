@@ -16,6 +16,7 @@ const nextConfig: NextConfig = {
       { protocol: "https", hostname: "www.i3dtienda.com.ar" },
       { protocol: "https", hostname: "www.dino3d.com.ar" },
       { protocol: "https", hostname: "kimera3d.com.ar" },
+      { protocol: "https", hostname: "kmorra.store" },
       { protocol: "https", hostname: "laboratorio3d.com.ar" },
       { protocol: "https", hostname: "d22fxaf9t8d39k.cloudfront.net" },
       { protocol: "https", hostname: "proyectocolor.com.ar" },

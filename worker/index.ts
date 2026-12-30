@@ -28,6 +28,7 @@ const allowedImageHosts = new Set([
   "www.i3dtienda.com.ar",
   "www.dino3d.com.ar",
   "kimera3d.com.ar",
+  "kmorra.store",
   "laboratorio3d.com.ar",
   "d22fxaf9t8d39k.cloudfront.net",
   "proyectocolor.com.ar",
